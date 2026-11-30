@@ -1,0 +1,95 @@
+{
+  "at": "2026-11-23T05:07:38.232Z",
+  "linesHash": "3c8fb3d2ed4c",
+  "words": 174,
+  "verdict": "revise",
+  "scores": {
+    "hook": 8,
+    "story": 7,
+    "clarity": 6
+  },
+  "oneLine": "Strong versus hook and a real home-grown twist (India's own DRI, not London), but it's about 180 spoken words. The numbers come back again and again, the hook sets duty against duty plus tax, and it ends on a recap question instead of what this means for the viewer.",
+  "notes": {
+    "hook": "It opens with two numbers, the viewer's stake ('your Indian whisky') and a question, all within the first 2 s. It loses points for two things. 'Scotch bottle' is vague (imported? bottled abroad?). The comparison is also lopsided: 75% is duty only, while 162.5% is duty plus tax. A sharp viewer will feel the trick, and 'with tax' tacked on at the end weakens the punch. No brand is named in the first line, and that's correct, because the brief doesn't tie 162.5% to Blenders Pride.",
+    "story": "There is one clear question (asked in S02, answered in S09, about 70% through), the escalation is steady, and the twist is real: India's own Finance Ministry investigators, not Britain, and the price of release is higher than before the deal. The why is explained in plain words in S09. Capped at 7 for two reasons. First, the only real person (Agrawal, S07) arrives around the halfway mark with a soft quote, and the only place is a generic 'Indian ports'. Second, the ending (S12) repeats the hook numbers as a question. The real consequence, bottled abroad beats bottled in India, is in the spine but never spoken. S11's 'late November to December' is honest but thin.",
+    "clarity": "Numbers are repeated: 75% is said in S01, S03 and S12; 162.5% in S01, S08 and S12; 150% in S03 and S09. In S03, 'it halved' has no clear subject. S08's 'commit to' hides the mechanism (75% now, the rest as bank guarantees). The duty-versus-duty-plus-tax mismatch needs labelling on screen, not just in the voice. It's about 30 words over budget, so it will run near 65 s at the Hinglish/English pace."
+  },
+  "fixes": [
+    {
+      "where": "S12 (ending)",
+      "problem": "It ends by repeating the hook numbers as a question, which is a summary, not a consequence. The best line in the spine is never spoken.",
+      "fix": "Replace S12 with: \"Until then, Scotch bottled abroad pays less than Scotch bottled in India.\" (host on camera)"
+    },
+    {
+      "where": "S06 + S07",
+      "problem": "Two scenes for one beat. The only named person arrives late with a weak quote, and 'Finance Ministry, through its investigators' is wordy.",
+      "fix": "Merge into S06: \"Who stopped them? Not London. India's own Finance Ministry investigators, the DRI. Even Commerce Secretary Rajesh Agrawal calls it 'a classification issue'.\" On screen: the Reuters headline, then the Agrawal quote card (PTI, 17 Nov)."
+    },
+    {
+      "where": "S08",
+      "problem": "'that 162.5%' says the hook number a second time, and 'commit to' is vague.",
+      "fix": "\"To free them, importers must pay 75% now and back the rest with bank guarantees. More than before the deal!\" Keep 162.5% vs 150% on screen only."
+    },
+    {
+      "where": "S03",
+      "problem": "'it' has no clear subject, and 75% is said again.",
+      "fix": "\"The India-UK deal, live since 15 July, halved Scotch duty from 150%.\" Show 150% → 75% bars on screen."
+    },
+    {
+      "where": "S01",
+      "problem": "'Scotch bottle' is vague, and the duty-vs-duty-plus-tax gap reads as a trick.",
+      "fix": "\"Imported Scotch: 75% duty. Scotch inside your Indian whisky: 162.5%. Why?\" On screen, label the right side '162.5% duty + tax'. Also drop '150%' from S09's voice: \"So it's filed as a 'preparation', a line the deal never cut.\""
+    }
+  ],
+  "hook": "Imported Scotch: 75% duty. Scotch inside your Indian whisky: 162.5%. Why?",
+  "cut": [
+    "Merge S06 and S07 into one scene (saves about 10 words)",
+    "Replace S12's recap with the consequence line; merge it with S10 if the host slot allows",
+    "S11: trim to \"Agrawal promised a fix in days. Still no ruling. Watch for it by December.\"",
+    "S09: drop 'strong concentrate' or 'diluted here'. One is enough: \"Bulk Scotch lands strong and is diluted here.\"",
+    "Don't say any number aloud more than once (75, 150, 162.5); repeats go on screen only"
+  ],
+  "costUsd": 0.23823139999999998,
+  "rounds": [
+    {
+      "at": "2026-11-23T05:04:08.703Z",
+      "linesHash": "aa5b83b21b89",
+      "scores": {
+        "hook": 7,
+        "story": 6,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-23T05:05:52.986Z",
+      "linesHash": "8b8734fddfd3",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "clarity": 7
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-23T05:06:48.179Z",
+      "linesHash": "9ecdb63d6927",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-23T05:07:38.232Z",
+      "linesHash": "3c8fb3d2ed4c",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    }
+  ]
+}

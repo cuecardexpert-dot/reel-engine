@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261109-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-09",
+    "story": "Dabur global CEO exits months after appointment while consumer business grows",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 91,
+    "type": "explainer",
+    "category": "Business Mystery / Corporate Leadership",
+    "hook": "Dabur ka profit almost 12% up, revenue 12% up. But global CEO February mein appoint hua aur November mein resign kar raha hai. Business stable ho toh leadership itni jaldi kyun badalti hai?",
+    "mystery": "Why would a company change global leadership within months even as quarterly sales and profit rise?",
+    "viral": "Leadership reversal + 30-year tenure + timing puzzle",
+    "why": "Dabur is a household brand with international operations accounting for about 30% of revenue.",
+    "angle": "Leadership continuity and succession matter when domestic and international portfolios require different execution; no evidence of a performance-driven exit.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Dabur product shelf → February CEO appointment → November exit → global map",
+    "source1": "https://www.reuters.com/world/india/indias-dabur-beats-profit-view-steady-consumer-goods-demand-2026-11-04/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3da94dc32069",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.273Z",
+  "sheet": {
+    "id": "IB-20261109-03",
+    "row": 173,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

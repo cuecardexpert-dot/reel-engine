@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261014-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "Quick-commerce apps are becoming expensive digital supermarket shelves",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Model / Retail Media",
+    "hook": "Blinkit ka business sirf 10-minute delivery nahi hai. Is festive season brands in apps par ads ke liye ₹2,200 crore spend kar sakte hain. Kyun?",
+    "mystery": "Why are brands projected to spend ₹2,200 crore advertising on Blinkit, Zepto and Instamart when these apps supposedly make money by delivering groceries?",
+    "viral": "Blinkit/Zepto relatability + hidden revenue stream + ₹2,200 crore number + supermarket-shelf analogy",
+    "why": "Datum Intelligence projects festive quick-commerce ad spend at about ₹2,200 crore, up 50% YoY, while ad prices are reportedly rising 30–40% because placement inventory is limited.",
+    "angle": "Quick commerce controls the digital shelf at the moment of purchase. As that shelf becomes scarce, advertising can become a high-margin complement to low-margin delivery economics—and potentially disadvantage smaller brands.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Blinkit search screen → sponsored product slots → supermarket shelf fees → ₹2,200 crore counter → brand bidding",
+    "source1": "",
+    "source2": "",
+    "caveats": "Third-party ad-spend estimates can be noisy; distinguish projected market spend from platform-reported ad revenue.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d44e3e715c2f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.061Z",
+  "sheet": {
+    "id": "IB-20261014-04",
+    "row": 19,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 25 words"
+    ]
+  }
+}

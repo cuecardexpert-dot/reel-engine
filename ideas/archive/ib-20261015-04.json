@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261015-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-15",
+    "story": "Diwali e-commerce orders jumped 31% but the average order became 10% smaller",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "story",
+    "category": "Business Mystery / Consumer Economy",
+    "hook": "Diwali sale mein online orders 31% badhe. Lekin average order value 10% gir gayi. Indians zyada shopping kar rahe hain… ya chhoti-chhoti shopping zyada?",
+    "mystery": "Indians placed 31% more online orders this festive week—but the average basket got 10% smaller. Are we shopping more, or just buying differently?",
+    "viral": "Diwali relatability + numbers contradiction + quick-commerce acceleration + Tier-III surprise",
+    "why": "Unicommerce says festive e-commerce order volume rose 31% YoY while GMV rose 17% and average order value fell 10%; quick-commerce orders grew 85%, and Tier-III towns accounted for 42% of orders.",
+    "angle": "E-commerce growth is increasingly about frequency, convenience and geographic spread—not simply bigger baskets.",
+    "numbers": "",
+    "companies": "",
+    "visual": "31% orders ↑ → 17% GMV ↑ → AOV 10% ↓ → quick commerce 85% ↑ → Tier-III 42%",
+    "source1": "",
+    "source2": "https://www.business-standard.com/industry/news/ecom-order-volumes-rise-31-in-first-week-of-festive-sales-unicommerce-126101401136_1.html",
+    "caveats": "Dataset covers 33M+ order items processed through Unicommerce, not the entire market.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "88e238846cde",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.074Z",
+  "sheet": {
+    "id": "IB-20261015-04",
+    "row": 30,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 24 words"
+    ]
+  }
+}

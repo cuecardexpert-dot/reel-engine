@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261101-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-01",
+    "story": "Traya grew to ₹585 crore revenue—but spent ₹275 crore on advertising to sell personalised hair-loss kits",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Business Model / D2C Customer Acquisition",
+    "hook": "Traya ka FY26 revenue 73% grow karke ₹585 crore. But advertising spend? ₹275 crore—total expenditure ka around 44%. Hair-loss brand ko almost every ₹2 revenue ke liye ₹1 advertising par kyun spend karna pad raha hai?",
+    "mystery": "When advertising alone is almost half of total spending, is a fast-growing D2C brand selling hair treatment—or continuously buying customers?",
+    "viral": "Hair-loss relatability + ₹275cr ad spend + 73% growth + D2C CAC mystery + personalised treatment funnel",
+    "why": "Traya's FY26 operating revenue rose 72.6% to ₹585 crore while advertising nearly doubled to ₹275 crore; total expenditure reached ₹623 crore and net loss was ₹29 crore.",
+    "angle": "D2C growth can hide a customer-acquisition treadmill: digital advertising scales demand quickly, but the model becomes much stronger only when repeat purchases, organic discovery and offline distribution reduce dependence on paid acquisition.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Instagram ad → hair-loss anxiety/search → Traya kit → ₹585cr revenue → ₹275cr ad meter → repeat-purchase loop",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d754f957fe3e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.214Z",
+  "sheet": {
+    "id": "IB-20261101-03",
+    "row": 134,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

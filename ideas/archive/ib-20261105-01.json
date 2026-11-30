@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261105-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-05",
+    "story": "Nykaa fashion cut customer-acquisition cost 30% while new customers grew 31%",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Fashion Economics",
+    "hook": "Nykaa Fashion ne customer acquisition cost 30% cut ki—but new customers 31% badhe. Fashion business mein growth aur marketing cost opposite direction mein kaise gaye?",
+    "mystery": "How can a fashion platform acquire more customers while spending less to acquire each one?",
+    "viral": "Contradiction + relatable online shopping + unit economics",
+    "why": "Fashion profitability improved while premium partnerships and AI targeting are part of the strategy.",
+    "angle": "More precise targeting and better brand mix may improve economics, but company data do not isolate AI causality.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Nykaa app → ad cost -30% → customer +31% → fashion EBITDA positive",
+    "source1": "https://www.reuters.com/world/india/indias-nykaa-quarterly-profit-nearly-triples-strong-beauty-fashion-sales-2026-11-04/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "b63a147c7a25",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.243Z",
+  "sheet": {
+    "id": "IB-20261105-01",
+    "row": 152,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 25 words"
+    ]
+  }
+}

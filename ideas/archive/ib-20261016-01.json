@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261016-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-16",
+    "story": "From Nov 1, unsaved callers in India will show their verified telecom name",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Telecom Regulation",
+    "hook": "1 November se unknown number ka call aayega toh sirf number nahi—telecom company ke KYC records wala naam bhi screen par aa sakta hai. Toh caller-ID apps ka role ab kya hoga?",
+    "mystery": "If the telecom network already knows who owns a SIM, why did Indians need third-party caller-ID apps to guess who was calling?",
+    "viral": "Universal phone-call relatability + scam anxiety + regulation + hidden telecom database + platform disruption",
+    "why": "DoT has ordered CNAP rollout across 4G-and-higher mobile networks from Nov 1, showing operator-recorded names for unsaved domestic callers, with privacy and grievance requirements.",
+    "angle": "Caller identity is shifting from a crowdsourced/app layer toward telecom-network infrastructure, potentially changing caller-ID platforms without eliminating spam detection needs.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Unknown call → number only → telecom KYC database → verified name appears → caller-ID app question mark",
+    "source1": "",
+    "source2": "",
+    "caveats": "Rollout applies to 4G+; saved contacts override network name; do not imply this alone solves spam/scams.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "41aef77a9556",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.076Z",
+  "sheet": {
+    "id": "IB-20261016-01",
+    "row": 32,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 32 words"
+    ]
+  }
+}

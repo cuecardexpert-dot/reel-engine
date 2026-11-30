@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "FSSAI says a cooking oil's cholesterol claims crossed the line—and BigBasket and Flipkart got notices too",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "story",
+    "category": "Business Mystery / Consumer Food Regulation",
+    "hook": "Cooking oil ke pack par likha ho 'bad cholesterol reduce karta hai'—kya aap us claim ko medical fact maan sakte ho? FSSAI ne isi question par brand ke saath BigBasket aur Flipkart ko bhi notice bheja hai.",
+    "mystery": "When a food product says it reduces bad cholesterol or helps heart health, who is responsible for proving that claim—the brand, the marketplace, or both?",
+    "viral": "Everyday grocery + health anxiety + misleading-ad tension + famous marketplaces + consumer protection",
+    "why": "FSSAI issued show-cause notices over allegedly impermissible cholesterol and heart-health claims for Freedom Cooking Rice Bran Oil sold/promoted online; BigBasket, Flipkart and Gemini Edibles were among those named.",
+    "angle": "As shopping moves online, marketplaces are becoming part of the accountability chain for what product pages claim—not merely neutral digital shelves.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Oil bottle → heart-health claim → cholesterol graphic → BigBasket/Flipkart product page → FSSAI notice",
+    "source1": "",
+    "source2": "",
+    "caveats": "Notices/allegations, not final findings against every party; preserve that distinction.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c0c7307a0ae8",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.084Z",
+  "sheet": {
+    "id": "IB-20261017-01",
+    "row": 37,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

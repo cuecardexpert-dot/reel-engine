@@ -1,0 +1,61 @@
+{
+  "id": "ib-20261118-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "Xiaomi's $150m customs fight: can phone-component royalties be taxed when another company imports the parts?",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "story",
+    "category": "Regulation",
+    "hook": "Xiaomi phone ke parts manufacturer import karta hai… phir royalty payment par $150 million ka customs dispute kaise?",
+    "mystery": "Who pays import duty on intellectual-property royalties when contract manufacturers import phone parts?",
+    "viral": "Hidden cost of contract manufacturing; tax ownership puzzle",
+    "why": "Smartphone pricing, Make in India and contract manufacturing",
+    "angle": "Customs valuation can include intangible licensing economics; the dispute could affect other industries",
+    "numbers": "",
+    "companies": "",
+    "visual": "Phone parts → licensing agreement → customs bill diagram",
+    "source1": "https://www.reuters.com/business/retail-consumer/india-says-xiaomi-flextronics-hid-royalty-deals-tariff-fight-2026-11-17/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "bfe01b63ac4e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.984Z",
+  "sheet": {
+    "id": "IB-20261118-01",
+    "row": 27
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

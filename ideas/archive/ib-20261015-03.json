@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261015-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-15",
+    "story": "India wants a $200 billion data-centre boom without making consumers pay more for electricity",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "story",
+    "category": "Business Mystery / AI Infrastructure Regulation",
+    "hook": "India chahta hai duniya ka data India mein rahe. Problem? AI data centres ko massive electricity chahiye. Government ab policy bana rahi hai taaki bill ordinary consumers ka na badhe. Kaise?",
+    "mystery": "India wants the world's data to live here—but what happens when AI data centres start competing with homes and factories for electricity and water?",
+    "viral": "AI boom + electricity-bill relatability + $200B opportunity + local protests + growth-vs-resource contradiction",
+    "why": "The government says it will roll out a dedicated data-centre policy amid power-use concerns and does not want data-centre demand to push electricity costs onto consumers.",
+    "angle": "States want hyperscaler investment, but power grids, water and land are local scarce resources whose costs can spill onto residents.",
+    "numbers": "",
+    "companies": "",
+    "visual": "AI prompt → giant data centre → electricity meter → household bill → protests → policy document",
+    "source1": "https://www.niti.gov.in/node/2443",
+    "source2": "https://www.reuters.com/world/india/india-roll-out-data-centre-policy-concerns-grow-over-power-use-2026-10-14/",
+    "caveats": "Policy details and timing are not yet specified.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "7195e1ce887a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.073Z",
+  "sheet": {
+    "id": "IB-20261015-03",
+    "row": 29,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 31 words"
+    ]
+  }
+}

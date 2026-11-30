@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261012-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-12",
+    "story": "VCs are suddenly betting on Indian manufacturing startups",
+    "verdict": "MAKE",
+    "priority": "BACKLOG",
+    "score": 95,
+    "type": "explainer",
+    "category": "Industry Shift / Manufacturing",
+    "hook": "Indian VCs ne years tak apps fund kiye. Ab billions factories aur manufacturing startups mein ja rahe hain. Kya suddenly factory banana startup ban gaya?",
+    "mystery": "Why did venture capital—which spent years chasing apps—suddenly discover factories?",
+    "viral": "Contradiction + 12X funding shift + startup audience + India manufacturing narrative",
+    "why": "Manufacturing startup funding has surged, reflecting supply-chain shifts, China+1, policy support and growing domestic demand.",
+    "angle": "The next generation of Indian startups may look more like factories, chemistry, robotics and supply chains than consumer apps.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Phone apps montage → factory floor → funding chart → chemicals/robotics/export containers",
+    "source1": "",
+    "source2": "",
+    "caveats": "Broad trend story risks becoming a listicle unless one or two companies and hard funding comparisons create a narrative spine.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "9cbc43a3aadb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.043Z",
+  "sheet": {
+    "id": "IB-20261012-02",
+    "row": 3,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 25 words"
+    ]
+  }
+}

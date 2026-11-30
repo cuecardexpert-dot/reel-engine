@@ -1,0 +1,382 @@
+{
+  "id": "ib-20261119-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Reliance plans ₹15,000 crore biogas expansion while its existing 45 plants operate below capacity",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 83,
+    "type": "explainer",
+    "category": "Strategic Bet / Energy",
+    "hook": "Reliance ke 45 biogas plants full capacity par nahi chal rahe. Phir company ₹15,000 crore se 100 plants ka plan kyun bana rahi hai?",
+    "mystery": "Why invest in roughly 100 biogas plants when 45 existing plants have not reached full capacity?",
+    "viral": "Scale paradox + crop waste + farmer connection + energy import substitution",
+    "why": "Agricultural residue and gas distribution connect rural waste to urban energy bills.",
+    "angle": "Feedstock aggregation and plant utilization, not just plant construction, determine whether the bioenergy business scales.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Crop residue → biogas plant → city gas; 45 existing vs ~100 planned; utilization gauge",
+    "source1": "https://www.reuters.com/business/energy/indias-reliance-plans-invest-about-16-billion-build-new-biogas-plants-2026-11-17/",
+    "source2": "https://www.business-standard.com/companies/news/reliance-plans-to-invest-about-1-6-billion-to-build-new-biogas-plants-126111700930_1.html",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "script-ready",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T11:11:25.063Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T11:13:26.082Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T11:13:36.228Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T11:14:24.973Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "f0ba2008f1b4",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.993Z",
+  "sheet": {
+    "id": "IB-20261119-03",
+    "row": 31
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 24 words"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-20T11:11:25.063Z",
+    "event": "On Tuesday 17 Nov 2026, at an industry event, Vikas Rathi, CFO of Reliance Bio Energy (Reliance Industries' bioenergy arm), said Reliance plans to invest about $1.6 billion (~₹15,000 crore) to build about 100 compressed biogas (CBG) plants across India by 2030. He said the company runs 45 plants in 10 states that make about 350 tonnes of biogas a day and are operating below full capacity. Reuters reported it the same day, and Oilprice, IBEF/ET, GKToday and others carried it.",
+    "eventDate": "2026-11-17",
+    "premise": {
+      "holds": "partly",
+      "note": "That 45 plants exist and run below capacity, and that ~100 more are planned for ~₹15,000 crore, is reported across many outlets. All of it traces back to one Reuters report of a CFO's remarks, though, and none of the coverage says how far below capacity the plants are, so a 'utilisation gauge' with a number would be invented. The 'why expand anyway' tension is also weaker than the hook suggests. Reliance has made bigger biogas promises before: 100 CBG plants within 5 years (Mukesh Ambani, 2023), a ₹65,000 crore MoU for 500 plants in Andhra Pradesh (Nov 2024), and a ₹1 lakh crore CBG plan for Andhra Pradesh (~2 Oct 2026). So ₹15,000 crore is one slice of a long-signalled roadmap, not a sudden bet."
+    },
+    "mechanism": "Feedstock aggregation drives everything. A CBG plant's economics depend on a steady, year-round supply of agricultural residue such as paddy straw, which is seasonal, spread across many farms and costly to collect and store. Industry-wide, Indian CBG plants reportedly run at about 20–60% utilisation, roughly 35% on average per an IEA-cited estimate, because feedstock arrives irregularly rather than because the technology fails. Reliance's bet is that scale, siting plants 'wherever agro-residue is available', state incentives (Andhra Pradesh offers a 20% capital subsidy plus SGST and electricity-duty reimbursement) and guaranteed offtake to city gas distributors, under India's push to raise gas from ~6% to 15% of the energy mix by 2030, will fill the plants over time. Building new plants is the easy part; keeping them supplied is what decides whether the business pays off.",
+    "claims": [
+      {
+        "claim": "Reliance plans to invest about $1.6 billion (~₹15,000 crore) in about 100 new CBG plants by 2030",
+        "kind": "company-claim",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "note": "Said by Reliance Bio Energy CFO Vikas Rathi at an industry event on 17 Nov 2026 (Reuters, carried by Oilprice). I found no exchange filing or press release. Oilprice says 'by the end of the decade', IBEF says 'by 2030'."
+      },
+      {
+        "claim": "Reliance currently operates 45 biogas plants in 10 states",
+        "kind": "company-claim",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030",
+        "note": "The same CFO remarks, repeated by Oilprice, IBEF (from ET) and GKToday. Reliance's own website has said '55 plants in execution', which may be an older or different count."
+      },
+      {
+        "claim": "The existing plants are operating below full capacity",
+        "kind": "company-claim",
+        "source": "https://www.gktoday.in/reliance-plans-%e2%82%b915000-crore-investment-in-compressed-biogas/",
+        "note": "Wording found in GKToday, Bioenergy Times and Channel IAM. The Oilprice and IBEF pages I read did not include it, and I couldn't open Reuters or Business Standard. No utilisation percentage or reason is given."
+      },
+      {
+        "claim": "Current output is about 350 tonnes of biogas per day",
+        "kind": "company-claim",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "note": "From the CFO's remarks as reported."
+      },
+      {
+        "claim": "10 more plants will be added by March 2027",
+        "kind": "forecast",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030",
+        "note": "IBEF says this lifts capacity to about 1.5–2 million m³ of gas a day. Oilprice says '1.1 million metric tons', with no time unit, and other outlets say ~1,100 tonnes a day. The units conflict, so don't use this number."
+      },
+      {
+        "claim": "Output is targeted at about 5 million cubic metres of gas a day by 2030, made from agricultural residue",
+        "kind": "forecast",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "note": "A management target."
+      },
+      {
+        "claim": "Reliance sells its CBG to city gas distribution companies, which supply households and small industries",
+        "kind": "company-claim",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030",
+        "note": "Reported in IBEF/ET only."
+      },
+      {
+        "claim": "Indian CBG plants generally run at about 20–60% utilisation, roughly 35% on average, because feedstock supply is irregular",
+        "kind": "unverified",
+        "source": "https://www.thecore.in/opinion/the-plinth/biogas-india-energy-middle-east-862660",
+        "note": "From an April 2026 opinion piece citing an IEA India bioenergy report, which I did not open. This describes the industry, not Reliance's own utilisation."
+      },
+      {
+        "claim": "Reliance signed an MoU with Andhra Pradesh to invest ₹65,000 crore in 500 CBG plants",
+        "kind": "verified",
+        "source": "https://www.deccanherald.com/india/andhra-pradesh/reliance-to-invest-rs-65k-cr-in-andhra-to-set-up-500-compressed-bio-gas-projects-3273520",
+        "note": "Nov 2024, reported by several outlets (Business Today, Business Standard, Deccan Herald). This is context, not the new event."
+      },
+      {
+        "claim": "Reliance announced a ₹1 lakh crore (₹1 trillion) CBG investment in Andhra Pradesh, expected to create over 3 lakh jobs",
+        "kind": "company-claim",
+        "source": "https://www.businesstoday.in/latest/corporate/story/reliance-plans-rs1-lakh-crore-cbg-investment-in-andhra-pradesh-eyes-3-lakh-jobs-559243-2026-10-02",
+        "note": "Anant Ambani, around 2 Oct 2026 (the URL date). It is not clear how this relates to the 100-plant, ₹15,000 crore national plan."
+      },
+      {
+        "claim": "The hook's framing that Reliance is making a '₹15,000 crore plan for 100 plants' despite underutilisation is a new, standalone strategic bet",
+        "kind": "wrong",
+        "source": "https://telanganatoday.com/ambani-announces-plan-to-establish-100-cbg-plants-within-5-years-for-reliance",
+        "note": "A 100-CBG-plant target was announced years earlier, and later promises were larger (500 plants in Andhra Pradesh). This is a progress update on a long-running plan, not a fresh contradiction."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "~₹15,000 crore (~$1.6 billion, approx)",
+        "what": "planned investment in new CBG plants",
+        "period": "through 2030 (announced 17 Nov 2026)",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html"
+      },
+      {
+        "value": "~100",
+        "what": "new CBG plants planned",
+        "period": "by 2030",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030"
+      },
+      {
+        "value": "45 plants, 10 states",
+        "what": "existing operating biogas plants",
+        "period": "as of 17 Nov 2026",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html"
+      },
+      {
+        "value": "~350 tonnes/day",
+        "what": "current biogas output",
+        "period": "as of 17 Nov 2026",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html"
+      },
+      {
+        "value": "10 plants",
+        "what": "planned near-term additions",
+        "period": "by March 2027",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030"
+      },
+      {
+        "value": "1.5–2 million m³/day",
+        "what": "gas capacity after the March 2027 additions (units conflict across outlets)",
+        "period": "by March 2027",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030"
+      },
+      {
+        "value": "~5 million m³/day",
+        "what": "target gas output",
+        "period": "by 2030",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html"
+      },
+      {
+        "value": "~6% → 15%",
+        "what": "India's target for natural gas's share of the energy mix",
+        "period": "now → 2030",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030"
+      },
+      {
+        "value": "₹65,000 crore, 500 plants",
+        "what": "Andhra Pradesh CBG MoU",
+        "period": "Nov 2024",
+        "source": "https://www.deccanherald.com/india/andhra-pradesh/reliance-to-invest-rs-65k-cr-in-andhra-to-set-up-500-compressed-bio-gas-projects-3273520"
+      },
+      {
+        "value": "₹1 lakh crore",
+        "what": "announced Andhra Pradesh CBG investment",
+        "period": "~2 Oct 2026",
+        "source": "https://www.businesstoday.in/latest/corporate/story/reliance-plans-rs1-lakh-crore-cbg-investment-in-andhra-pradesh-eyes-3-lakh-jobs-559243-2026-10-02"
+      }
+    ],
+    "companies": [
+      "Reliance Industries",
+      "Reliance Bio Energy Limited"
+    ],
+    "sources": [
+      {
+        "url": "https://www.reuters.com/business/energy/indias-reliance-plans-invest-about-16-billion-build-new-biogas-plants-2026-11-17/",
+        "title": "India's Reliance plans to invest about $1.6 billion to build new biogas plants (Reuters, 17 Nov 2026), seen in the sheet, could not be opened",
+        "primary": false
+      },
+      {
+        "url": "https://www.business-standard.com/companies/news/reliance-plans-to-invest-about-1-6-billion-to-build-new-biogas-plants-126111700930_1.html",
+        "title": "Reliance plans to invest about $1.6 billion to build new biogas plants (Business Standard), blocked with 403",
+        "primary": false
+      },
+      {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "title": "Reliance Bets $1.6 Billion on India's Biogas Boom (Oilprice, 17 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030",
+        "title": "Reliance Industries plans US$1.6 billion investment to set up 100 compressed biogas plants by 2030 (IBEF, 18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.gktoday.in/reliance-plans-%e2%82%b915000-crore-investment-in-compressed-biogas/",
+        "title": "Reliance Plans ₹15,000 Crore Investment in Compressed Biogas (GKToday)",
+        "primary": false
+      },
+      {
+        "url": "https://ril.com/businesses/new-energy-materials/reliance-bioenergy",
+        "title": "Reliance Bioenergy (RIL corporate page)",
+        "primary": true
+      },
+      {
+        "url": "https://www.businesstoday.in/latest/corporate/story/reliance-plans-rs1-lakh-crore-cbg-investment-in-andhra-pradesh-eyes-3-lakh-jobs-559243-2026-10-02",
+        "title": "Reliance plans ₹1 lakh crore CBG investment in Andhra Pradesh, eyes 3 lakh jobs (Business Today, Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.deccanherald.com/india/andhra-pradesh/reliance-to-invest-rs-65k-cr-in-andhra-to-set-up-500-compressed-bio-gas-projects-3273520",
+        "title": "Reliance to invest Rs 65k cr in Andhra to set up 500 compressed bio gas projects (Deccan Herald, Nov 2024)",
+        "primary": false
+      },
+      {
+        "url": "https://telanganatoday.com/ambani-announces-plan-to-establish-100-cbg-plants-within-5-years-for-reliance",
+        "title": "Ambani announces plan to establish 100 CBG plants within 5 years (Telangana Today)",
+        "primary": false
+      },
+      {
+        "url": "https://www.thecore.in/opinion/the-plinth/biogas-india-energy-middle-east-862660",
+        "title": "Biogas, India and the energy question (The Core, opinion, Apr 2026)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "How far below capacity the 45 plants run: no utilisation percentage or nameplate capacity was disclosed.",
+      "Why they underperform: feedstock supply, offtake/demand, or plants still ramping up. The feedstock explanation is an inference from industry data, not a Reliance statement.",
+      "The March 2027 output figure conflicts across outlets: '1.1 million metric tons' (no time unit), ~1,100 t/day, and 1.5–2 million m³/day.",
+      "How the ₹15,000 crore, 100-plant national plan fits with the ₹65,000 crore, 500-plant Andhra Pradesh MoU and the ₹1 lakh crore Andhra Pradesh announcement: overlapping, a subset, or a scaled-back pace.",
+      "No exchange filing or press release was found. Everything rests on one CFO's remarks reported by Reuters, whose original text I couldn't open.",
+      "Whether the 45 plants are all commercial CBG plants or include converted or pilot units, given RIL's earlier '55 plants in execution' figure.",
+      "The ₹ conversion: ~$1.6 billion is about ₹13,500–15,000 crore depending on the exchange rate. Outlets say ₹15,000 crore, so use 'approx'."
+    ],
+    "verdict": "weak",
+    "verdictNote": "The event is real (CFO remarks on 17 Nov 2026, widely reported), but it is a single company claim with no filing, the 'below capacity' gap isn't quantified, and Reliance's earlier 100- and 500-plant promises undercut the 'sudden bet' framing. It could still become a reel if reframed as 'Reliance keeps promising more biogas plants, but can it keep them supplied?', with the feedstock problem as the reveal and no invented utilisation number.",
+    "model": "default",
+    "doneAt": "2026-11-20T11:13:26.082Z",
+    "basedOn": "f5b43cbd877d"
+  },
+  "draft": {
+    "title": "Reliance ke 45 biogas plants adhoore, phir ₹15,000 crore aur kyun?",
+    "hooks": [
+      "Reliance ke 45 biogas plants, company ke hi mutabik, full capacity par nahi chal rahe. Phir ₹15,000 crore aur kyun?",
+      "45 plants abhi poore nahi bhare. Phir bhi Reliance 2030 tak lagbhag 100 aur lagana chahti hai. Kyun?",
+      "₹15,000 crore ka biogas plan. Par asli sawaal paisa nahi hai. Sawaal hai plant ko parali kaun dega?"
+    ],
+    "hook": 1,
+    "script": "Reliance ke 45 biogas plants, company ke hi mutabik, full capacity par nahi chal rahe. Phir ₹15,000 crore aur kyun? 17 November ko Reliance Bio Energy ke CFO ne ek plan bataya. 2030 tak lagbhag 100 naye compressed biogas plants, kareeb ₹15,000 crore ke. Unke mutabik aaj 10 states mein 45 plants hain, jo roz kareeb 350 tonne biogas banate hain. Toh yeh plants kitne neeche chal rahe hain? Company ne yeh number nahi bataya. Aur twist yeh hai ki yeh bet achanak nahi aaya. Andhra Pradesh ke saath Reliance ka ₹65,000 crore, 500 plants ka MoU pehle se sign hai. Toh asli sawaal plant banane ka hai hi nahi. Asli sawaal hai: plant ko khana kaun dega? CBG plant parali jaise kheti ke kachre par chalta hai. Yeh kachra mausami hota hai, hazaaron kheton mein bikhra hota hai, aur ikattha karna mehenga padta hai. Plant banana aasaan hai. Use saal bhar bhar ke rakhna mushkil. Company kehti hai yeh gas city gas companies ko jaati hai, jo gharon aur chhote udyogon tak pahunchti hai. Matlab gaon ki parali aur aapke shehar ki gas, ek hi supply chain mein. Ab dekhna yeh hai: company ka plan hai March 2027 tak 10 aur plants. Purane plants bharne lage, tabhi yeh bet kaam karega.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "Reliance ke 45 biogas plants, company ke hi mutabik, full capacity par nahi chal rahe",
+        "status": "verified",
+        "source": "https://www.gktoday.in/reliance-plans-%e2%82%b915000-crore-investment-in-compressed-biogas/",
+        "note": "Rests on C2 + C3 (company claims, attributed). No utilisation % used because none was disclosed."
+      },
+      {
+        "claim": "17 November ko Reliance Bio Energy ke CFO ne ek plan bataya",
+        "status": "verified",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "note": "Event: CFO Vikas Rathi's remarks at an industry event on 17 Nov 2026, reported by Reuters"
+      },
+      {
+        "claim": "2030 tak lagbhag 100 naye compressed biogas plants, kareeb ₹15,000 crore ke",
+        "status": "verified",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "note": "Rests on C1 (company claim, given as the CFO's plan; 'lagbhag'/'kareeb' because ~$1.6 billion converts to roughly ₹13,500–15,000 crore)"
+      },
+      {
+        "claim": "Unke mutabik aaj 10 states mein 45 plants hain",
+        "status": "verified",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030",
+        "note": "Rests on C2 (company claim, attributed), as of 17 Nov 2026"
+      },
+      {
+        "claim": "roz kareeb 350 tonne biogas",
+        "status": "verified",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "note": "Rests on C4 (company claim, inside the attributed 'unke mutabik' sentence)"
+      },
+      {
+        "claim": "Company ne yeh number nahi bataya",
+        "status": "verified",
+        "source": "https://www.gktoday.in/reliance-plans-%e2%82%b915000-crore-investment-in-compressed-biogas/",
+        "note": "Dossier caveat: no utilisation percentage or nameplate capacity was disclosed"
+      },
+      {
+        "claim": "yeh bet achanak nahi aaya",
+        "status": "verified",
+        "source": "https://telanganatoday.com/ambani-announces-plan-to-establish-100-cbg-plants-within-5-years-for-reliance",
+        "note": "Fixes the wrong framing in C11: earlier announcements (100 plants in 5 years in 2023, the AP MoU) show a long-signalled roadmap"
+      },
+      {
+        "claim": "Andhra Pradesh ke saath Reliance ka ₹65,000 crore, 500 plants ka MoU pehle se sign hai",
+        "status": "verified",
+        "source": "https://www.deccanherald.com/india/andhra-pradesh/reliance-to-invest-rs-65k-cr-in-andhra-to-set-up-500-compressed-bio-gas-projects-3273520",
+        "note": "Rests on C9 (verified), Nov 2024. Script does not say how it overlaps with the ₹15,000 crore plan, which the dossier marks as unclear."
+      },
+      {
+        "claim": "CBG plant parali jaise kheti ke kachre par chalta hai; mausami, bikhra hua, ikattha karna mehenga",
+        "status": "verified",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-Bets-16-Billion-on-Indias-Biogas-Boom.html",
+        "note": "C6 (agri-residue feedstock) + the dossier's general mechanism on how CBG economics work. Told as an industry-wide risk, never as the cause of Reliance's underuse (that is an inference). The unverified 20–60% / 35% figures (C8) are left out."
+      },
+      {
+        "claim": "Company kehti hai yeh gas city gas companies ko jaati hai, jo gharon aur chhote udyogon tak pahunchti hai",
+        "status": "verified",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030",
+        "note": "Rests on C7 (company claim, attributed)"
+      },
+      {
+        "claim": "company ka plan hai March 2027 tak 10 aur plants",
+        "status": "verified",
+        "source": "https://www.ibef.org/news/reliance-industries-plans-us-1-6-billion-investment-to-set-up-100-compressed-biogas-plants-by-2030",
+        "note": "Rests on C5 (forecast, worded as a plan). The March 2027 output figure is left out because outlets give conflicting units."
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T11:13:36.228Z",
+    "writtenAt": "2026-11-20T11:14:24.972Z",
+    "researchVersion": 1
+  },
+  "recheck": {
+    "fields": [
+      "caveats"
+    ],
+    "at": "2026-11-22T11:43:19.933Z"
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

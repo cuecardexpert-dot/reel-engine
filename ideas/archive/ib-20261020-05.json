@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261020-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-20",
+    "story": "India calls nickel critical—yet state miner NMDC has paused its nickel entry because the world has too much of it",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Strategic Bet / Critical Minerals",
+    "hook": "India ne nickel ko critical mineral declare kiya because batteries aur industry ko chahiye. Lekin state miner NMDC ne nickel business entry pause kar di—reason shortage nahi, global oversupply. Critical cheez bhi bad business ho sakti hai?",
+    "mystery": "How can India urgently need a critical mineral and still decide that entering its market right now makes poor business sense?",
+    "viral": "Critical-mineral contradiction + EV/battery relevance + Indonesia dominance + strategy-vs-economics tension",
+    "why": "Reuters reports NMDC has paused its planned nickel foray because global oversupply—driven heavily by Indonesia, which produces over 60% of global nickel—has weakened the investment case even as India remains import-dependent.",
+    "angle": "Strategic security and commercial timing can conflict: a country may need domestic/controlled supply of a mineral, but low global prices can make new local capacity uneconomic and deepen future dependence.",
+    "numbers": "",
+    "companies": "",
+    "visual": "EV battery → nickel marked 'critical' → Indonesia 60%+ map → global surplus chart → NMDC project pause",
+    "source1": "",
+    "source2": "",
+    "caveats": "Do not imply India has no nickel initiatives; this is specifically NMDC pausing its planned entry amid global oversupply.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "afb4e89eb1a5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.127Z",
+  "sheet": {
+    "id": "IB-20261020-05",
+    "row": 69,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

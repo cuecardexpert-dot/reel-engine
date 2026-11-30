@@ -1,0 +1,49 @@
+{
+  "id": "nodate-meta-glasses-unintended-recording",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Meta glasses unintended recording",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smart Glasses / Privacy",
+    "hook": "Smart glasses record karein aur aapko pata bhi na chale?",
+    "mystery": "How can a wearable record more than its owner intended?",
+    "viral": "Privacy + Meta + fear",
+    "why": "Bystanders may be affected",
+    "angle": "Wearable cameras change public-space consent",
+    "numbers": "",
+    "companies": "",
+    "visual": "Glasses → recording indicator",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e90860351e04",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_comment": "English version (v2). `line` = caption (*x* = emphasis), spoken as written. Voice: af_heart (Kokoro's top-rated voice). Regenerate: node scripts/voiceover.mjs reel-014 --lines=lines.en.json",
+  "voice": "af_heart",
+  "speed": 1.12,
+  "voDir": "reel-014-en",
+  "lines": {
+    "S01": {
+      "line": "You opened Zoom. Or the BBC. The website was real... but the *code* hiding on it? Wasn't.",
+      "say": "You opened Zoom. Or the B.B.C. The website was real... but the code hiding on it? Wasn't."
+    },
+    "S02": {
+      "line": "November 16th: researchers find malicious code on the sites of *178 organizations*.",
+      "say": "November sixteenth. Researchers find malicious code, on the sites of a hundred and seventy-eight organizations!"
+    },
+    "S03": {
+      "line": "And nobody broke into those companies' *servers*. So how did it get there?"
+    },
+    "S04": {
+      "line": "Big sites run other companies' code: analytics, ads, *A/B testing*. Right inside *your browser*.",
+      "say": "Big sites run other companies' code. Analytics. Ads. A, B testing. Right inside... your browser."
+    },
+    "S05": {
+      "line": "One supplier, *Optimizely*, had a *flaw* in its signup flow. Attackers used it to *slip* in their code.",
+      "say": "One supplier, Optimizely, had a flaw in its sign-up flow. Attackers used it to slip in their code."
+    },
+    "S06": {
+      "line": "One supplier poisoned... and *178 sites* became delivery trucks.",
+      "say": "One supplier, poisoned... and a hundred and seventy-eight sites became delivery trucks."
+    },
+    "S07": {
+      "line": "What did the code do? See a *crypto wallet address*? It quietly swapped it for the *hacker's*."
+    },
+    "S08": {
+      "line": "Typed your card number, expiry and *CVV*? It tried to copy them and send them out.",
+      "say": "Typed your card number, expiry, and C.V.V.? It tried to copy them, and send them out."
+    },
+    "S09": {
+      "line": "On *iPhones*, it tried to load exploit kits. But Apple told Reuters those flaws were *fixed back in 2025*.",
+      "say": "On iPhones, it tried to load exploit kits. But Apple told Reuters those flaws were fixed back in twenty twenty-five."
+    },
+    "S10": {
+      "line": "Optimizely says it *blocked* the hole, *removed* the code and *told* affected customers."
+    },
+    "S11": {
+      "line": "To be clear: this does *not* mean every visitor got hacked. How many were actually hit? *Nobody knows yet*.",
+      "say": "To be clear: this does not mean every visitor got hacked. How many were actually hit? Nobody knows yet."
+    },
+    "S12": {
+      "line": "Indians use these sites too. Good news: most online card payments in India need an *OTP*. An extra wall.",
+      "say": "Indians use these sites too. Good news? Most online card payments in India need an O.T.P. An extra wall."
+    },
+    "S13": {
+      "line": "So: keep your phone *updated*. Sent crypto on November 16th? *Check the address*. And watch your card *statement*.",
+      "say": "So. Keep your phone updated. Sent crypto on November sixteenth? Check the address. And watch your card statement."
+    },
+    "S14": {
+      "line": "The real lesson? A *padlock* and a big brand don't mean every line of code is *safe*. *Follow* for more hidden stories.",
+      "say": "The real lesson? A padlock, and a big brand, don't mean every line of code is safe. Follow, for more hidden stories!"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Voice: auto → hm_omega. Regenerate: node scripts/voiceover.mjs reel-015",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Naya network, naye customers, aur nuksaan pehle se zyada. *BSNL* ke *₹1,532 crore* ka raaz kya hai?",
+      "say": "नया नेटवर्क, नए कस्टमर्स... और नुकसान पहले से ज़्यादा! बी एस एन एल के पंद्रह सौ बत्तीस करोड़ का राज़ क्या है?"
+    },
+    "S02": {
+      "line": "Ek saal pehle yahi *₹1,106 crore* tha. Naya network aaya, aur nuksaan badh gaya? *Kyun?*",
+      "say": "एक साल पहले यही, ग्यारह सौ छह करोड़ था. नया नेटवर्क आया, और नुकसान बढ़ गया? क्यों?"
+    },
+    "S03": {
+      "line": "Pehle revenue dekho. *₹5,032 crore*, *4.1%* neeche. Sabse bada jhatka *fibre broadband* se aaya.",
+      "say": "पहले रेवेन्यू देखो. पाँच हज़ार बत्तीस करोड़, चार पॉइंट एक परसेंट नीचे. सबसे बड़ा झटका... फ़ाइबर ब्रॉडबैंड से आया!"
+    },
+    "S04": {
+      "line": "Lekin *mobile revenue* *9.4%* upar gaya. Matlab *4G* kaam karna shuru kar raha hai.",
+      "say": "लेकिन मोबाइल रेवेन्यू, नौ पॉइंट चार परसेंट ऊपर गया! मतलब, फ़ोर जी काम करना शुरू कर रहा है."
+    },
+    "S05": {
+      "line": "Asli twist *kharchon* mein hai. Expenses *8.8%* badhkar *₹7,732 crore* ho gaye.",
+      "say": "असली ट्विस्ट... खर्चों में है! एक्सपेंसेज़ आठ पॉइंट आठ परसेंट बढ़कर, सात हज़ार सात सौ बत्तीस करोड़ हो गए."
+    },
+    "S06": {
+      "line": "Wajah: *depreciation*, *network cost* aur *employee cost*.",
+      "say": "वजह: डेप्रिसिएशन, नेटवर्क कॉस्ट, और एम्प्लॉई कॉस्ट."
+    },
+    "S07": {
+      "line": "Tower lagte hi uski cost har quarter *books* mein aane lagti hai. Customer *dheere dheere* aate hain.",
+      "say": "टावर लगते ही, उसकी कॉस्ट हर क्वार्टर बुक्स में आने लगती है. कस्टमर... धीरे धीरे आते हैं."
+    },
+    "S08": {
+      "line": "Yahi hai asli game. *Depreciation pehle* aata hai, *revenue baad* mein.",
+      "say": "यही है असली गेम! डेप्रिसिएशन पहले आता है... रेवेन्यू बाद में."
+    },
+    "S09": {
+      "line": "Aur BSNL ka *ARPU*, yaani har user se kamai, sirf *₹108* hai. *Airtel* ka *₹271*.",
+      "say": "और बी एस एन एल का ए आर पी यू, यानी हर यूज़र से कमाई, सिर्फ़ एक सौ आठ रुपये है! एयरटेल का... दो सौ इकहत्तर."
+    },
+    "S10": {
+      "line": "Ab agle quarters mein ek cheez dekho. Kya *mobile revenue* kharchon se *tez* badhta hai?",
+      "say": "अब अगले क्वार्टर्स में एक चीज़ देखो. क्या मोबाइल रेवेन्यू... खर्चों से तेज़ बढ़ता है?"
+    },
+    "S11": {
+      "line": "Agar haan, toh *sasta 4G* tikega. Agar nahi, toh bill phir se *taxpayer* bharega.",
+      "say": "अगर हाँ, तो सस्ता फ़ोर जी टिकेगा. अगर नहीं... तो बिल फिर से टैक्सपेयर भरेगा!"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261114-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-14",
+    "story": "Paytm gets preliminary RBI wallet approval after payments-bank shutdown—can it rebuild without its old bank?",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Strategic Bet / Regulation",
+    "hook": "Paytm wallet 2014 mein launch hua. Phir Payments Bank par restrictions aaye, licence cancel hua. Ab RBI ne wallet ke liye preliminary approval diya hai. Paytm apne bank ke bina wallet business kaise rebuild karega?",
+    "mystery": "How can Paytm rebuild its original wallet product after the bank that supported it lost its licence?",
+    "viral": "Comeback after regulatory setback; product architecture shift",
+    "why": "Millions of digital payment users and India's fintech regulation",
+    "angle": "A fintech product can be rebuilt under a different regulated entity, but preliminary approval is not launch authorisation",
+    "numbers": "",
+    "companies": "",
+    "visual": "2014 wallet → bank restrictions → new approval → independent wallet",
+    "source1": "https://www.reuters.com/world/india/indias-paytm-gets-rbi-preliminary-nod-pre-paid-instruments-including-wallet-2026-11-13/",
+    "source2": "https://entrackr.com/all-article",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1bfbbb8fb7b1",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.969Z",
+  "sheet": {
+    "id": "IB-20261114-03",
+    "row": 19
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

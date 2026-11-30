@@ -1,0 +1,63 @@
+{
+  "id": "ib-20261030-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-30",
+    "story": "India alleges Volkswagen imported cars as parts; $1.4 billion customs dispute spans 12 years",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "story",
+    "category": "Business Mystery / Tax & Manufacturing",
+    "hook": "Volkswagen ke imported car parts par $1.4 billion tax demand? India kehta hai cars thi, company kehti hai parts.",
+    "mystery": "When do imported components legally count as complete car kits, creating a contested $1.4 billion tax demand?",
+    "viral": "Volkswagen + $1.2B tax + car-parts puzzle + Make-in-India classification + 5–15% vs 30–35% tariff",
+    "why": "India and Volkswagen are fighting in the Bombay High Court over a record $1.2 billion import-tax demand. Authorities allege nearly complete cars shipped in unassembled form were declared as individual parts, attracting 5–15% duties instead of 30–35%; Volkswagen denies wrongdoing and argues authorities cannot revisit imports going back 12 years under the applicable limitation rules.",
+    "angle": "Manufacturing policy often turns on definitions: the line between importing a finished product and importing parts for local assembly determines tariff economics, localisation incentives and whether an assembly operation creates enough domestic value.",
+    "numbers": "$1.4 billion customs demand (2024); 12 years of parts imports disputed (2012–2024); alleged 5–15% parts duties versus 30–35% kit duties (reported 2025)",
+    "companies": "Volkswagen, Skoda Auto Volkswagen India, Indian Customs",
+    "visual": "Volkswagen car → explode into imported parts → 5–15% duty → reassemble car → government says 30–35% → $1.2B bill → court gavel",
+    "source1": "https://www.livemint.com/companies/volkswagen-group-s-legal-battle-savwipl-nadin-software-customs-duties-ckd-kits-11739278288767.html",
+    "source2": "https://www.indiatoday.in/india/law-news/story/volkswagen-customs-tax-dispute-bombay-high-court-fresh-hearing-rs-11526-crore-case-2979912-2026-08-25",
+    "caveats": "India's tariff-evasion theory is disputed by Volkswagen; not a judicial finding of wrongdoing. Bombay High Court ordered case rehearing in Aug 2026. Duty figures reflect parties' allegations.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "63544d143cdc",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.958Z",
+  "sheet": {
+    "id": "IB-20261030-05",
+    "row": 11
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "story",
+        "score",
+        "hook",
+        "mystery",
+        "numbers",
+        "companies",
+        "source1",
+        "source2",
+        "caveats"
+      ]
+    }
+  ]
+}

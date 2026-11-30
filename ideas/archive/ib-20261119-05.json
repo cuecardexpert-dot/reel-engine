@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261119-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Neysa puts 8,192 AMD AI GPUs online in Mumbai as India's AI-cloud market looks beyond Nvidia",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Industry Shift / AI Infrastructure",
+    "hook": "India mein 8,192 AI GPUs ka cluster live ho gaya—lekin Nvidia ka nahi, AMD ka. AI cloud mein asli competition kya hai?",
+    "mystery": "Why would a large Indian AI cloud deployment choose AMD accelerators in an Nvidia-dominated market?",
+    "viral": "Huge concrete number + AI chip rivalry + operating cluster vs proposed projects",
+    "why": "Indian AI firms gain another compute option, potentially affecting pricing and software portability.",
+    "angle": "GPU availability is only one factor; software ecosystems, workload compatibility, utilization and operating control drive total economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "8,192 GPU tiles → AMD vs Nvidia architecture → ROCm software stack → AI cloud rental",
+    "source1": "https://neysa.ai/press-release/neysa-amd-mi350x-gpu-cluster-india/",
+    "source2": "https://www.moneycontrol.com/news/business/information-technology/neysa-deploys-8-192-amd-gpus-in-mumbai-to-scale-ai-infrastructure-14083772.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "99166023da84",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.317Z",
+  "sheet": {
+    "id": "IB-20261119-05",
+    "row": 218,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 22 words"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ib-20261117-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "India extends medical-device manufacturing incentives after nearly 80% of original PLI outlay remains unused",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 80,
+    "type": "explainer",
+    "category": "Business Mystery / Manufacturing",
+    "hook": "India medical devices locally banana chahta hai. ₹3,420 crore incentive scheme ka lagbhag 80% use hi nahi hua. Kyun?",
+    "mystery": "Why was so much medical-device manufacturing incentive money left unused despite India's import dependence?",
+    "viral": "Unused-budget contradiction; eligibility bottleneck; policy redesign payoff",
+    "why": "Indian patients and hospitals depend on imported devices and manufacturing capacity",
+    "angle": "Relaxed sales and investment thresholds may be more decisive than larger headline subsidy allocations",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹3,420 crore bar showing unused ₹2,700 crore; MRI and component supply chain",
+    "source1": "https://indianexpress.com/article/india/medical-devices-pli-scheme-extended-2035-investment-sales-rules-eased-10958586/",
+    "source2": "https://www.theweek.in/wire-updates/business/2026/11/10/govt-invites-fresh-applications-under-pli-scheme-for-medical-devices-extends-tenure-till-2035-36.amp.html",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "39cdf1c8ff0f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.982Z",
+  "sheet": {
+    "id": "IB-20261117-05",
+    "row": 26
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

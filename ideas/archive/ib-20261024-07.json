@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261024-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-24",
+    "story": "India is changing its jobs survey because gig work and unpaid work are partly invisible in the official numbers",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Mystery / Labour Data",
+    "hook": "Delivery rider kaam karta hai. Homemaker unpaid care work karti hai. Family business mein koi unpaid help karta hai. But official jobs data in sabko kitna clearly count karta hai? India ab apna labour survey change kar raha hai because work itself change ho gaya hai.",
+    "mystery": "If millions of Indians work through apps or do economically valuable unpaid work, how much of that work is missing or blurred in the statistics used to describe India's jobs market?",
+    "viral": "Jobs anxiety + gig-worker relatability + hidden-statistics reveal + unpaid work + policy consequences",
+    "why": "India's statistics ministry proposes PLFS changes from January 2027 to separately identify digital-platform gig workers and capture unpaid household production, caregiving, volunteering and trainee work. Government estimates gig workers may be about 2% of the workforce after a 55% rise over five years.",
+    "angle": "What government counts shapes what government sees. Better measurement can change the apparent size of gig work, women's/unpaid economic contribution and eventually policy design; it may also complicate comparisons with older jobs data.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Delivery rider → household caregiver → family enterprise → PLFS survey form → hidden categories become visible → policy chart changes",
+    "source1": "",
+    "source2": "",
+    "caveats": "Proposed methodology change; public/expert feedback invited. Platform-worker category may still miss informal gig workers outside digital platforms.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ee78a292e67e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.159Z",
+  "sheet": {
+    "id": "IB-20261024-07",
+    "row": 94,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 46 words"
+    ]
+  }
+}

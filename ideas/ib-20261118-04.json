@@ -1,0 +1,635 @@
+{
+  "id": "ib-20261118-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "Zomato-Blinkit parent Eternal may miss its 2030 all-EV delivery promise because its rider network grew eightfold",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 82,
+    "type": "explainer",
+    "category": "Business Mystery",
+    "hook": "Zomato ne 2030 tak 100% EV delivery ka target rakha tha. Business 8 guna bada… aur ab target hi mushkil ho gaya. Kyun?",
+    "mystery": "Why does rapid growth make a cleaner delivery fleet harder even when EVs make economic sense?",
+    "viral": "Scale can outrun EV supply, affordability and charging infrastructure",
+    "why": "Delivery partners, urban pollution, EV transition and platform economics",
+    "angle": "The company cannot guarantee that millions of new gig workers can access affordable EVs in 900 cities",
+    "numbers": "",
+    "companies": "",
+    "visual": "1.5 lakh → 12 lakh riders; map and EV access graphic",
+    "source1": "https://economictimes.indiatimes.com/industry/renewables/zomato-blinkit-parent-eternal-may-push-back-100-ev-delivery-fleet-target/articleshow/135848365.cms",
+    "source2": "https://yourstory.com/2026/11/zomato-eternal-reworks-ev-delivery-target-fleet-expansion-evolving-adoption",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "script-ready",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-23T04:38:35.489Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-23T04:41:21.834Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-23T04:41:58.065Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-23T04:47:14.252Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "047c7d3b67f7",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-23T04:47:14.252Z",
+  "sheet": {
+    "id": "IB-20261118-04",
+    "row": 30
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 23 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ],
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-23T04:38:35.489Z",
+    "event": "Eternal (parent of Zomato and Blinkit) is reconsidering the 100% electric delivery fleet by 2030 goal that Zomato set in June 2021. Its chief sustainability officer, Anjalli Ravi Kumar, told PTI in an interview published around 15–16 Nov 2026 that the 2030 date 'doesn't look feasible'. The reasons she gave are a rider base that grew from about 1.5 lakh to about 12 lakh, very high rider churn, and uneven EV access across 900 cities. The company is working on a new group-wide date, possibly 2035, but has not announced one.",
+    "eventDate": "2026-11-15",
+    "premise": {
+      "holds": "partly",
+      "note": "The core holds: the 2030 all-EV target is being pushed back and fleet growth is the stated reason. The sheet's 'business 8 guna bada' is loose. The eightfold figure is the rider count only, and it compares Zomato-only monthly active riders when the target was set (2021) with Zomato + Blinkit riders now. Blinkit was not part of the group in 2021. There is no new deadline yet; 2035 is only 'hopeful'. It is a company statement to PTI, not an exchange filing."
+    },
+    "mechanism": "Riders bring their own vehicles, and the fleet churns. To keep about 12 lakh riders active each month, Eternal has to onboard about 30 lakh new people a year, mostly gig workers who arrive on whatever bike they already own. A platform that doesn't own the vehicles can't promise that every new rider in 900 cities can afford or charge an EV. So the faster the business grows, the larger the share of riders it has to convert from scratch, even though EVs are cheaper to run per km.",
+    "claims": [
+      {
+        "claim": "Zomato committed on 5 June 2021 (World Environment Day) to 100% EV adoption for its delivery fleet by 2030, becoming the first food delivery company to join Climate Group's EV100.",
+        "kind": "verified",
+        "source": "https://www.theclimategroup.org/our-work/news/world-environment-day-zomato-commits-100-electric-vehicle-adoption-2030-joins-climate",
+        "note": "Climate Group release plus YourStory and EMobility+ June 2021 reports."
+      },
+      {
+        "claim": "Eternal CSO Anjalli Ravi Kumar told PTI that the 2030 100% EV target 'doesn't look feasible'.",
+        "kind": "company-claim",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "PTI interview, carried by Inc42, Restaurant India, YourStory and ET around 15–16 Nov 2026. No exchange filing."
+      },
+      {
+        "claim": "When the target was set, Zomato had about 1.5 lakh monthly active riders; Eternal now has about 12 lakh monthly active riders across Zomato and Blinkit.",
+        "kind": "company-claim",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Management figures. Not like-for-like: Zomato-only then versus Zomato + Blinkit now."
+      },
+      {
+        "claim": "To keep a base of 12 lakh riders a month, Eternal needs to onboard about 30 lakh people a year.",
+        "kind": "company-claim",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Kumar's quote; Inc42 reports the same figure. This implies very high rider churn."
+      },
+      {
+        "claim": "Kumar said she cannot guarantee that all new riders will have reliable EV access across 900 cities: 'I'm not in a position to make that guarantee, and I don't know when I will.'",
+        "kind": "company-claim",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Verbatim quote via PTI."
+      },
+      {
+        "claim": "About 12–13% of Eternal's delivery partners already used EVs, against about 6–7% EV penetration in the wider market ('almost double the market penetration').",
+        "kind": "company-claim",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "From an internal assessment 'around last December' (about Dec 2025). Other reports say about 10%."
+      },
+      {
+        "claim": "Eternal says it is still committed to electrifying the fleet 'because it still makes economic sense'.",
+        "kind": "company-claim",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Verbatim quote."
+      },
+      {
+        "claim": "A revised deadline, possibly 2035, is being worked on and depends on national EV policy rollout; no new date has been announced.",
+        "kind": "forecast",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "Kumar: 'We are actively working towards a date' and 'We are very hopeful.'"
+      },
+      {
+        "claim": "The new target will be set for the whole Eternal group, including Hyperpure's trucks and smaller commercial vehicles, not just delivery two-wheelers.",
+        "kind": "company-claim",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "Restaurant India also reports it: 'When we set a target, we have to set it for the group.'"
+      },
+      {
+        "claim": "Riders mostly arrange their own vehicles. Eternal pays EV and petrol riders the same, offers EV rentals through the partner app and runs EV Bazaar to show riders EV models.",
+        "kind": "company-claim",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Kumar wants EV policy to consider riders' finances so that the switch doesn't shut out workers who can't afford an EV."
+      },
+      {
+        "claim": "Swiggy announced a 100% EV delivery fleet target by 2030 in March 2025.",
+        "kind": "unverified",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "Only Inc42 reports it, as background; no Swiggy primary source checked."
+      },
+      {
+        "claim": "Eternal had over 1 lakh EV delivery partners in FY26; EV food deliveries rose 50% to 132.3 million orders, about 13.5% of food delivery volume.",
+        "kind": "unverified",
+        "source": "https://www.sahi.com/news/eternal-doubles-ev-delivery-partners-to-over-1-lakh-in-fy26",
+        "note": "Secondary, AI-assisted market piece. Another report says 228 million EV deliveries across both platforms. Check against the Eternal FY26 annual report/BRSR before use."
+      },
+      {
+        "claim": "Zomato had over 37,000 active food delivery partners using EVs as of March 2025.",
+        "kind": "unverified",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "Background figure in Inc42; no primary source checked."
+      },
+      {
+        "claim": "In 2024 Jio-bp agreed to provide EV mobility services and 'Jio-bp pulse' battery-swapping stations for Zomato's last-mile delivery.",
+        "kind": "unverified",
+        "source": "https://zee5.com/articles/jio-bp-to-power-zomatos-electric-vehicle-journey",
+        "note": "Seen only as a search snippet; not opened."
+      },
+      {
+        "claim": "Sheet premise: Eternal's 'business grew eightfold' (8 guna).",
+        "kind": "wrong",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "The eightfold figure is the rider count (1.5 lakh → 12 lakh), and it mixes Zomato-only then with Zomato + Blinkit now. Say 'riders 8 guna', not 'business 8 guna'."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "100% EV by 2030",
+        "what": "Zomato's original delivery fleet pledge (EV100)",
+        "period": "set 5 June 2021",
+        "source": "https://www.theclimategroup.org/our-work/news/world-environment-day-zomato-commits-100-electric-vehicle-adoption-2030-joins-climate"
+      },
+      {
+        "value": "1.5 lakh",
+        "what": "Zomato monthly active riders when the target was set",
+        "period": "2021",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659"
+      },
+      {
+        "value": "12 lakh",
+        "what": "monthly active riders across Zomato + Blinkit",
+        "period": "as of Nov 2026 (management)",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659"
+      },
+      {
+        "value": "30 lakh",
+        "what": "new riders Eternal must onboard per year to keep 12 lakh active",
+        "period": "per year, as of Nov 2026 (management)",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/"
+      },
+      {
+        "value": "900",
+        "what": "cities where riders need reliable EV access",
+        "period": "Nov 2026",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/"
+      },
+      {
+        "value": "12–13%",
+        "what": "Eternal delivery partners using EVs",
+        "period": "assessment around Dec 2025",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659"
+      },
+      {
+        "value": "6–7%",
+        "what": "EV penetration in the wider market (Eternal's comparison)",
+        "period": "assessment around Dec 2025",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659"
+      },
+      {
+        "value": "2035 (possible)",
+        "what": "revised all-EV deadline under consideration, not announced",
+        "period": "Nov 2026",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/"
+      }
+    ],
+    "companies": [
+      "Eternal Ltd",
+      "Zomato",
+      "Blinkit",
+      "Hyperpure",
+      "Swiggy",
+      "Climate Group (EV100)",
+      "Jio-bp"
+    ],
+    "sources": [
+      {
+        "url": "https://www.theclimategroup.org/our-work/news/world-environment-day-zomato-commits-100-electric-vehicle-adoption-2030-joins-climate",
+        "title": "World Environment Day: Zomato commits to 100% electric vehicle adoption by 2030, joins Climate Group's EV100",
+        "primary": true
+      },
+      {
+        "url": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "title": "Eternal Rethinks 2030 Deadline For Fully Electric Delivery Fleet",
+        "primary": false
+      },
+      {
+        "url": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "title": "Eternal Reconsiders 2030 EV Delivery Target as Zomato, Blinkit Fleet Expands to 12 Lakh Riders",
+        "primary": false
+      },
+      {
+        "url": "https://yourstory.com/2026/11/zomato-eternal-reworks-ev-delivery-target-fleet-expansion-evolving-adoption",
+        "title": "Zomato-parent Eternal reworking 2030 EV delivery target amid fleet expansion, EV adoption",
+        "primary": false
+      },
+      {
+        "url": "https://economictimes.indiatimes.com/industry/renewables/zomato-blinkit-parent-eternal-may-push-back-100-ev-delivery-fleet-target/articleshow/135848365.cms",
+        "title": "Zomato-Blinkit parent Eternal may push back 100% EV delivery fleet target (ET; seen in the sheet, could not be opened)",
+        "primary": false
+      },
+      {
+        "url": "https://yourstory.com/2021/06/zomato-commits-100pc-electric-vehicles-ev-adoption-delivery-fleet-2030/amp",
+        "title": "Zomato commits 100pc electric vehicles adoption for its delivery fleet by 2030",
+        "primary": false
+      },
+      {
+        "url": "https://www.sahi.com/news/eternal-doubles-ev-delivery-partners-to-over-1-lakh-in-fy26",
+        "title": "Eternal Doubles EV Delivery Partners To Over 1 Lakh In FY26",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "No exchange filing or official Eternal release about the change; everything rests on one PTI interview with the CSO.",
+      "The new deadline is not set; 2035 is only a possibility tied to national EV policy.",
+      "The current EV share is unclear: 12–13% (Dec 2025 assessment), about 10% in other reports, 13.5% of food orders (Sahi), and '2 lakh+ EV riders as of 30 Sept 2026' in one unverified report.",
+      "FY26 EV figures (1 lakh+ EV partners, 132.3 million versus 228 million EV deliveries) need checking against the Eternal FY26 annual report/BRSR.",
+      "1.5 lakh → 12 lakh is not like-for-like (Zomato-only in 2021 versus Zomato + Blinkit now).",
+      "Whether Swiggy still holds its reported 2030 all-EV target is unverified.",
+      "No rider-level cost figures (EV rental ₹/week versus petrol cost) were found in the reporting."
+    ],
+    "story": {
+      "twists": [
+        {
+          "fact": "To keep 12 lakh riders working each month, Eternal has to recruit about 30 lakh new people every year, which is 2.5 times its whole active fleet.",
+          "why": "Viewers think of a 'fleet' as fixed vehicles the company owns. In fact it is a revolving door of gig workers, each arriving on their own bike, so every year the EV switch has to start again with new people.",
+          "claim": "C4",
+          "surprise": 8
+        },
+        {
+          "fact": "Eternal is already at almost double India's EV adoption rate (12–13% of its riders versus 6–7% in the market), and it is still dropping the deadline.",
+          "why": "The obvious story is 'Zomato failed at EVs'. It is actually ahead of the market; the target broke because of growth, not because of lagging.",
+          "claim": "C6",
+          "surprise": 7
+        },
+        {
+          "fact": "The company says EVs 'still make economic sense', yet it can't make them happen, because it doesn't own the bikes. Riders buy their own, and Eternal pays EV and petrol riders the same.",
+          "why": "If something is cheaper, people assume a company would just mandate it. Here the company can't, because the buyer is the rider, not Zomato.",
+          "claim": "C10",
+          "surprise": 7
+        }
+      ],
+      "names": [
+        {
+          "name": "Eternal Ltd",
+          "what": "parent of Zomato, Blinkit and Hyperpure",
+          "claim": "C3"
+        },
+        {
+          "name": "Zomato",
+          "what": "made the 100% EV by 2030 pledge on 5 June 2021",
+          "claim": "C1"
+        },
+        {
+          "name": "Blinkit",
+          "what": "quick-commerce arm whose riders pushed the base to 12 lakh",
+          "claim": "C3"
+        },
+        {
+          "name": "Anjalli Ravi Kumar",
+          "what": "Eternal chief sustainability officer who told PTI 2030 'doesn't look feasible'",
+          "claim": "C2"
+        },
+        {
+          "name": "Climate Group EV100",
+          "what": "global corporate EV pledge Zomato joined, the first food delivery company to do so",
+          "claim": "C1"
+        },
+        {
+          "name": "Hyperpure",
+          "what": "Eternal's B2B supply arm whose trucks will now be in the group target",
+          "claim": "C9"
+        },
+        {
+          "name": "EV Bazaar",
+          "what": "Zomato event that shows riders EV models",
+          "claim": "C10"
+        }
+      ],
+      "winners": [
+        {
+          "who": "Eternal",
+          "gain": "drops a hard public deadline it could miss, and keeps growth speed without forcing riders into EVs"
+        },
+        {
+          "who": "Riders who can't afford an EV",
+          "gain": "are not shut out of delivery work by a mandate (Kumar's stated reason)"
+        }
+      ],
+      "losers": [
+        {
+          "who": "City air and climate goals",
+          "loss": "up to about 5 more years of petrol two-wheeler delivery traffic if the date moves from 2030 to 2035 (no ₹ figure reported)"
+        },
+        {
+          "who": "Petrol-bike riders",
+          "loss": "keep paying higher fuel costs per km, because EV purchase is left to them (no ₹ figure reported)"
+        }
+      ],
+      "viewerStake": "The rider bringing your Zomato order or Blinkit groceries is usually paying for their own bike and fuel. The biggest delivery platform is now saying it can't promise its lakhs of riders an affordable EV, so most of the scooters on your street stay petrol for years longer. That keeps the noise and fumes in your colony and keeps rising fuel prices on the rider's earnings.",
+      "human": {
+        "who": "Anjalli Ravi Kumar, Eternal chief sustainability officer",
+        "detail": "Told PTI: 'I'm not in a position to make that guarantee, and I don't know when I will.' This is about promising EV access to 30 lakh new riders a year across 900 cities. No individual rider is named in the reporting.",
+        "claim": "C5"
+      },
+      "why": {
+        "text": "Eternal doesn't own the bikes: riders bring their own and turn over so fast that about 30 lakh new people join each year. Growth keeps refilling the fleet with petrol bikes faster than the company can convert them.",
+        "claim": "C4"
+      },
+      "watch": [
+        {
+          "what": "Eternal announcing its revised group-wide EV deadline (2035 is being considered)",
+          "when": "not yet scheduled",
+          "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/"
+        }
+      ],
+      "proof": [
+        {
+          "kind": "headline",
+          "outlet": "Inc42",
+          "date": "2026-11-16",
+          "text": "Eternal Rethinks 2030 Deadline For Fully Electric Delivery Fleet",
+          "url": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/"
+        },
+        {
+          "kind": "headline",
+          "outlet": "Restaurant India",
+          "date": "2026-11-16",
+          "text": "Eternal Reconsiders 2030 EV Delivery Target as Zomato, Blinkit Fleet Expands to 12 Lakh Riders",
+          "url": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659"
+        },
+        {
+          "kind": "headline",
+          "outlet": "YourStory",
+          "date": "2026-11-15",
+          "text": "Zomato-parent Eternal reworking 2030 EV delivery target amid fleet expansion, EV adoption",
+          "url": "https://yourstory.com/2026/11/zomato-eternal-reworks-ev-delivery-target-fleet-expansion-evolving-adoption"
+        },
+        {
+          "kind": "quote",
+          "outlet": "PTI via Restaurant India",
+          "date": "2026-11-16",
+          "text": "To maintain a base of 12 lakh riders a month, I need to onboard 30 lakh people a year.",
+          "url": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659"
+        },
+        {
+          "kind": "quote",
+          "outlet": "PTI via Restaurant India",
+          "date": "2026-11-16",
+          "text": "I'm not in a position to make that guarantee, and I don't know when I will.",
+          "url": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659"
+        }
+      ],
+      "photos": [
+        "Zomato delivery rider on a scooter in an Indian city",
+        "Blinkit delivery rider",
+        "electric scooter battery swapping station India",
+        "Zomato delivery partners waiting outside a restaurant",
+        "Delhi traffic two-wheelers"
+      ],
+      "strength": 6,
+      "strengthNote": "The 30 lakh-a-year churn twist, the company being ahead of the market but still missing, and a named CSO quote are strong. The viewer stake is indirect (air, riders' costs, not the viewer's own wallet), and there is no rupee figure or dated next step."
+    },
+    "verdict": "go",
+    "verdictNote": "The premise holds on the core: the 2030 all-EV pledge is being dropped for growth reasons, backed by an on-record CSO quote in several outlets. Fix the hook to say 'riders 8 guna' (1.5 → 12 lakh, Zomato then versus Zomato + Blinkit now), not 'business 8 guna', and lead with the 30 lakh-a-year churn twist. The viewer stake is the reel's weakest part and needs careful framing.",
+    "model": "default",
+    "doneAt": "2026-11-23T04:41:21.834Z",
+    "basedOn": "047c7d3b67f7"
+  },
+  "draft": {
+    "title": "Why Zomato's 2030 all-electric delivery promise is slipping",
+    "hooks": [
+      "Zomato's all-EV 2030 promise: 'doesn't look feasible.' Why's your delivery staying petrol?",
+      "30 lakh new riders yearly. Why can't Zomato's EV promise keep up?",
+      "Zomato's 2030 EV promise slips. Why does your rider stay on petrol?",
+      "Your Zomato order: 7 in 8 riders still aren't electric. Why?"
+    ],
+    "hook": 0,
+    "script": "Zomato's all-EV 2030 promise: 'doesn't look feasible.' Why's your delivery staying petrol? By Eternal's count, about 1 in 8 riders is electric. Still double the market. In June 2021, Zomato promised all-electric deliveries by 2030. Then, Zomato had 1.5 lakh riders a month. Now, with Blinkit, parent Eternal says 12 lakh. Sustainability chief Anjalli Ravi Kumar told PTI 2030 'doesn't look feasible'. On EV access in 900 cities: 'I'm not in a position to make that guarantee, and I don't know when I will.' The twist? Eternal says keeping that many means onboarding 30 lakh new people a year. That's 2.5 times its whole fleet. Eternal doesn't own the bikes. New riders bring whatever they already ride. EV and petrol riders earn the same, Eternal says, so nobody is paid to switch. So your street's scooters stay petrol. Watch for Eternal's group-wide deadline: 2035 is being considered, not announced.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "Zomato's all-EV 2030 promise: 'doesn't look feasible.'",
+        "status": "verified",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "Rests on C2, a company claim. The quote is attributed to the CSO via PTI later in the script."
+      },
+      {
+        "claim": "By Eternal's count, about 1 in 8 riders is electric.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C6, a company claim (12–13% of delivery partners, assessment around Dec 2025), attributed as 'by Eternal's count'. 1 in 8 is 12.5%. Other reports give about 10% or 13.5%, so the on-screen figure should read '12–13% (Eternal, ~Dec 2025)'."
+      },
+      {
+        "claim": "Still double the market.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C6, Eternal's own comparison (6–7% EV penetration in the wider market, 'almost double'). It stays in the 'By Eternal's count' sentence chain."
+      },
+      {
+        "claim": "In June 2021, Zomato promised all-electric deliveries by 2030.",
+        "status": "verified",
+        "source": "https://www.theclimategroup.org/our-work/news/world-environment-day-zomato-commits-100-electric-vehicle-adoption-2030-joins-climate",
+        "note": "Rests on C1 (5 June 2021, 100% EV delivery fleet by 2030, EV100)."
+      },
+      {
+        "claim": "Then, Zomato had 1.5 lakh riders a month.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C3, a company claim: monthly active riders when the target was set, Zomato only."
+      },
+      {
+        "claim": "Now, with Blinkit, parent Eternal says 12 lakh.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C3, a company claim (about 12 lakh monthly active riders across Zomato and Blinkit, Nov 2026). 'With Blinkit' flags that it is not like-for-like with 2021. The sheet's 'business grew 8x' (C15, wrong) is not used."
+      },
+      {
+        "claim": "Sustainability chief Anjalli Ravi Kumar told PTI 2030 'doesn't look feasible'.",
+        "status": "verified",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "Rests on C2, an attributed company statement in a PTI interview (around 15–16 Nov 2026). There is no exchange filing."
+      },
+      {
+        "claim": "On EV access in 900 cities: 'I'm not in a position to make that guarantee, and I don't know when I will.'",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C5, a verbatim quote via PTI, attributed to Kumar."
+      },
+      {
+        "claim": "Eternal says keeping that many means onboarding 30 lakh new people a year.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C4, a company claim attributed with 'Eternal says' (to keep 12 lakh a month, onboard 30 lakh a year)."
+      },
+      {
+        "claim": "That's 2.5 times its whole fleet.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Our arithmetic on C3 and C4: 30 lakh ÷ 12 lakh monthly active riders = 2.5."
+      },
+      {
+        "claim": "Eternal doesn't own the bikes. New riders bring whatever they already ride.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C10, a company claim (riders mostly arrange their own vehicles). The sentences continue into the attributed 'Eternal says' line."
+      },
+      {
+        "claim": "EV and petrol riders earn the same, Eternal says, so nobody is paid to switch.",
+        "status": "verified",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "Rests on C10, a company claim (equal pay for EV and petrol riders). 'Nobody is paid to switch' follows directly from equal pay. The EV rentals and EV Bazaar are left out for length."
+      },
+      {
+        "claim": "So your street's scooters stay petrol.",
+        "status": "unclear",
+        "source": "https://www.restaurantindia.in/news/eternal-reconsiders-2030-ev-delivery-target-as-zomato-blinkit-fleet-expands-to-12-lakh-riders.n17659",
+        "note": "An inference from C6 (about 7 in 8 riders not on EVs) and C2/C8 (the deadline is moving). It is a consequence with no number, not a stated fact."
+      },
+      {
+        "claim": "Watch for Eternal's group-wide deadline: 2035 is being considered, not announced.",
+        "status": "verified",
+        "source": "https://inc42.com/buzz/eternal-rethinks-2030-deadline-for-fully-electric-delivery-fleet/",
+        "note": "Rests on C8 (a forecast: possibly 2035, depends on national EV policy, not announced) and C9 (a group-wide target, including Hyperpure). No date has been set for the announcement, so none is given."
+      }
+    ],
+    "angle": "Follow the churn: Eternal says it has to recruit 30 lakh new riders a year to keep 12 lakh, so growth keeps refilling the fleet with bikes it doesn't own",
+    "review": {
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 7
+      },
+      "verdict": "revise",
+      "score": 7,
+      "words": 149,
+      "oneLine": "The story holds up: a named CSO, the churn twist at ~64% with its why (riders bring their own bikes, same pay). It's held back by a hook with no number, the 'doesn't look feasible' quote used twice, a weak viewer stake and an ending that just repeats a possibility.",
+      "notes": {
+        "hook": "It names Zomato, quotes the admission and asks a question, which is good. But there's no shock number in the first ~6 words. 'Your delivery staying petrol' is a soft stake, and the first beat is the quote, which comes back later in full. The strongest fact we can state honestly, roughly 7 in 8 riders still not electric, is pushed to line 2.",
+        "story": "There is one clear question (why does your delivery stay petrol?). It gets a late answer: the twist lands at ~95/149 words and the why follows in plain lines (doesn't own the bikes, same pay). A real person, Anjalli Ravi Kumar, is named in the first half. Weak spots: (1) 'doesn't look feasible' is said twice, which wastes the 5–10 s beat. (2) The long verbatim quote stalls the build-up just before the twist. (3) The ending is a 'what to watch', but 2035 is 'being considered, not announced', so it trails off instead of landing on a consequence. The viewer stake ('your street's scooters') is vague. That caps story at 7.",
+        "clarity": "Mostly easy to follow. Problems: 'double the market' doesn't say which market or give the figure. '1.5 lakh riders a month' should say monthly active riders, Zomato only. 'Nobody is paid to switch' overstates the brief: Eternal offers EV rentals and EV Bazaar, and only the pay is equal, so 'paid extra' is the accurate version. '2.5 times its whole fleet' works only if 'fleet' clearly means the 12 lakh monthly active riders."
+      },
+      "fixes": [
+        {
+          "where": "S01 hook (line 1–2)",
+          "problem": "No number up front, the stake is soft, and the quote is used again later.",
+          "fix": "Your Zomato order: 7 in 8 riders still aren't electric. And the 2030 all-EV promise? Why is it slipping?"
+        },
+        {
+          "where": "Line: 'Sustainability chief Anjalli Ravi Kumar told PTI 2030 'doesn't look feasible'. On EV access in 900 cities: 'I'm not in a position to make that guarantee, and I don't know when I will.''",
+          "problem": "This repeats the hook quote, and the long quote stalls the build just before the twist (~25 words).",
+          "fix": "Eternal's sustainability chief, Anjalli Ravi Kumar, told PTI 2030 'doesn't look feasible.' EV access across 900 cities? 'I'm not in a position to make that guarantee.'"
+        },
+        {
+          "where": "Line: 'By Eternal's count, about 1 in 8 riders is electric. Still double the market.'",
+          "problem": "'The market' has no scope or figure, and the 1-in-8 stat now sits in the hook.",
+          "fix": "That's still about double the wider market's 6–7%, Eternal says. So it isn't lagging. Growth broke the promise."
+        },
+        {
+          "where": "Line: 'EV and petrol riders earn the same, Eternal says, so nobody is paid to switch.'",
+          "problem": "The brief says Eternal offers EV rentals, so 'nobody is paid to switch' overstates it.",
+          "fix": "EV and petrol riders earn the same, Eternal says. Rentals exist, but nobody is paid extra to switch."
+        },
+        {
+          "where": "Ending: 'So your street's scooters stay petrol. Watch for Eternal's group-wide deadline: 2035 is being considered, not announced.'",
+          "problem": "The stake is vague and the ending trails off. It needs a concrete consequence plus the thing to watch, stated honestly.",
+          "fix": "Every year, 30 lakh new riders arrive on bikes they already own, so the switch starts from scratch. Watch for Eternal's new group-wide deadline: 2035 is being considered, nothing announced yet."
+        }
+      ],
+      "rounds": [
+        {
+          "at": "2026-11-23T04:44:04.318Z",
+          "kind": "drafts",
+          "scores": [
+            {
+              "hook": 6,
+              "story": 7,
+              "clarity": 7
+            },
+            {
+              "hook": 5,
+              "story": 6,
+              "clarity": 6
+            }
+          ],
+          "picked": 1
+        },
+        {
+          "at": "2026-11-23T04:45:33.689Z",
+          "kind": "rewrite 1",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 7,
+              "clarity": 6
+            }
+          ],
+          "kept": true
+        },
+        {
+          "at": "2026-11-23T04:47:14.251Z",
+          "kind": "rewrite 2",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 7,
+              "clarity": 7
+            }
+          ],
+          "kept": true
+        }
+      ],
+      "alternative": {
+        "angle": "Start with the viewer's petrol delivery: Zomato is ahead of India on EVs and EVs still pay off, yet the date slips because riders buy their own bikes",
+        "title": "Ahead on EVs, but Zomato's 2030 promise is slipping",
+        "scores": {
+          "hook": 5,
+          "story": 6,
+          "clarity": 6
+        }
+      }
+    },
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-23T04:41:58.065Z",
+    "writtenAt": "2026-11-23T04:47:14.251Z",
+    "researchVersion": 1
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nodate-car-navigation-predicts-destination-from-calendar",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Car navigation predicts destination from calendar",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Automotive / AI",
+    "hook": "Car ko aapki destination aapse pehle kaise pata?",
+    "mystery": "When convenience knows your plans, how much personal data does it need?",
+    "viral": "Convenience + privacy",
+    "why": "Calendar data can power driving assistance",
+    "angle": "Prediction trades privacy for frictionless navigation",
+    "numbers": "",
+    "companies": "",
+    "visual": "Calendar → map route",
+    "source1": "Google",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "9310eb913182",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

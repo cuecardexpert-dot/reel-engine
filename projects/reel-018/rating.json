@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-20T15:31:38.714Z",
+      "file": "projects/reel-018/renders/v1-newsprint.mp4",
+      "overall": 5.1,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 4,
+        "story": 6,
+        "visuals": 5,
+        "pacing": 5,
+        "clarity": 6,
+        "polish": 5
+      },
+      "notes": {
+        "hook": "At 0.1 s the frame is almost empty, with only a grey 'Cola playbook, new aisle'. There's no ₹5, no Britannia and no question until about 4 s. Nothing makes you stop scrolling.",
+        "story": "There's a real question (why not the Campa play?), a twist (Britannia raised prices) and a reframe ('margin war'). But the viewer stake only arrives at 1:16, and story.md is missing.",
+        "visuals": "The map, ₹10 vs ₹20 bars and results card carry real data. But 0:25 (tiny logos), 0:28 (plain red) and 0:40 (blank) are near-empty. There's no face and no real headline.",
+        "pacing": "Most cuts land about every 3 s. But the map holds from 0:10 to 0:16 with almost no change, and the red flash and blank frames around 0:28 and 0:40 are dead beats.",
+        "clarity": "Easy to follow overall. 'EBITDA margin' isn't explained for a general viewer. The CEO quote is paraphrased, and the source lines are too small to read on a phone.",
+        "polish": "The 2–3 word caption chunks often split phrases ('much of the', 'and it's only'), and emphasis is on almost every chunk. The bottom 40% of most frames is empty space."
+      },
+      "best": [
+        "S12 'Price war ≠ Margin war' is a sharp reframe that pays off the ₹5 floor question",
+        "S14 'Check the grams' gives a concrete action for the viewer, with a good pack-label visual"
+      ],
+      "fixes": [
+        {
+          "where": "S01–S02 / 0:00–0:04",
+          "problem": "Frame 1 is nearly blank and the hook has no number, no Britannia and no question. The ₹5 floor only appears at 0:07.",
+          "fix": "Open on the giant ₹5 with Reliance vs Britannia logos already in motion. Voice: 'Reliance wants to undercut Britannia's ₹5 biscuit. Is there any room below ₹5?' Move the Campa line after that."
+        },
+        {
+          "where": "S05–S06, S08 / 0:25–0:31, 0:40",
+          "problem": "Dead frames: the trade-margin chart is tiny logos on white, 0:28 is a plain red slab, and 0:40 is blank before the +3.5% appears.",
+          "fix": "Make S05 a large margin comparison (Campa trade margin vs Coke/Pepsi, with numbers). Replace the red flash with the SAME PLAY? card from frame 1, and have +3.5% on screen at the S08 cut."
+        },
+        {
+          "where": "All scenes / captions + lower half",
+          "problem": "No A-roll or face. Captions break phrases mid-thought and emphasise nearly every chunk. The bottom half of most frames is empty.",
+          "fix": "Add pip presenter or twin bubble. Caption full phrases of 4–6 words with one highlight per line. Scale graphics so they fill the frame down to the caption band, and use a real Reuters/BW headline card as proof in S07."
+        }
+      ],
+      "oneLine": "Smart margin-war angle, but it opens on a blank frame with no ₹5 shock, and the half-empty slides make it feel like a slideshow, not a reel.",
+      "costUsd": 0.25775840000000005,
+      "frames": "projects/reel-018/review/v1/frames.jpg"
+    }
+  ]
+}

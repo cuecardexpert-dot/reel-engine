@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261025-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-25",
+    "story": "Nearly four-fifths of India's approved semiconductor investment is concentrated in Gujarat",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 92,
+    "type": "explainer",
+    "category": "Business Mystery / Semiconductor Clusters",
+    "hook": "India ke semiconductor projects 6 states mein spread hain. Sounds diversified. But ₹1.64 lakh crore approved investment mein around ₹1.29 lakh crore Gujarat mein hai—almost four-fifths. Chip factories ek hi jagah cluster kyun karte hain?",
+    "mystery": "India wants a national semiconductor ecosystem—so why is almost 80% of approved investment clustering in one state?",
+    "viral": "₹1.64L cr scale + Gujarat concentration + chip-factory visuals + state competition + hidden cluster economics",
+    "why": "Financial Express reports 12 approved semiconductor projects across six states with more than ₹1.64 lakh crore committed, while Gujarat accounts for about ₹1.29 lakh crore, led by Tata-PSMC's ₹91,526 crore Dholera fab and multiple Sanand projects.",
+    "angle": "Semiconductor ecosystems benefit from clustering because fabs need reliable power/water, specialised suppliers, engineers, clean-room services and logistics. State incentives can create a self-reinforcing winner-takes-more geography.",
+    "numbers": "",
+    "companies": "",
+    "visual": "India map with 6 states → ₹1.64L cr total → Gujarat lights up ₹1.29L cr → zoom into Dholera/Sanand → supplier cluster flywheel",
+    "source1": "",
+    "source2": "",
+    "caveats": "Approved/committed investment is not the same as capital already spent or production already operating; one widely shared project graphic omitted one UP project.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "6b3a494b030f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.167Z",
+  "sheet": {
+    "id": "IB-20261025-06",
+    "row": 100,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

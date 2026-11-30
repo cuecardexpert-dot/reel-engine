@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261109-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-09",
+    "story": "CERT-In warns AI-assisted attackers target NBFC and fintech payment systems over weekends",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "versus",
+    "category": "Business Mystery / Cybersecurity",
+    "hook": "Bank holidays mein payments rukte nahi. CERT-In warn kar raha hai AI tools use karne wale attackers NBFC aur fintech disbursement systems ko weekends par target kar rahe hain. Why weekends?",
+    "mystery": "Why do attackers target non-bank lenders on weekends, and how does AI change the economics of cyberattacks?",
+    "viral": "AI threat + weekend timing + money movement + invisible payment infrastructure",
+    "why": "Financial apps and lenders hold customer money and sensitive information; attacks on disbursement systems can disrupt trust.",
+    "angle": "Attackers can automate reconnaissance and exploit slower weekend detection; CERT-In did not attribute specific incidents or losses to this group.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Friday evening clock → AI automation → lender API/payment rails → Monday detection",
+    "source1": "https://www.reuters.com/legal/government/india-flags-chinese-linked-ai-tools-hacking-campaign-against-financial-firms-2026-11-05/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3bbf696c5205",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.269Z",
+  "sheet": {
+    "id": "IB-20261109-01",
+    "row": 171,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 31 words"
+    ]
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "id": "ib-20261120-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Mumbai-Ahmedabad bullet train estimate reaches ₹2.03 lakh crore; ₹92,761 crore spent without a firm completion date",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Infrastructure",
+    "hook": "Bullet train ka budget ₹1.08 lakh crore se ₹2.03 lakh crore hua, phir bhi completion date unclear kyun?",
+    "mystery": "Why did the rail project's cost nearly double without a firm completion date?",
+    "viral": "Cost escalation + taxpayer money + delayed promise",
+    "why": "Taxpayers and future passengers bear the costs of infrastructure delays and redesign.",
+    "angle": "Land acquisition, signalling choices and domestic trainset sourcing can change total costs long before passengers arrive.",
+    "numbers": "₹1.08 lakh crore original estimate (project baseline); ₹2.03 lakh crore revised estimate (Nov 2026 RTI reporting); ₹92,761 crore spent (as of Mar 2026); 508 km corridor (project length)",
+    "companies": "NHSRCL, BEML",
+    "visual": "Original versus revised project cost bars with timeline and 508-km route",
+    "source1": "https://www.livemint.com/industry/infrastructure/mumbaiahmedabad-bullet-train-cost-nearly-doubles-to-rs-2-03-lakh-crore-rs-92-761-crore-spent-so-far-report/amp-11795020027969.html",
+    "source2": "https://www.moneycontrol.com/city/mumbai-ahmedabad-bullet-train-cost-nearly-doubles-to-rs-2-03-lakh-crore-no-completion-date-yet-report-article-14084642.html",
+    "caveats": "Figures reported from NHSRCL RTI via Deccan Herald; revised estimate and completion timeline are not a confirmed final project outcome.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T02:55:07.752Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T12:27:34.559Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T12:30:02.610Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T12:32:50.681Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T12:33:43.931Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-20T12:38:59.281Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261120-01",
+    "row": 32
+  },
+  "hash": "93ed3057fdd5",
+  "importedAt": "2026-11-20T02:55:07.752Z",
+  "updatedAt": "2026-11-22T11:43:19.995Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-20T12:27:34.559Z",
+    "event": "In November 2026, Deccan Herald (with The Wire and Metro Rail Today) reported an NHSRCL reply to an RTI request. It put the revised cost of the 508-km Mumbai–Ahmedabad High Speed Rail corridor at ₹2,02,797 crore (about ₹2.03 lakh crore), against an initial ₹1,08,000 crore, with ₹92,761 crore spent as of March 2026. NHSRCL said the completion date 'can be ascertained after the award of all contract packages'. It refused to share India–Japan records on the signalling and trainset disputes, citing a non-disclosure agreement and the RTI Act's exemption for information from foreign governments.",
+    "eventDate": "2026-11",
+    "premise": {
+      "holds": "partly",
+      "note": "The cost nearly doubling is solid. The revised figure has risen over 2026: about ₹1.98 lakh crore (Railway Board, early 2026), around ₹2 lakh crore (Oct 2026 reports), now ₹2.03 lakh crore (RTI, Nov 2026). The ministry told Parliament in March 2026 that the revised estimate was 'under approval', and I found no report of Cabinet approval. 'No firm completion date' needs care. NHSRCL's RTI reply gives no date, but the Railways Minister has publicly targeted the first section (Surat–Vapi, about 97–100 km) for August 2027 and the full corridor for December 2029. The reel should say 'no officially committed date', not 'no one knows'."
+    },
+    "mechanism": "The original number was never a full price. The ministry's breakdown to the Parliamentary Standing Committee (March 2026) shows that much of the jump comes from items left out of the 2015 preliminary estimate: taxes and cess (₹29,330 cr), indigenous trainsets plus ETCS signalling (₹16,500 cr), utility shifting, station approaches, power, ticketing and forest charges. On top of those come inflation and input costs (₹19,084 cr) and land acquisition and rehabilitation (₹16,695 cr, driven by urban land prices, especially in Mumbai). Delay multiplies everything: land acquisition stalled in Maharashtra, Covid hit, and the India–Japan dispute over trainsets and signalling stretched a 2022–23 target to 2027–29. Every year of delay re-prices the remaining work. Switching to domestic BEML B28 trains (the Japanese E10 is unlikely before 2034) and a European-Indian signalling joint venture changed the procurement mid-way. The Centre plans to fund the overrun from the budget rather than a fresh JICA loan, so taxpayers carry the gap.",
+    "claims": [
+      {
+        "claim": "Revised cost estimate is ₹2,02,797 crore (about ₹2.03 lakh crore), up from ₹1,08,000 crore",
+        "kind": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "From an NHSRCL RTI reply as reported by Deccan Herald (paywalled/403, exact figure seen in a search snippet), The Wire and Metro Rail Today. The RTI reply itself is a primary document I couldn't see. Show it as 'as per RTI reply'."
+      },
+      {
+        "claim": "₹92,761 crore spent as of March 2026",
+        "kind": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "Reported from the RTI. It is slightly inconsistent with the MoSPI/Lok Sabha figure of ₹90,966 crore for June 2026, so the two may be measured differently. Use one number, with its source and date."
+      },
+      {
+        "claim": "Cost has nearly doubled",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25",
+        "note": "About 88% above ₹1.08 lakh crore. Earlier reports in 2026 said about 83% (₹1.98 lakh crore)."
+      },
+      {
+        "claim": "There is no firm completion date",
+        "kind": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "True of NHSRCL's RTI reply ('after the award of all contract packages'). But the minister targets August 2027 for the first section and December 2029 for the full corridor, so add that context."
+      },
+      {
+        "claim": "Full corridor to be completed by December 2029; first run Surat–Vapi in August 2027",
+        "kind": "forecast",
+        "source": "https://swarajyamag.com/infrastructure/mumbaiahmedabad-bullet-train-indias-first-high-speed-rail-corridor-reaches-61-per-cent-physical-progress-rs-90966-crore-spent-so-far",
+        "note": "Government target attributed to Railways Minister Vaishnaw. Business Today says the first section is expected in December 2027."
+      },
+      {
+        "claim": "Cost rose due to items not in the initial estimate (taxes/cess, trainsets + signalling, utilities), inflation, and land costs",
+        "kind": "company-claim",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/",
+        "note": "Railway Ministry's explanation to the Parliamentary Standing Committee on Railways (report tabled 10 March 2026)."
+      },
+      {
+        "claim": "The initial estimate was preliminary; the updated estimate is comparable to global benchmarks; the burden is not on Indian Railways alone",
+        "kind": "company-claim",
+        "source": "https://theprint.in/india/cost-escalation-of-bullet-train-project-not-entirely-on-railways-nhsrcl/2870824",
+        "note": "NHSRCL statement of 5 March 2026, issued in reply to a Congress post. Use it as the fairness beat."
+      },
+      {
+        "claim": "Cost could exceed ₹2.5 lakh crore; the overrun will be raised as costly debt",
+        "kind": "allegation",
+        "source": "https://theprint.in/india/cost-escalation-of-bullet-train-project-not-entirely-on-railways-nhsrcl/2870824",
+        "note": "Congress claim (the ₹2.5 lakh crore figure appears in search summaries). NHSRCL called it speculative. Don't use it as fact."
+      },
+      {
+        "claim": "Domestic BEML trainsets replace the Japanese Shinkansen at launch; first trainset dispatch planned for February 2027",
+        "kind": "company-claim",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "B28 design for 250–280 kmph (sources differ). The E10 is not expected before 2034 (Business Today)."
+      },
+      {
+        "claim": "India and Japan differed on signalling and trainsets; NHSRCL withheld the correspondence",
+        "kind": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "The refusal itself is verified. What the dispute actually was is not public."
+      },
+      {
+        "claim": "Railways will absorb about ₹90,000 crore of escalation without a fresh JICA loan",
+        "kind": "unverified",
+        "source": "https://deshgujarat.com/2026/03/04/railways-may-skip-extra-jica-funding-for-ahmedabad-mumbai-bullet-train-cost-overrun",
+        "note": "Media reports citing officials, March 2026. No official funding decision seen."
+      },
+      {
+        "claim": "Original estimate ₹1.08 lakh crore",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25",
+        "note": "Widely cited sanctioned baseline. The ministry's December 2015 feasibility figure was ₹97,636 crore, so don't mix the two baselines."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "₹2,02,797 crore (~₹2.03 lakh crore)",
+        "what": "revised estimated cost",
+        "period": "per NHSRCL RTI reply, reported Nov 2026",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026"
+      },
+      {
+        "value": "₹1,08,000 crore (₹1.08 lakh crore)",
+        "what": "original estimated cost",
+        "period": "project baseline (sanctioned ~2017)",
+        "source": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25"
+      },
+      {
+        "value": "₹92,761 crore",
+        "what": "cumulative expenditure",
+        "period": "as of March 2026 (RTI)",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026"
+      },
+      {
+        "value": "₹86,939 crore",
+        "what": "cumulative expenditure",
+        "period": "as of 31 Dec 2025 (Lok Sabha reply, Feb 2026)",
+        "source": "https://deshgujarat.com/2026/02/12/₹86939-crore-spent-on-mumbai-ahmedabad-bullet-train-project-till-dec-2025-govt"
+      },
+      {
+        "value": "₹90,966.89 crore; 61% physical progress",
+        "what": "expenditure and physical progress",
+        "period": "MoSPI flash report for June 2026 (reported 29 Jul 2026)",
+        "source": "https://swarajyamag.com/infrastructure/mumbaiahmedabad-bullet-train-indias-first-high-speed-rail-corridor-reaches-61-per-cent-physical-progress-rs-90966-crore-spent-so-far"
+      },
+      {
+        "value": "₹97,636 crore",
+        "what": "initial feasibility-report estimate",
+        "period": "Dec 2015",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/"
+      },
+      {
+        "value": "₹29,330 crore",
+        "what": "taxes and cess not in initial estimate",
+        "period": "ministry to Standing Committee, Mar 2026",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/"
+      },
+      {
+        "value": "₹16,500 crore",
+        "what": "indigenous trainsets + ETCS signalling not in initial estimate",
+        "period": "ministry to Standing Committee, Mar 2026",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/"
+      },
+      {
+        "value": "₹19,084 crore",
+        "what": "inflation and input-cost increase",
+        "period": "ministry to Standing Committee, Mar 2026",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/"
+      },
+      {
+        "value": "₹16,695 crore",
+        "what": "land acquisition, R&R increase",
+        "period": "ministry to Standing Committee, Mar 2026",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/"
+      },
+      {
+        "value": "508 km",
+        "what": "corridor length",
+        "period": "project spec",
+        "source": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25"
+      },
+      {
+        "value": "2023 → Aug 2027 (first section) / Dec 2029 (full)",
+        "what": "original vs current target timelines",
+        "period": "original target vs minister's 2025–26 statements",
+        "source": "https://swarajyamag.com/infrastructure/mumbaiahmedabad-bullet-train-indias-first-high-speed-rail-corridor-reaches-61-per-cent-physical-progress-rs-90966-crore-spent-so-far"
+      }
+    ],
+    "companies": [
+      "NHSRCL",
+      "BEML",
+      "JICA"
+    ],
+    "sources": [
+      {
+        "url": "https://www.deccanherald.com/india/cost-of-ahmedabad-mumbai-bullet-train-project-nearly-doubles-to-rs-2-lakh-crore-rti-4221921",
+        "title": "Cost of Ahmedabad-Mumbai bullet train project nearly doubles to Rs 2 lakh crore: RTI (Deccan Herald; page blocked, seen in search)",
+        "primary": false
+      },
+      {
+        "url": "https://thewire.in/government/at-rs-2-lakh-crore-cost-of-the-ahmedabad-mumbai-bullet-train-has-nearly-doubled-its-original-estimate",
+        "title": "At Rs 2 Lakh Crore, Cost of the Ahmedabad-Mumbai Bullet Train Has Nearly Doubled (The Wire; body not readable)",
+        "primary": false
+      },
+      {
+        "url": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "title": "Mumbai–Ahmedabad Bullet Train cost rises to ₹2.03 lakh crore; ₹92,761 crore spent by March 2026 (Metro Rail Today, 18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/",
+        "title": "Bharat-made B28 trains to run on Mumbai–Ahmedabad corridor (ministry figures via Parliamentary Standing Committee report, 11 Mar 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://theprint.in/india/cost-escalation-of-bullet-train-project-not-entirely-on-railways-nhsrcl/2870824",
+        "title": "Cost escalation of bullet train project not entirely on railways: NHSRCL (PTI, 5 Mar 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25",
+        "title": "Rs 1.08 lakh crore to Rs 2 lakh crore: why India's bullet train costs have surged (Business Today, 25 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://swarajyamag.com/infrastructure/mumbaiahmedabad-bullet-train-indias-first-high-speed-rail-corridor-reaches-61-per-cent-physical-progress-rs-90966-crore-spent-so-far",
+        "title": "Bullet train reaches 61% physical progress, Rs 90,966 crore spent (Swarajya, 29 Jul 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://deshgujarat.com/2026/02/12/₹86939-crore-spent-on-mumbai-ahmedabad-bullet-train-project-till-dec-2025-govt",
+        "title": "₹86,939 crore spent till Dec 2025: Govt (Lok Sabha reply)",
+        "primary": false
+      },
+      {
+        "url": "https://deshgujarat.com/2026/03/04/railways-may-skip-extra-jica-funding-for-ahmedabad-mumbai-bullet-train-cost-overrun",
+        "title": "Railways may skip extra JICA funding for bullet train cost overrun (DeshGujarat, 4 Mar 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.livemint.com/industry/infrastructure/mumbaiahmedabad-bullet-train-cost-nearly-doubles-to-rs-2-03-lakh-crore-rs-92-761-crore-spent-so-far-report/amp-11795020027969.html",
+        "title": "Mint report (from the sheet; not opened)",
+        "primary": false
+      },
+      {
+        "url": "https://www.moneycontrol.com/city/mumbai-ahmedabad-bullet-train-cost-nearly-doubles-to-rs-2-03-lakh-crore-no-completion-date-yet-report-article-14084642.html",
+        "title": "Moneycontrol report (from the sheet; fetch blocked)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "I couldn't see the RTI reply itself or a PIB or Parliament document stating ₹2,02,797 crore. The figure rests on press reports of the RTI.",
+      "The revised estimate is still awaiting Cabinet approval as far as I found. ₹2.03 lakh crore is an estimate, not a final cost.",
+      "₹92,761 crore by March 2026 (RTI) is higher than ₹90,966 crore by June 2026 (MoSPI/Lok Sabha). The two sources probably count spending differently. Pick one and date it.",
+      "The baseline differs between sources: ₹1.08 lakh crore (commonly cited sanction) vs ₹97,636 crore (2015 feasibility).",
+      "The ministry's itemised increases add up to about ₹1.86 lakh crore. The remaining gap to ₹2.03 lakh crore isn't explained in what I read.",
+      "The substance of the India–Japan disagreements on signalling and trainsets is withheld under an NDA.",
+      "The first-section date varies between August 2027 and December 2027 across reports, and its length between 97 and 100 km.",
+      "How the overrun will be funded (budget support vs JICA) is reported, not officially confirmed.",
+      "I couldn't open Deccan Herald, Business Standard, Moneycontrol or Mint; their claims come through search snippets and other outlets."
+    ],
+    "verdict": "go",
+    "verdictNote": "The core claims are confirmed by several independent outlets reporting the same NHSRCL RTI reply, and the ministry's own breakdown to Parliament explains the mechanism: cost items left out of the first estimate, plus the delay. Frame 'no completion date' as no officially committed date (against the minister's December 2029 target), call ₹2.03 lakh crore an unapproved revised estimate, and include NHSRCL's response as the fairness beat.",
+    "model": "default",
+    "doneAt": "2026-11-20T12:30:02.610Z",
+    "basedOn": "93ed3057fdd5"
+  },
+  "draft": {
+    "title": "Bullet train cost nearly doubles to ₹2.03 lakh crore. Why no end date?",
+    "hooks": [
+      "₹1.08 lakh crore became ₹2.03 lakh crore. And still, no official finish date. Why?",
+      "₹92,761 crore already spent on India's bullet train, and NHSRCL still won't commit to a finish date.",
+      "India's 508-km bullet train now costs almost double. The reason was missing from the first price tag."
+    ],
+    "hook": 0,
+    "script": "₹1.08 lakh crore became ₹2.03 lakh crore. And still, no official finish date. Why? This is India's first bullet train. 508 kilometres, Mumbai to Ahmedabad. By March 2026, ₹92,761 crore was already spent. That's close to the entire original budget. But ask for a deadline, and NHSRCL's RTI reply says the date can be fixed only after all contracts are awarded. It gets stranger. India and Japan disagreed on signalling and trains. NHSRCL refused to share those records. So where did the money go? The ministry says the first number was never the full price. Taxes and cess: ₹29,330 crore, left out. Trains and signalling: ₹16,500 crore. Inflation added ₹19,084 crore. Land, especially in Mumbai: ₹16,695 crore more. And NHSRCL says made-in-India BEML trains will replace Japanese ones at launch. So what do you watch? August 2027. That's the minister's target for the first stretch, Surat to Vapi. The full line, December 2029. And remember: ₹2.03 lakh crore is still an estimate. Not the final bill.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "Original estimate ₹1.08 lakh crore",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25",
+        "note": "rests on C12. This is the commonly cited sanction baseline. The 2015 feasibility figure of ₹97,636 crore is a different number and is not used."
+      },
+      {
+        "claim": "Revised estimate ₹2.03 lakh crore",
+        "status": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "rests on C1 (₹2,02,797 crore from the NHSRCL RTI, reported Nov 2026). The script calls it an estimate, not a final cost, to respect the caveat."
+      },
+      {
+        "claim": "Cost became almost double (implied by ₹1.08 → ₹2.03 lakh crore)",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25",
+        "note": "rests on C3"
+      },
+      {
+        "claim": "No official finish date; NHSRCL's RTI reply says the date can be fixed only after all contracts are awarded",
+        "status": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "rests on C4 and the RTI wording in the dossier event ('can be ascertained after the award of all contract packages'). Paraphrased, not verbatim. 'Official' is kept because the minister has public targets."
+      },
+      {
+        "claim": "India's first bullet train, 508 km, Mumbai to Ahmedabad",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25",
+        "note": "508 km is the project spec in the dossier. 'India's first high-speed rail corridor' is the Swarajya (C5) source's description."
+      },
+      {
+        "claim": "₹92,761 crore spent by March 2026",
+        "status": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "rests on C2 (RTI figure, dated March 2026). The MoSPI ₹90,966 crore figure is not used, so the two counts don't clash."
+      },
+      {
+        "claim": "That's close to the entire original budget",
+        "status": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "arithmetic on C2 and C12: ₹92,761 crore is about 86% of ₹1.08 lakh crore"
+      },
+      {
+        "claim": "India and Japan disagreed on signalling and trains; NHSRCL refused to share those records",
+        "status": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "rests on C10. The script doesn't say what the disagreement was about, because that is withheld under an NDA."
+      },
+      {
+        "claim": "The ministry says the first number was never the full price",
+        "status": "verified",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/",
+        "note": "rests on C6 (company-claim), so it is attributed to the ministry. C7 adds NHSRCL's own line that the first estimate was preliminary."
+      },
+      {
+        "claim": "Taxes and cess ₹29,330 crore, left out of the first estimate",
+        "status": "verified",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/",
+        "note": "C6 (company-claim, attributed to the ministry). Figure from the ministry's March 2026 submission to the Standing Committee."
+      },
+      {
+        "claim": "Trains and signalling ₹16,500 crore",
+        "status": "verified",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/",
+        "note": "C6 (company-claim, attributed to the ministry). Indigenous trainsets plus ETCS signalling, which were not in the initial estimate."
+      },
+      {
+        "claim": "Inflation added ₹19,084 crore",
+        "status": "verified",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/",
+        "note": "C6 (company-claim, attributed to the ministry). Covers inflation and input costs."
+      },
+      {
+        "claim": "Land, especially in Mumbai: ₹16,695 crore more",
+        "status": "verified",
+        "source": "https://deshgujarat.com/2026/03/11/bharat-made-b28-trains-to-run-on-mumbai-ahmedabad-bullet-train-corridor/",
+        "note": "C6 (company-claim, attributed to the ministry). This is the land acquisition and R&R increase. 'Especially in Mumbai' comes from the dossier mechanism (urban land prices)."
+      },
+      {
+        "claim": "NHSRCL says made-in-India BEML trains will replace Japanese ones at launch",
+        "status": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "rests on C9 (company-claim, attributed to NHSRCL)"
+      },
+      {
+        "claim": "Minister's target: first stretch Surat to Vapi by August 2027; full line December 2029",
+        "status": "verified",
+        "source": "https://swarajyamag.com/infrastructure/mumbaiahmedabad-bullet-train-indias-first-high-speed-rail-corridor-reaches-61-per-cent-physical-progress-rs-90966-crore-spent-so-far",
+        "note": "rests on C5 (forecast), framed as the minister's target. Some reports give December 2027 for the first section, so the script keeps it as a target, not a promise."
+      },
+      {
+        "claim": "₹2.03 lakh crore is still an estimate, not the final bill",
+        "status": "verified",
+        "source": "https://metrorailtoday.com/news/mumbaiahmedabad-bullet-train-cost-rises-to-203-lakh-crore-92761-crore-spent-by-march-2026",
+        "note": "rests on C1, which calls it a revised estimate, and on the caveat that it is not a confirmed final outcome. Left out on purpose: the C8 allegation (above ₹2.5 lakh crore, costly debt) and the C11 unverified budget-funding claim."
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T12:32:50.681Z",
+    "writtenAt": "2026-11-20T12:33:43.930Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-20T12:35:04.137Z",
+    "scriptHash": "d05ca27552f0",
+    "researchVersion": 1
+  },
+  "jobId": "j20261120-180859"
+}

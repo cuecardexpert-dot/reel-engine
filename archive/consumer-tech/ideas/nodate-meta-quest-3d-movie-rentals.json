@@ -1,0 +1,49 @@
+{
+  "id": "nodate-meta-quest-3d-movie-rentals",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Meta Quest 3D movie rentals",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "VR / Home Entertainment",
+    "hook": "3D movies ab VR headset mein wapas?",
+    "mystery": "Could personal 3D cinema be a reason to buy VR headsets?",
+    "viral": "Spectacle + nostalgia",
+    "why": "VR may offer new entertainment formats",
+    "angle": "Use case beyond VR gaming",
+    "numbers": "",
+    "companies": "",
+    "visual": "Cinema → Quest headset",
+    "source1": "Engadget",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "cf9847f78491",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

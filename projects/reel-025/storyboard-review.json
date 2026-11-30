@@ -1,0 +1,46 @@
+{
+  "at": "2026-11-22T14:56:29.355Z",
+  "bundle": "bundle-0ff4029459d8",
+  "overall": 6.6,
+  "verdict": "fix",
+  "scores": {
+    "hook": 7,
+    "story": 7,
+    "visuals": 6,
+    "pacing": 6,
+    "clarity": 7,
+    "polish": 6
+  },
+  "notes": {
+    "hook": "Huge red 34% moves on frame 0, but IndiGo is plain small text, 'Why?' never appears on screen, and the lower half is empty until 2 s.",
+    "story": "Clear question, asked at S03 and paid off at S08 with the rupee twist. But S10 drifts back to fuel after 'most isn't fuel', which blurs the reveal.",
+    "visuals": "The real headline, refuel photo and A320 are strong. S02 is the same card for about 10 s, and the empty space under S01 and S11 above the captions looks unfinished.",
+    "pacing": "The hook is fast, then S02 holds one layout from 0:05 to 0:15. S08, S09 and S10 each hold about 6 s with little change, so the middle sags.",
+    "clarity": "Yield per passenger-km is abstract for a casual viewer, but ₹4.69→₹6.30 helps. The ex-forex bar label is hidden, which weakens the twist's proof.",
+    "polish": "The PiP covers the 'Without forex' label at 0:37, the quote card overlaps the headline text at 0:22, and the caption chips are tiny with dark-red emphasis on black."
+  },
+  "fixes": [
+    {
+      "where": "S01 / 0:00–0:02",
+      "problem": "Frame 0 has 'IndiGo' as small plain text, no 'Why?' on screen, and the bottom half is empty until the plane photo arrives at 2 s.",
+      "fix": "Use <Logo name=\"IndiGo\"> large above the number, show the A320neo PhotoStage filling the lower half from frame 0, and change the kicker to '…yet it's losing. Why?'"
+    },
+    {
+      "where": "S02 / 0:05–0:15",
+      "problem": "One revenue-vs-loss card holds about 10 s, and only the 'Third in a row' stamp changes.",
+      "fix": "Cut at 'Third in a row' (at() on 'Third') to a full-frame BarChart of the last three quarterly losses, or a HeadlineZoom of the PTI results headline."
+    },
+    {
+      "where": "S08 / 0:35–0:41",
+      "problem": "The pip 'br' bubble covers the 'Without forex' bar label, which is the proof of the twist.",
+      "fix": "Set pip to 'bl' or none for S08 and give the bars clear labels: 'Reported ₹1,879 Cr' and 'Without rupee loss ₹724 Cr'."
+    },
+    {
+      "where": "S10–S11 / 0:48–0:58",
+      "problem": "The gauge half-frame is followed by a what-to-watch with only 2 rows and an empty upper half, and the ending is weak.",
+      "fix": "Make S11 a full-frame Timeline with three rows (1 Dec ATF revision, late-Dec holiday fares, Jan Q3 results, as `shows` promises) and put Kabir in a pip bubble instead of the half-split."
+    }
+  ],
+  "oneLine": "Strong data and a real rupee twist, but long holds in S02/S08–S11, an under-filled hook and ending, and a covered proof label would land it around 6.5. Fix these before rendering.",
+  "costUsd": 0.269957
+}

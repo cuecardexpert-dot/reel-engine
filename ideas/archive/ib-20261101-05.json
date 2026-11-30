@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261101-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-01",
+    "story": "Yulu gets 93% of revenue from renting EVs—and still lost ₹97 crore despite narrowing losses",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 92,
+    "type": "story",
+    "category": "Business Model / Shared EV Mobility",
+    "hook": "Yulu ka FY26 operating revenue ₹281 crore. Usme ₹262 crore—93%+—sirf EV rentals se. Phir bhi loss ₹96.6 crore. Electric scooter ko sell karne ke bajay rent par dena profitable banana itna difficult kyun hai?",
+    "mystery": "Can renting electric two-wheelers become a profitable mobility business once vehicles, batteries and utilisation all have to be financed?",
+    "viral": "EV familiarity + rental-vs-sale model + 93% revenue concentration + ₹97cr loss + utilisation economics",
+    "why": "Yulu FY26 operating revenue rose 18.6% to ₹281 crore; EV rental income rose 30.3% to ₹262 crore and represented more than 93% of revenue, while net loss narrowed 23% to ₹96.6 crore.",
+    "angle": "Shared EV economics depend on utilisation: the platform owns or finances assets that depreciate whether moving or idle, while charging, maintenance and redistribution continue. Higher rides per vehicle can transform the same fleet economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Yulu bike → rental clock → battery swap → idle vs riding utilisation gauge → ₹262cr rental revenue → ₹96.6cr loss",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c0052f548456",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.216Z",
+  "sheet": {
+    "id": "IB-20261101-05",
+    "row": 136,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  }
+}

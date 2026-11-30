@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261029-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-29",
+    "story": "Petronet built its petrochemical plan around Middle Eastern propane—war risk is now pushing it to consider US supply",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "versus",
+    "category": "Business Mystery / Energy Supply Chain",
+    "hook": "Petronet LNG ka new petrochemical plant Gujarat mein hoga. Raw material propane originally Middle East se aana tha. But regional supply disruption ke baad company US suppliers bhi consider kar rahi hai. Factory India mein hai—but geopolitics uska supply chain start hone se pehle hi redesign kar rahi hai.",
+    "mystery": "Why is an Indian LNG company preparing to buy one million tonnes of propane a year—and why can a war change the geography of a factory's raw material before the factory even starts?",
+    "viral": "War-to-factory chain + 1m tonnes/year + LNG-company pivot + US-vs-Middle-East sourcing + hidden petrochemical feedstock",
+    "why": "Petronet LNG plans initial bids by March for about 1 million tonnes of propane annually for its 750,000-tonne-per-year Dahej petrochemical plant, due in 2027-28. It had expected Middle Eastern supply, but regional disruptions are prompting consideration of US suppliers; it is also building large ethane/propane storage.",
+    "angle": "Industrial resilience is partly procurement optionality. Geopolitical shocks can turn a cheapest-source supply chain into a multi-source system with extra shipping and storage costs; strategic storage can become part of manufacturing economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Dahej petrochemical plant → propane pipeline → Middle East route turns red → US tanker route appears → giant storage tanks → 1m tonnes/year",
+    "source1": "",
+    "source2": "",
+    "caveats": "Supply sourcing is still being planned; US purchases are under consideration, not a final long-term contract.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ac30d6b38ea6",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.197Z",
+  "sheet": {
+    "id": "IB-20261029-05",
+    "row": 121,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 49 words"
+    ]
+  }
+}

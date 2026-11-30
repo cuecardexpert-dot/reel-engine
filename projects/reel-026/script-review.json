@@ -1,0 +1,113 @@
+{
+  "at": "2026-11-22T19:53:01.889Z",
+  "linesHash": "d42f916110ba",
+  "words": 159,
+  "verdict": "revise",
+  "scores": {
+    "hook": 7,
+    "story": 7,
+    "clarity": 6
+  },
+  "oneLine": "The story is strong: a real Mumbai place, a surprising Future Group twist and a dated Lawson ending. But the hook doesn't say the loss is for one year or give the viewer a stake, the question is asked twice, and the analysts' guesses are stated as fact.",
+  "notes": {
+    "hook": "The hook opens on the shock number, names the brand and asks a question, which is good. It misses two things. It never says the ₹90 crore loss is for one year, so it can sound like the total loss over five years. And the viewer has no stake: nothing says 'you' or 'your street'. The open loop 'Who beat it?' is good, but S02 asks it again.",
+    "story": "The question is clear and gets answered at S09, about 75% in, which is properly late. The real place is there early (Andheri East, Mumbai, October 2021). The ending names what to watch with a date (Lawson, 2027). Future Group never opening a single store is a twist viewers won't guess. But the line that follows, 'it wasn't the partner, it was the model', claims a single proven cause, which the caveats rule out. It's also a conclusion with no 'why' until S08, and S08 states analyst guesses as fact. The S05 'no reason given' beat slows the middle.",
+    "clarity": "The scope of the loss is missing from what's spoken, so 'in one year (FY26)' needs to be said. The question is said twice (S01 and S02). 'A Japanese giant' is vague when the brief gives the name Seven & i. S07 ('It was the model') and S08 ('The costs:') turn analyst inference into fact, which goes against the caveats. '63 stores' has no date, and the brief marks the peak as uncertain. About 159 spoken words, slightly over the budget."
+  },
+  "fixes": [
+    {
+      "where": "S01",
+      "problem": "It doesn't say the loss is for one year, so it can read as the total over five years, and there's no viewer stake.",
+      "fix": "₹90 crore lost on ₹92 crore sales, in one year. 7-Eleven quit India. Who beat it? Look down your street."
+    },
+    {
+      "where": "S07",
+      "problem": "'So it wasn't the partner. It was the model' claims one proven cause, which the caveats forbid, and the 'why' only comes in the next line.",
+      "fix": "Future Group signed in 2019 and never opened a single store. Two Indian retail giants, same brand, same dead end. Analysts say the problem isn't the partner but the shop itself."
+    },
+    {
+      "where": "S08",
+      "problem": "Analyst inference is stated as fact ('The costs:').",
+      "fix": "Analysts point to costs: big-city rent, staff and a licence fee to the brand. So every store must sell big just to break even."
+    },
+    {
+      "where": "S02",
+      "problem": "It asks the open loop a second time and leaves the brand owner unnamed, which costs words and clarity.",
+      "fix": "Reliance, India's biggest retailer, ran it. Japan's Seven & i owns the brand. Nearly a rupee lost for every rupee sold."
+    },
+    {
+      "where": "S04 + S05",
+      "problem": "The 63 stores have no date (the peak count is uncertain), and S05 is a separate low-energy beat.",
+      "fix": "By December 2025: 63 stores. By 30 September 2026, the last 31, in Mumbai and Pune, were gone. The brand's owner confirmed it, with no reason given."
+    }
+  ],
+  "hook": "₹90 crore lost on ₹92 crore sales, in one year. 7-Eleven quit India. Who beat it? Look down your street.",
+  "cut": [
+    "S02's 'So who beat them both?' repeats the S01 question, so cut it",
+    "Merge S05 into the end of S04 and keep the proof quote on screen",
+    "Drop 'Same dead end' if the words run over, since 'two giants, same brand' already carries the point"
+  ],
+  "costUsd": 0.2179874,
+  "rounds": [
+    {
+      "at": "2026-11-22T15:57:48.176Z",
+      "linesHash": "11a943c8bb47",
+      "scores": {
+        "hook": 7,
+        "story": 6,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-22T15:58:51.495Z",
+      "linesHash": "99b2de64fab1",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-22T15:59:59.883Z",
+      "linesHash": "ecfe2197d926",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-22T19:50:29.879Z",
+      "linesHash": "67ee8572eec7",
+      "scores": {
+        "hook": 7,
+        "story": 6,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-22T19:51:50.543Z",
+      "linesHash": "725ceca10180",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-22T19:53:01.889Z",
+      "linesHash": "d42f916110ba",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    }
+  ]
+}

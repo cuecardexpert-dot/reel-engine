@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261030-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-30",
+    "story": "Trent's Zudio machine keeps growing—but more stores, not stronger old stores, may be doing much of the work",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Retail Expansion",
+    "hook": "Trent ka profit 23% up, revenue 22% up. Zudio-Westside store count ek saal mein 1,101 se 1,342. Numbers great hain—but analysts ka important question hai: growth old stores se aa rahi hai, ya har few weeks new store kholne se?",
+    "mystery": "If Trent's revenue and profit keep growing strongly, how much is coming from customers spending more at existing stores versus simply opening hundreds of new stores?",
+    "viral": "Zudio familiarity + 22% growth + 241-store expansion + growth-quality puzzle + value-fashion boom",
+    "why": "Trent Q2 profit rose 23% to ₹464 crore and revenue rose 22% to ₹5,873 crore. It added 17 Zudio and 10 Westside stores in the quarter; total store count reached 1,342 versus 1,101 a year earlier. Analysts noted value-fashion growth remains healthy but is being driven substantially by store additions rather than stronger existing-store sales.",
+    "angle": "Retail growth has two engines: same-store productivity and footprint expansion. New-store-led growth can be powerful while white space remains, but eventually the economics depend on whether each mature store keeps generating attractive sales and returns.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Zudio store → revenue +22% → India map fills with 241 extra stores YoY → split: same-store growth vs new-store growth → expansion runway",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1203e5448f79",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.203Z",
+  "sheet": {
+    "id": "IB-20261030-04",
+    "row": 125,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 40 words"
+    ]
+  }
+}

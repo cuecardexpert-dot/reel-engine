@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261024-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-24",
+    "story": "Infosys says AI revenue is surging—even as AI forces it to cut its overall growth forecast",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / AI & IT Services",
+    "hook": "Infosys ka AI revenue 29% quarter-on-quarter grow hua aur ab 10.5% revenue hai. Great news? Same day company ne overall growth forecast cut kar diya—partly because clients AI productivity ka benefit prices mein maang rahe hain. AI Infosys ko grow kara raha hai ya disrupt?",
+    "mystery": "How can AI simultaneously become one of Infosys's fastest-growing revenue streams and weaken the traditional outsourcing model that still pays most of its bills?",
+    "viral": "AI + Indian IT jobs + good-news/bad-news contradiction + 10.5% AI revenue + pricing disruption",
+    "why": "Infosys says AI reached 10.5% of Q2 revenue and grew 29% sequentially, while it cut FY27 revenue-growth guidance to 1%-2%. Reuters says clients are redirecting spending toward AI/cloud and demanding AI-led productivity gains and lower pricing.",
+    "angle": "AI can cannibalise the labour-hours economics of IT services even while creating a new AI-services revenue pool; the industry's unit of value may shift from billable people/hours toward outcomes and productivity.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Infosys office → AI revenue 10.5% / +29% → guidance arrow down → billable-hours clock → outcome-based contract",
+    "source1": "",
+    "source2": "",
+    "caveats": "Distinct from Wipro bookings and Zoho AI-cost fingerprints: this story is AI revenue growth versus cannibalisation/pricing pressure in the traditional IT-services model.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ac1abdbea452",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.152Z",
+  "sheet": {
+    "id": "IB-20261024-02",
+    "row": 89,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 45 words"
+    ]
+  }
+}

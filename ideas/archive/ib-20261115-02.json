@@ -1,0 +1,51 @@
+{
+  "id": "ib-20261115-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-15",
+    "story": "India hits record monthly goods exports—yet trade deficit reaches a one-year high",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Economy",
+    "hook": "India ne October mein record $49.47 billion goods export kiye. Phir bhi trade deficit one-year high par kaise pahunch gaya?",
+    "mystery": "How can exports hit a record while the trade gap simultaneously widens to $39.88 billion?",
+    "viral": "Record-versus-deficit contradiction + oil and gold bills + rupee and consumer stakes",
+    "why": "October 2026 exports $49.47bn, imports $89.35bn, goods deficit $39.88bn; higher petroleum and gold imports were major contributors.",
+    "angle": "Export records alone do not determine trade resilience; import composition and energy exposure can outweigh export gains.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Record exports banner → imports bar → gold and oil tankers → $39.88bn gap",
+    "source1": "https://www.commerce.gov.in/",
+    "source2": "https://www.reuters.com/world/india/indias-october-merchandise-trade-deficit-rose-one-year-high-3988-billion-2026-11-13/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "23c5ff173e7c",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.295Z",
+  "sheet": {
+    "id": "IB-20261115-02",
+    "row": 192,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

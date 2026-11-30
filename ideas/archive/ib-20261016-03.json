@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261016-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-16",
+    "story": "Flipkart is nearing ₹1.5 lakh crore revenue but still lost ₹8,468 crore",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / E-commerce Economics",
+    "hook": "Flipkart ne FY26 mein almost ₹1.46 lakh crore revenue kiya. Phir bhi loss? ₹8,468 crore. Itne scale ke baad bhi profit itna difficult kyun hai?",
+    "mystery": "How can one of India's biggest commerce businesses generate ₹1.46 lakh crore in annual revenue and still lose more than ₹8,000 crore?",
+    "viral": "Flipkart familiarity + giant revenue/loss contradiction + IPO tension + quick-commerce investment + unit economics",
+    "why": "Flipkart Group reported FY26 operating revenue of ₹1,45,880 crore, up about 18%, while net loss narrowed only modestly to ₹8,468 crore; gross margins and adjusted EBITDA improved.",
+    "angle": "Scale alone does not guarantee profitability in commerce: fulfilment, logistics, finance costs and investment in newer businesses such as quick commerce can keep the profit finish line moving.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹1.46L cr revenue → ₹8,468cr loss → warehouse/logistics → Flipkart Minutes → IPO bell",
+    "source1": "",
+    "source2": "",
+    "caveats": "Historical FY26 results newly published; avoid framing as current-quarter trading.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "75b9be68e8c9",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.079Z",
+  "sheet": {
+    "id": "IB-20261016-03",
+    "row": 34,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 25 words"
+    ]
+  }
+}

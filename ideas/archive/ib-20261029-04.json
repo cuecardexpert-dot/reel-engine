@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261029-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-29",
+    "story": "Streaming was supposed to kill cinemas—PVR INOX just doubled profit while charging 14% more for both tickets and food",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Entertainment Economics",
+    "hook": "OTT ke baad prediction tha theatres slowly die honge. PVR INOX ka latest quarter dekho: profit more than doubled, ticket sales +18%, average ticket price +14%, food spend per person +14%. People ghar par stream kar sakte hain—phir expensive cinema experience ke liye wapas kyun aa rahe hain?",
+    "mystery": "If Netflix and home streaming made cinemas structurally weaker, how did India's biggest multiplex operator more than double quarterly profit while customers paid more per visit?",
+    "viral": "OTT-vs-cinema narrative reversal + movies + ticket/F&B price + blockbuster dependence + consumer behaviour",
+    "why": "PVR INOX Q2 FY27 net profit rose to ₹263 crore from ₹106 crore; revenue rose about 17% to ₹2,105 crore. Ticket sales rose nearly 18%, occupancy improved 170 bps, and both average ticket price and food-and-beverage spend per head rose 14%. India's box office hit a record quarter.",
+    "angle": "Streaming may not replace cinemas uniformly. Theatrical economics increasingly depend on event-like blockbuster content and premium experiences; this can lift spend per visit but also make earnings more volatile because the movie slate is outside the exhibitor's control.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Netflix sofa → empty theatre prediction → blockbuster posters → occupancy ↑ → ticket +14% → popcorn +14% → profit 2x → slate volatility",
+    "source1": "",
+    "source2": "",
+    "caveats": "One strong quarter does not prove cinemas have beaten streaming; PVR's earnings remain highly dependent on film slate and release quality.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "632f312aa97f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.195Z",
+  "sheet": {
+    "id": "IB-20261029-04",
+    "row": 120,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 48 words"
+    ]
+  }
+}

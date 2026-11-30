@@ -1,0 +1,49 @@
+{
+  "id": "nodate-homeview-repairability-teardown",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "HomeView repairability teardown",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smart Home / Repairability",
+    "hook": "Smart home ka future… par repair itna difficult kyun?",
+    "mystery": "Why is a smart-home centerpiece hard to repair?",
+    "viral": "Apple + teardown + cost",
+    "why": "Repair difficulty can affect longevity",
+    "angle": "Adhesive and integration tradeoffs",
+    "numbers": "",
+    "companies": "",
+    "visual": "Display teardown → connectors",
+    "source1": "iFixit",
+    "source2": "MacRumors",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e13706d4186b",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

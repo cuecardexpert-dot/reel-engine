@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261024-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-24",
+    "story": "CoinDCX says users kept sending crypto to old compromised addresses—and its safety process failed to sweep them",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "story",
+    "category": "Business Mystery / Crypto Operations",
+    "hook": "CoinDCX ka wallet 2025 hack mein compromise hua. Address discontinue kar diya gaya. Story over? Not quite. Some users old address par crypto bhejte rahe—and CoinDCX ka un deposits ko secure karne wala sweep process kuch time fail ho gaya. Old wallet actually kab dead hota hai?",
+    "mystery": "After a crypto wallet address is compromised and officially discontinued, what happens if customers keep sending money to it anyway?",
+    "viral": "Crypto fear + old-address paradox + $16m on-chain controversy + customer-assets nuance + hidden operational plumbing",
+    "why": "CoinDCX acknowledged operational losses after its process for securing deposits sent to discontinued addresses failed. It says affected user deposits were credited, active wallets/customer assets remained safe, and the amount of its operational loss was not disclosed.",
+    "angle": "Digital finance has legacy-address risk: even after a company changes infrastructure, users and external systems may keep sending assets to old destinations, forcing firms to maintain recovery/sweep processes long after migration.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old wallet address → COMPROMISED stamp → user sends crypto anyway → sweep process → failure → company absorbs loss → active wallets safe",
+    "source1": "",
+    "source2": "",
+    "caveats": "Do not say a fresh $16m hack is proven. CoinDCX denies a new active-wallet breach; it has not confirmed that flagged $16m transfers equal its disclosed operational loss.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1b6d7450dc13",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.157Z",
+  "sheet": {
+    "id": "IB-20261024-06",
+    "row": 93,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 47 words"
+    ]
+  }
+}

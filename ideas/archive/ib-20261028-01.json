@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261028-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-28",
+    "story": "Maruti sold a record number of cars—but profit fell 27% and 200,000 bookings are still waiting",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Auto Economics",
+    "hook": "Maruti ne record 6.97 lakh cars sell ki. 2 lakh bookings abhi bhi pending hain. Revenue 26% up. Phir profit 27% down kyun? Car demand strong hai—but har car bechna suddenly less profitable ho gaya?",
+    "mystery": "How can India's biggest carmaker sell a record 696,654 vehicles, have 200,000 pending bookings, and still see quarterly profit fall 27%?",
+    "viral": "Maruti familiarity + record sales/profit-down contradiction + 200k pending bookings + price hikes + raw-material inflation",
+    "why": "Maruti Suzuki sold a record 696,654 vehicles in Q2 FY27 and revenue rose 26%, but profit fell about 27% as raw-material costs squeezed margins; around 200,000 bookings remain pending and the company plans further price increases.",
+    "angle": "Demand can be excellent while economics deteriorate: if steel, aluminium, electronics and other inputs rise faster than vehicle pricing, every extra unit can add revenue without preserving margin. Supply constraints then make the paradox sharper.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Record car counter 696,654 → revenue +26% → raw-material cost arrows ↑ → margin 12.1%→9.4% → profit -27% → 200k booking queue → price hike",
+    "source1": "",
+    "source2": "",
+    "caveats": "Record demand does not equal durable profitability; future price hikes are planned, not guaranteed to restore margins.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a934a8ca3844",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.185Z",
+  "sheet": {
+    "id": "IB-20261028-01",
+    "row": 112,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nodate-gta-vi-cloud-streaming-on-xbox-one",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "GTA VI cloud streaming on Xbox One",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Gaming / Cloud",
+    "hook": "Purane Xbox par naya GTA? Cloud gaming ka twist",
+    "mystery": "Could cloud streaming make old consoles useful for new games?",
+    "viral": "Gaming + nostalgia",
+    "why": "Hardware limits may be bypassed by streaming",
+    "angle": "Remote compute versus latency and ownership",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old console → cloud",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8d6b95777a97",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261120-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Cashify turns ₹10.56 crore FY25 loss into ₹6.49 crore FY26 profit as revenue reaches ₹1,641 crore",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 95,
+    "type": "story",
+    "category": "Business Model / Recommerce",
+    "hook": "Purane phones bechkar Cashify ne FY26 mein ₹1,641 crore revenue banaya, par profit sirf ₹6.49 crore kyun?",
+    "mystery": "How did a refurbished-gadget platform turn profitable while keeping razor-thin margins?",
+    "viral": "Relatable gadgets + turnaround + surprising thin margins",
+    "why": "Used-phone sellers and budget-conscious buyers depend on refurbishment pricing and trust.",
+    "angle": "Procurement and refurbishment costs leave little margin; expense growth below revenue growth creates the turnaround.",
+    "numbers": "₹10.56 crore net loss (FY25); ₹6.49 crore net profit (FY26); ₹1,641.19 crore operating revenue (FY26); 50% revenue growth (FY26 YoY)",
+    "companies": "Cashify",
+    "visual": "Used smartphone purchase-to-refurbish-to-resale flow and thin profit slice",
+    "source1": "https://economictimes.indiatimes.com/tech/funding/refurbisher-cashify-turns-profitable-in-fy26-with-rs-6-5-crore-net-profit-50-revenue-growth/articleshow/135982916.cms",
+    "source2": "https://indiantelevision.com/mam/cashify-swings-to-rs-6-49-crore-profit-in-fy26-as-revenue-grows-50-per-cent/",
+    "caveats": "Financial results concern FY26 and were reported Nov 19; reported profit does not establish long-term sustainability.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T02:55:07.752Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261120-03",
+    "row": 223,
+    "missing": true
+  },
+  "hash": "ded0de50c11f",
+  "importedAt": "2026-11-20T02:55:07.752Z",
+  "updatedAt": "2026-11-22T11:43:20.325Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

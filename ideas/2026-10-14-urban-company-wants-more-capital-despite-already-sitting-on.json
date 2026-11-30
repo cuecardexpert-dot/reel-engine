@@ -1,0 +1,59 @@
+{
+  "id": "2026-10-14-urban-company-wants-more-capital-despite-already-sitting-on",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "Urban Company wants more capital despite already sitting on roughly ₹2,000 crore cash",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 98,
+    "type": "",
+    "category": "Business Mystery / Capital Strategy",
+    "hook": "Urban Company ke paas roughly ₹2,000 crore cash hai. Phir aur kyun raise karna chahti hai?",
+    "mystery": "Why is a recently listed company considering another fundraise?",
+    "viral": "Famous startup",
+    "why": "Urban Company board is considering fresh fundraising.",
+    "angle": "An IPO may not be the end of fundraising.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Urban Company app → cash pile",
+    "source1": "Urban Company exchange disclosure / Inc42",
+    "source2": "Economic Times",
+    "caveats": "Need to distinguish cash, treasury investments and IPO proceeds.",
+    "notes": "Top immediate scripting candidate.",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "skipped",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:18:16.517Z"
+    },
+    {
+      "stage": "shortlisted",
+      "at": "2026-11-19T17:51:23.868Z"
+    },
+    {
+      "stage": "skipped",
+      "at": "2026-11-19T18:09:00.762Z"
+    }
+  ],
+  "source": "paste",
+  "hash": "2d2389e0e819",
+  "importedAt": "2026-11-19T17:18:16.517Z",
+  "updatedAt": "2026-11-19T18:09:00.764Z",
+  "check": {
+    "state": "duplicate",
+    "reasons": [
+      "Same story as ib-20261014-06"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ],
+    "duplicateOf": "ib-20261014-06"
+  },
+  "mergedInto": "ib-20261014-06",
+  "skipReason": "Duplicate of IB-20261014-06"
+}

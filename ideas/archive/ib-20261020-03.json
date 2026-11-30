@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261020-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-20",
+    "story": "PepsiCo says India's energy-drink labelling ban could exhaust its stock while Red Bull keeps selling",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Food Regulation",
+    "hook": "Sting aur Monster ko India mein 'energy drink' bolne par restriction hai. PepsiCo court mein keh raha hai existing stock two months mein run out ho sakta hai—while Red Bull court relief ke saath sell kar raha hai. Same category, different reality kyun?",
+    "mystery": "How can one regulatory label decision threaten a national product supply while a rival continues selling under a court reprieve?",
+    "viral": "Sting/Red Bull familiarity + regulatory paradox + health/caffeine + stock-running-out tension + competitor asymmetry",
+    "why": "FSSAI's June restriction on the 'energy drink' descriptor affects PepsiCo, Monster and Reliance Consumer's existing stocks; PepsiCo told Delhi High Court inventory could run out within two months if the restriction continues, while Red Bull has obtained interim court relief.",
+    "angle": "A product category name is not just marketing: regulation can determine packaging, inventory usability, distribution continuity and competitive advantage, especially when court relief applies unevenly.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Sting can → 'energy drink' label crossed out → warehouse stock countdown → Red Bull shelf → Delhi High Court",
+    "source1": "",
+    "source2": "",
+    "caveats": "Not a fresh Oct 20 event, but a still-live high-retention story not previously logged. Court has not finally ruled on validity of the restriction.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "57b076a3ca3e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.124Z",
+  "sheet": {
+    "id": "IB-20261020-03",
+    "row": 67,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 43 words"
+    ]
+  }
+}

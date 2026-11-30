@@ -1,0 +1,49 @@
+{
+  "id": "nodate-upi-silent-verification",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "UPI silent verification",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Digital Payments / India",
+    "hook": "UPI payment mein verification invisible ho sakta hai?",
+    "mystery": "Could payment verification become less visible without becoming less secure?",
+    "viral": "Money + convenience",
+    "why": "Checkout friction matters",
+    "angle": "Security versus speed",
+    "numbers": "",
+    "companies": "",
+    "visual": "UPI payment → verification",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "5a75d2fdd8fc",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

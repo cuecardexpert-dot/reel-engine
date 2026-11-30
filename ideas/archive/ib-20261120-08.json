@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261120-08",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Bata India sells 51 million pairs domestically but exports only 500,000 while planning an export push",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 89,
+    "type": "explainer",
+    "category": "Strategic Bet / Manufacturing",
+    "hook": "Bata India 5.1 crore pairs ghar mein bechta hai, lekin export sirf 5 lakh; global factory kyun nahi bana?",
+    "mystery": "Why does a global footwear brand sell vastly more shoes in India than it exports from India?",
+    "viral": "Recognisable brand + 100x scale contrast + export aspiration",
+    "why": "Export growth could affect Indian footwear manufacturing jobs and supplier investment.",
+    "angle": "India's retail scale does not automatically translate into export-ready production; 80% outsourcing changes how the supply chain must upgrade.",
+    "numbers": "51 million domestic pairs sold (annual figure reported Nov 2026); 500,000 pairs exported (current annual scale reported Nov 2026); 20% own-factory production (domestic products Nov 2026); 80% outsourced production (domestic products Nov 2026)",
+    "companies": "Bata India, Bata",
+    "visual": "India domestic footwear stack versus export cartons with outsourced factory map",
+    "source1": "https://timesofindia.indiatimes.com/city/chennai/bata-plans-to-scale-up-exports-from-india/articleshow/135999995.cms",
+    "source2": "",
+    "caveats": "Annual figures are management-reported without precise fiscal-year designation in cited article; export growth is a plan, not realised.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T02:55:07.752Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261120-08",
+    "row": 228,
+    "missing": true
+  },
+  "hash": "f02da9b69495",
+  "importedAt": "2026-11-20T02:55:07.752Z",
+  "updatedAt": "2026-11-22T11:43:20.332Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

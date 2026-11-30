@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "SEBI wants your stocks, mutual funds, bank deposits, pension and insurance to eventually show in one financial statement",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Financial Infrastructure",
+    "hook": "Aapke stocks ek jagah. Mutual funds doosri. Bank deposits teesri. Insurance alag. Pension alag. SEBI ka bigger idea hai—eventually ek statement mein poori financial life dikhe.",
+    "mystery": "Why is your financial life still fragmented across bank apps, demat accounts, mutual funds, pension portals and insurance dashboards?",
+    "viral": "Universal money-management pain + one-dashboard reveal + regulator coordination + data infrastructure",
+    "why": "SEBI has written to IRDAI about adding insurance details to the Consolidated Account Statement and is working with RBI on bank deposits, toward a broader ledger spanning securities, deposits, pensions and insurance.",
+    "angle": "A unified financial view could change personal-finance advice, lending, fraud detection and cross-selling because fragmented financial data becomes easier to understand and permission-share.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Five finance apps → fragmented puzzle → one CAS statement → complete household balance sheet",
+    "source1": "",
+    "source2": "",
+    "caveats": "Exploratory inter-regulatory work; do not imply all assets already appear in CAS.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "73c2c6722bc7",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.089Z",
+  "sheet": {
+    "id": "IB-20261017-05",
+    "row": 41,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  }
+}

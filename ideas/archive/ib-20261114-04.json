@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261114-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-14",
+    "story": "A2B's 50-year-old South Indian restaurant chain attracts $180m majority investment from Bodhi Tree",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Consumer Brands",
+    "hook": "50 saal purani A2B restaurant chain, 160 India outlets aur 30 se zyada overseas. Ab Murdoch aur Uday Shankar ki firm $180 million invest kar rahi hai. Ek traditional dosa-sweets chain mein global investors kya dekh rahe hain?",
+    "mystery": "Why would media-focused investors buy control of a decades-old vegetarian restaurant and sweets chain?",
+    "viral": "Old-economy brand meets global capital; scalable Indian food",
+    "why": "Recognisable Indian dining brand, jobs and international Indian food demand",
+    "angle": "Operational standardisation and distribution may turn regional food heritage into a scalable global brand; expansion remains unproven",
+    "numbers": "",
+    "companies": "",
+    "visual": "South Indian thali → outlet map → $180m → global expansion",
+    "source1": "https://www.reuters.com/world/india/murdoch-shankar-firm-take-majority-stake-south-indian-food-chain-180-million-2026-11-12/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "321d9a6041fb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.291Z",
+  "sheet": {
+    "id": "IB-20261114-04",
+    "row": 189,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 38 words"
+    ]
+  }
+}

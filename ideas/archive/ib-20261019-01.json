@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261019-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-19",
+    "story": "India caps trade margins on 137 cancer medicines, cutting some MRPs by up to 70%",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Healthcare Pricing",
+    "hook": "Cancer medicine same hai. Molecule same hai. Lekin 9 November se 137 medicines ki MRP up to 70% gir sakti hai. Toh pehle price ka itna bada hissa actually ja kahan raha tha?",
+    "mystery": "How can the same cancer medicine become dramatically cheaper without changing the molecule—and how much of the old price was sitting in the distribution chain?",
+    "viral": "Cancer-family relevance + 70% price shock + hidden trade margins + patented drugs + direct household savings",
+    "why": "Government capped trade margins on 137 non-scheduled anti-cancer medicines at 30%; revised prices take effect Nov 9 and are expected to cut MRPs by roughly 20-70% depending on the drug.",
+    "angle": "Healthcare affordability is not only a manufacturing-cost problem: distributor, stockist, hospital and pharmacy margins can materially shape the final price a patient pays.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Cancer drug vial → old MRP → supply-chain margin slices → 30% cap → new MRP drops up to 70%",
+    "source1": "",
+    "source2": "",
+    "caveats": "Price reduction varies by medicine; 'up to 70%' is not a universal cut. Effective Nov 9.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "106bab1598c5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.114Z",
+  "sheet": {
+    "id": "IB-20261019-01",
+    "row": 59,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

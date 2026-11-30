@@ -1,0 +1,60 @@
+{
+  "id": "ib-20261014-10",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "India's D2C brands can hit ₹100 crore online—but ₹500 crore often requires going offline",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Model / Consumer Brands",
+    "hook": "D2C ka promise tha—retail middlemen ko bypass karo, online brand banao. Lekin ₹100 crore ke baad wahi brands offline stores aur distributors ki taraf kyun bhaag rahe hain?",
+    "mystery": "If digital-first brands were built to bypass traditional retail, why do many need physical distribution to become truly large?",
+    "viral": "D2C familiarity + ₹100cr→₹500cr gap + online-vs-offline contradiction + founder/business lesson",
+    "why": "A new Google-WPP Media-Elevation Capital-Kantar playbook says challenger brands can reach about ₹100 crore relatively quickly, but scaling toward ₹500 crore generally requires broader distribution, new audiences and different media strategy.",
+    "angle": "Digital can be an efficient launch channel, but mass consumer scale still depends on physical availability, repeat distribution and reaching shoppers outside high-intent online audiences.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Instagram ad → D2C website → ₹100cr counter → kirana/supermarket shelf → ₹500cr counter",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "skipped",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "skipped",
+      "at": "2026-11-20T12:31:55.092Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c8ac58ceaf91",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.070Z",
+  "sheet": {
+    "id": "IB-20261014-10",
+    "row": 25,
+    "missing": true
+  },
+  "check": {
+    "state": "duplicate",
+    "reasons": [
+      "Same story as IB-20261014-07"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ],
+    "duplicateOf": "ib-20261014-07"
+  },
+  "skipReason": ""
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nodate-ring-flying-home-camera",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Ring flying home camera",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smart Home / Weird Tech",
+    "hook": "Ghar ka security camera ab udne laga?",
+    "mystery": "Why would a home security camera need to fly?",
+    "viral": "WTF + privacy",
+    "why": "Home monitoring and privacy tradeoffs",
+    "angle": "Mobile camera covers more but records more",
+    "numbers": "",
+    "companies": "",
+    "visual": "Flying camera → room scan",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e2c45dd58a91",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

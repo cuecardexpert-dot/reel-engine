@@ -1,0 +1,166 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-23T05:41:20.937Z",
+      "file": "projects/reel-027/renders/v1-newsprint.mp4",
+      "overall": 6.7,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "visuals": 6,
+        "pacing": 7,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Frame 0 has both numbers and the question, but no brand or price at stake. The bottom half is empty, and by 2 s only a stamp has changed.",
+        "story": "Clear question, real proof and a good twist (it's filed as a 'preparation'). It never says what this does to the price of your Blenders Pride. The 'watch' date is vague.",
+        "visuals": "S01, S08 and S12 leave 35–45% of the band above the captions empty. 162.5% appears three times (S01, S08, S08b). The port and North Block photos help.",
+        "pacing": "S01 holds one card for about 6 s with just a stamp added. S10 (0:40–0:46) and S12 (0:49–0:55) also sit still. The middle moves at a good 3 s rhythm.",
+        "clarity": "Compares unlike numbers: 75% duty only vs 162.5% duty plus tax, and 'more than before the deal' against 150% duty only. Why diluted bulk counts as a 'preparation' is never explained.",
+        "polish": "No caption at 0.1 s. '4 in 5' in red over the busy port photo (0:13) is hard to read. The 0:34 labels mixing 'duty only' and 'duty + tax' are tiny."
+      },
+      "best": [
+        "The 'preparation' twist with the side-by-side customs lines (S10, 0:40) is a real, clear reveal",
+        "Real artefacts: the Reuters headline, the Commerce Secretary's quote and the CIABC letter make it believable"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:06",
+          "problem": "Below the question bar, half the hook frame is empty, and the picture doesn't really change before 6 s. No brand the viewer knows is on screen.",
+          "fix": "Put a Blenders Pride bottle photo under the 162.5% card and an imported Scotch bottle under 75%, so the cards fill the band. Cut S02 in at 3 s."
+        },
+        {
+          "where": "S01 + S08 / 0:00, 0:31–0:37",
+          "problem": "75% duty is set against 162.5% duty plus tax, and 'more than before the deal' compares 162.5% with 150% duty only. That's unfair and looks shaky.",
+          "fix": "Compare like with like (duty vs duty, or both with tax), or show the breakdown 150% duty + 12.5% tax on S08b. Change the S01 labels to match."
+        },
+        {
+          "where": "S12–S13 / 0:49–0:57",
+          "problem": "The ending gives no consequence for the viewer (shelf price, shortages) and no real date. The S12 cards leave the lower half empty.",
+          "fix": "Add a line on what a 150% ruling means for the price of Blenders Pride or Royal Stag, plus the next fixed date (a CBIC order or the Parliament session). Make the timeline cards taller to fill the band."
+        }
+      ],
+      "oneLine": "Strong twist and real receipts, but the numbers in the hook don't compare like with like and it never says what happens to my bottle's price.",
+      "costUsd": 0.2757522,
+      "frames": "projects/reel-027/review/v1/frames.jpg"
+    },
+    {
+      "version": 2,
+      "at": "2026-11-23T06:02:07.443Z",
+      "file": "projects/reel-027/renders/v2-newsprint.mp4",
+      "overall": 7.5,
+      "verdict": "post",
+      "scores": {
+        "hook": 8,
+        "story": 8,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 7,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Frame 0 now shows real bottles, two duty numbers and the question. The band under the question bar is still empty, there's no caption at 0.1 s, and by 2 s only a stamp has changed.",
+        "story": "The ending now gives a viewer consequence (Blenders Pride pays double) and a date. The hook uses McDowell's but the payoff switches to Blenders Pride. The 1 Feb Budget link to the ruling is a guess.",
+        "visuals": "Bottle photos fill the hook cards. S12 (0:49) still leaves the lower band empty. 75 vs 150 is shown about five times (S01, S03, S08, S10, S13). The Blenders Pride recipe card was cut.",
+        "pacing": "S10 is shorter, which helps. But S04 now holds the same port photo for about 6 s (0:10–0:16), and the S11 quote holds about 6 s with only the highlight moving.",
+        "clarity": "The hook now compares duty with duty, and S08b splits out 150% + 12.5% tax. The '1 Feb' caption lands on the S13 chart, and the Budget is never shown as a card.",
+        "polish": "Still no caption at 0.1 s. The red '4 in 5' over the busy port photo is still hard to read. The 0:34 bar labels and the S13 row labels are tiny."
+      },
+      "best": [
+        "The hook now compares duty with duty and uses real bottle photos (Johnnie Walker Red vs McDowell's), with the question on screen at frame 0.",
+        "The proof chain is still strong: Reuters headline, North Block photo, Agrawal quote and the CIABC letter."
+      ],
+      "fixes": [
+        {
+          "where": "S04 / 0:10–0:16",
+          "problem": "The same port photo holds for about 6 s. The red '4 in 5' is hard to read on it. Blenders Pride is named but never shown, because the recipe card was removed.",
+          "fix": "At 'Blenders Pride', cut to a Blenders Pride bottle photo with a 'Scotch malt + Indian grain = Blenders Pride' strip. Put '4 in 5' in white on a dark panel over the port."
+        },
+        {
+          "where": "S12–S13 / 0:49–0:55",
+          "problem": "'1 Feb' is spoken over the S13 chart and never shown as a timeline card. The S12 cards leave the lower half empty. The S13 bars are thin, with tiny labels.",
+          "fix": "Add a third S12 card, '1 Feb 2027 · Union Budget', timed to the word, and make all three cards taller to fill the band. Make the S13 bars twice as tall with 40 px labels."
+        },
+        {
+          "where": "S01 / 0:00–0:03",
+          "problem": "There's no caption at 0.1 s, and about 30% of the band under the question bar is empty. The hook brand (McDowell's) isn't the one the ending pays off (Blenders Pride).",
+          "fix": "Show the caption from frame 0. Enlarge the bottle photos so the cards reach the caption line. Use a Blenders Pride bottle in the red card so the hook and the ending name the same brand."
+        }
+      ],
+      "oneLine": "The hook is finally fair and the ending finally lands, but the port photo drags in the middle and the payoff date is only in the voice.",
+      "changes": {
+        "better": [
+          "S01 0:00: compares duty with duty (75% vs 150%) and uses real Johnnie Walker and McDowell's bottle photos instead of bare cards.",
+          "S08 0:31–0:34: 162.5% is no longer repeated three times, and the 150% + 12.5% tax breakdown is shown.",
+          "S13 0:52–0:55: the ending now gives a viewer consequence (Blenders Pride's Scotch pays double) instead of a summary.",
+          "S10 0:40: the static stretch is cut from about 6 s to about 3 s."
+        ],
+        "worse": [
+          "S04 0:10–0:16: the port photo now holds about 6 s, and the Blenders Pride recipe card (v1 0:16) is gone.",
+          "S12 0:49: the 'Next' card was dropped, so the 1 Feb date is only spoken, over the S13 chart.",
+          "S01 vs S13: the hook brand (McDowell's) and the payoff brand (Blenders Pride) don't match."
+        ]
+      },
+      "comparedTo": 1,
+      "costUsd": 0.3581222,
+      "frames": "projects/reel-027/review/v2/frames.jpg"
+    },
+    {
+      "version": 3,
+      "at": "2026-11-23T06:07:43.423Z",
+      "file": "projects/reel-027/renders/v3-newsprint.mp4",
+      "overall": 7.5,
+      "verdict": "post",
+      "scores": {
+        "hook": 8,
+        "story": 8,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 7,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Same as v2 at 0:00. Real bottles, duty vs duty and the question are there, but no caption at 0.1 s, the lower band is empty and only a stamp changes by 2 s.",
+        "story": "Unchanged. The 'preparation' twist and the proof chain are strong. The hook shows McDowell's but the payoff is Blenders Pride, and the 1 Feb Budget link is still a guess.",
+        "visuals": "Unchanged. S12 (0:49) leaves the lower half empty. 75 vs 150 is shown about five times. Blenders Pride is named but never pictured.",
+        "pacing": "Unchanged. The port photo holds about 6 s (0:10–0:16). The S11 quote holds about 6 s (0:43–0:49) with only the highlight moving.",
+        "clarity": "Unchanged. The duty comparison is fair now, but '1 Feb' is only spoken, over the S13 bars (0:52). The Budget is never shown on screen.",
+        "polish": "Unchanged. There's still no caption at 0.1 s. The red '4 in 5' on the busy port photo is hard to read. The 0:34 and S13 labels are tiny."
+      },
+      "best": [
+        "The 'preparation' reveal at S10 (0:40): two customs lines side by side, '150→75' against a '150%' that was never cut.",
+        "Real receipts in a chain: the Reuters headline (0:22), North Block (0:25), the Agrawal quote (0:28) and the CIABC letter (0:43)."
+      ],
+      "fixes": [
+        {
+          "where": "S04 / 0:10–0:16",
+          "problem": "The same port photo holds about 6 s. The red '4 in 5' is unreadable on it. Blenders Pride is named but never shown.",
+          "fix": "Cut to a Blenders Pride bottle or label at the word 'Blenders', with a 'Scotch malt + Indian grain' strip. Put '4 in 5' in white on a dark solid panel."
+        },
+        {
+          "where": "S12–S13 / 0:49–0:55",
+          "problem": "'1 Feb' is spoken over the S13 chart with no card. The S12 cards leave the lower half empty. The S13 bars and labels are tiny.",
+          "fix": "Add a third S12 card, '1 Feb 2027 · Union Budget', timed to the word, and stretch the cards to the caption line. Make the S13 bars twice as tall with 40 px labels."
+        },
+        {
+          "where": "S01 / 0:00–0:02",
+          "problem": "No caption at 0.1 s, about 30% of the band below the question bar is empty, and the hook brand doesn't match the payoff brand.",
+          "fix": "Show the first caption from frame 0. Enlarge the bottle photos so the cards reach the caption band. Put Blenders Pride in the red card, or end on McDowell's."
+        }
+      ],
+      "oneLine": "This is v2 again: none of the three fixes got in, so it's the same 7.5 reel with the same dead port shot and the same date that's only spoken.",
+      "changes": {
+        "better": [],
+        "worse": [
+          "Nothing changed. The v3 hook and 3-second frames match v2 frame for frame (0:00–0:55), and notes.md logs no v3 revision. None of v2's three fixes were applied."
+        ]
+      },
+      "comparedTo": 2,
+      "costUsd": 0.32496220000000003,
+      "frames": "projects/reel-027/review/v3/frames.jpg"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261027-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-27",
+    "story": "MakeMyTrip says its AI assistant users book 1.7x more—and the effect is even stronger in smaller Indian cities",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Strategic Bet / Consumer AI",
+    "hook": "MakeMyTrip ka AI assistant Myra 90,000+ conversations daily handle kar raha hai. But interesting number: Myra users completed around 1.7x more bookings—and Tier-II/III users around 2.1x. AI chatbot customer support hai… ya new travel salesman?",
+    "mystery": "Can conversational AI turn travel booking from a search-and-filter problem into a sales channel—and why is the effect stronger in Tier-II and Tier-III India?",
+    "viral": "Travel relatability + AI + 90k daily chats + 1.7x/2.1x booking lift + smaller-city surprise",
+    "why": "MakeMyTrip says Myra handles 90,000+ daily conversations, resolves over 53% of flight/hotel post-booking queries, assists 3,000+ completed bookings daily, and users engaging with it completed about 1.7x more bookings.",
+    "angle": "Conversational AI can reduce search, language and confidence friction, especially in smaller cities, potentially turning customer service into conversion infrastructure rather than only a cost centre.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Search filters → chat in Indian language → itinerary → in-chat payment → 90k chats/day → 1.7x bookings / 2.1x Tier-II/III",
+    "source1": "",
+    "source2": "",
+    "caveats": "Association is company-reported and does not prove Myra alone caused higher booking rates; users who engage with AI may differ from non-users.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "837fbfce4cfb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.180Z",
+  "sheet": {
+    "id": "IB-20261027-04",
+    "row": 109,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

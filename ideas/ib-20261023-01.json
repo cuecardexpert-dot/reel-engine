@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261023-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-23",
+    "story": "eMudhra exits global website-certificate business after 8 weak keys trigger browser distrust",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Failure / Cybersecurity Trust Infrastructure",
+    "hook": "eMudhra ke 8 weak security keys se browsers ka trust toot gaya. Ek digital-security business kaise band hua?",
+    "mystery": "How can a security company lose a global business when the affected segment is only about 1% of revenue—and why can Google, Apple and Microsoft effectively decide whether its certificates are trusted?",
+    "viral": "Every-website lock icon + Indian cybersecurity company + Google/Apple/Microsoft trust gate + 18-month undetected flaw + business exit",
+    "why": "eMudhra said it will exit its global public TLS certificate business after flaws involving eight weak cryptographic keys triggered emergency trust actions by major browser/root-store operators; the affected global TLS segment is about 1% of revenue and Indian DSC/eSign services are unaffected.",
+    "angle": "Digital trust is a platform dependency: a certificate authority can technically issue certificates, but its product has little value if browsers and operating systems stop trusting its root. Reputation and ecosystem trust can therefore destroy a business faster than direct revenue exposure suggests.",
+    "numbers": "8 weak intermediate certificate authorities disclosed (17 Oct 2026); approximately 18 months from Apr 2025 key ceremony to discovery (Oct 2026); global TLS business about 1% of revenue (reported Oct 2026)",
+    "companies": "eMudhra, Google, Apple, Microsoft, Mozilla",
+    "visual": "Browser lock icon → certificate authority → weak key → Google/Mozilla block → trust chain breaks → business exit",
+    "source1": "https://www.reuters.com/legal/litigation/indian-firm-emudhra-exits-global-digital-certificates-business-after-2026-10-22/",
+    "source2": "https://emudhra.com/en/post/certificate-security-incident",
+    "caveats": "Global TLS business affected, not India's separate DSC/eSign services. Weak intermediate signing keys triggered browser-root distrust; do not imply a confirmed breach of consumer accounts.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "bd4e1650affc",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.957Z",
+  "sheet": {
+    "id": "IB-20261023-01",
+    "row": 10
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "story",
+        "score",
+        "hook",
+        "numbers",
+        "companies",
+        "source1",
+        "source2",
+        "caveats"
+      ]
+    }
+  ]
+}

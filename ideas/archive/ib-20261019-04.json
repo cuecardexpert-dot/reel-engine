@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261019-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-19",
+    "story": "RBI has spent roughly $60 billion of reserves since early September while defending the rupee near ₹95 per dollar",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Currency",
+    "hook": "Dollar almost ₹95 ka hai. Oil expensive hai. Phir bhi rupee aur sharply weak nahi ho raha. Reuters ke according RBI defence ke beech reserves early September se roughly $60 billion gir chuke hain. Currency ko defend karna actually kaise kaam karta hai?",
+    "mystery": "If the rupee is 'market determined', why is RBI selling billions of dollars to stop it weakening—and what does that protection cost?",
+    "viral": "₹95/$ visual + $60B number + RBI mystery + oil/import prices + household inflation connection",
+    "why": "Reuters reports the rupee is holding near 95 per dollar amid RBI spot-dollar sales and swaps, while FX reserves have fallen about $60 billion since early September; high crude remains the key pressure.",
+    "angle": "Currency defence can smooth imported inflation and market panic, but reserves are finite and intervention cannot permanently overpower fundamentals such as expensive oil and capital flows.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹95/$ screen → oil tanker → RBI vault → dollars sold → reserve counter -$60B → rupee stabilises",
+    "source1": "",
+    "source2": "",
+    "caveats": "Reserve decline is not necessarily all direct spot intervention; Reuters also cites swaps and other measures. Avoid causal overstatement.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "120d207a81ba",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.118Z",
+  "sheet": {
+    "id": "IB-20261019-04",
+    "row": 62,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 43 words"
+    ]
+  }
+}

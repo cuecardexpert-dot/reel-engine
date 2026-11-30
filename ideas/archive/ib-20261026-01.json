@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261026-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-26",
+    "story": "Festive shopping grew—but gig workers got fewer seasonal jobs and e-commerce payouts roughly halved",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Gig Economy",
+    "hook": "Festive sale ka order volume badhta hai toh delivery workers ki earning bhi badhni chahiye, right? But this season e-commerce seasonal hiring 20–30% lower hai—and per-shipment payouts ₹25–28 se girkar ₹12–15. Growth ka paisa worker tak kyun nahi pahunch raha?",
+    "mystery": "If festive e-commerce and quick-commerce demand is booming, why are the workers delivering that growth seeing fewer jobs and flat or lower pay?",
+    "viral": "Festive-sale relatability + worker income contradiction + payout-halving shock + quick-commerce shift + jobs anxiety",
+    "why": "Financial Express reports e-commerce firms hired 20–30% fewer seasonal workers than planned; e-commerce delivery dispatches fell 10–12% YoY in the first 10 days of major festive sales, while quick-commerce gig demand rose 18%. E-commerce per-shipment payouts were ₹12–15 versus ₹25–28 last year.",
+    "angle": "Platform growth can decouple from worker earnings when labour supply grows faster than orders and algorithms shift compensation toward variable incentives. The commerce mix is moving toward quick commerce without automatically improving gig-worker economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Festive sale banner → orders/delivery riders → hiring -20–30% → payout ₹25–28→₹12–15 → quick-commerce demand +18% → worker online-hours clock",
+    "source1": "",
+    "source2": "",
+    "caveats": "Industry/staffing estimates, not a census of every platform or worker; payout structures vary by city, platform and incentive tier.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "7a7e1b4c58bb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.169Z",
+  "sheet": {
+    "id": "IB-20261026-01",
+    "row": 101,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 40 words"
+    ]
+  }
+}

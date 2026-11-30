@@ -1,0 +1,49 @@
+{
+  "id": "nodate-bose-brings-back-wired-earbuds-with-anc",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Bose brings back wired earbuds with ANC",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Audio / Retro Tech",
+    "hook": "Bluetooth ne wired earphones ko almost maar diya tha. Bose unhe wapas kyun la raha hai?",
+    "mystery": "Why are wired earbuds coming back after wireless supposedly won?",
+    "viral": "Nostalgia + contradiction + famous brand + debate",
+    "why": "Wired avoids charging, pairing and some latency hassles.",
+    "angle": "Old tech can return when newer convenience creates new annoyances.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old wired buds → AirPods → dead case → Bose USB-C buds",
+    "source1": "Bose Pressroom",
+    "source2": "Consumer-tech coverage",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1beda986cab6",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

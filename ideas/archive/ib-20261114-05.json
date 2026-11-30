@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261114-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-14",
+    "story": "JLR plans £1.7bn cost cuts and 300,000-vehicle break-even while China demand weakens",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Mystery / Automotive",
+    "hook": "Jaguar Land Rover £1.7 billion cost cut plan bana raha hai. Target: sirf 3 lakh vehicles par cash break-even. Luxury cars bechne wali company ko apna break-even itna aggressively kyun reduce karna pad raha hai?",
+    "mystery": "Why is a premium carmaker trying to survive at much lower sales volume despite a global luxury brand?",
+    "viral": "Luxury-brand paradox; lower break-even amid weak markets",
+    "why": "Tata-owned global business, UK jobs and Indian shareholder exposure",
+    "angle": "Lower fixed costs can improve resilience when Chinese demand and margins weaken; targets not achieved yet",
+    "numbers": "",
+    "companies": "",
+    "visual": "Luxury SUV → China demand decline → cost cuts → break-even counter",
+    "source1": "https://www.reuters.com/world/india/indias-tata-motors-passenger-vehicles-posts-quarterly-loss-compared-year-ago-2026-11-13/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c2f61f714b4b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.294Z",
+  "sheet": {
+    "id": "IB-20261114-05",
+    "row": 190,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

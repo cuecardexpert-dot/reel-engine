@@ -1,0 +1,49 @@
+{
+  "id": "nodate-next-google-tv-streamer-may-sense-when-you-enter-the-room",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Next Google TV Streamer may sense when you enter the room",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "TV / Smart Home",
+    "hook": "TV ko ye jaanne ki zarurat kyun hai ki aap room mein enter hue ho?",
+    "mystery": "Why should a TV box know when you walk into the room?",
+    "viral": "Everyday device + mild creepiness + future-home debate",
+    "why": "Streaming boxes are evolving toward ambient computers rather than devices you explicitly turn on.",
+    "angle": "Presence sensing could make the TV contextual, but adds another privacy layer.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Dark TV → person enters → ambient info wakes",
+    "source1": "9to5Google",
+    "source2": "Reported/unannounced product",
+    "caveats": "",
+    "notes": "Wait for official confirmation.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1a1b2313cb8c",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

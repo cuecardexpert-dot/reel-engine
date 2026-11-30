@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-23T13:07:18.224Z",
+  "theme": "markets",
+  "key": "3ae14c45aad1b724",
+  "startKey": "3ae14c45aad1b724",
+  "errors": [
+    "S03: the voice doesn't say the line clearly. Heard \"It's NAD+ a molecule your cells use. One clinics pitch, it reaches the cell and slows the clock.\" for \"It's N-A-D plus, a molecule your cells use. One clinic's pitch: it reaches the cell, and slows the clock.\". Respell it in \"say\" the way it should sound (e.g. \"Jio B P\", \"B P C L\" → \"BPCL\") and re-run",
+    "S08: no visual change for 5.1s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "script review says REVISE (hook 7, story 7, clarity 6): S01 (hook): 'plus tax, one Bengaluru drip' is clutter. The claim the price is for arrives late, and the first sentence is hard to say.",
+    "S03: content fills 65% of the band above the captions; 70%+ reads as full frame",
+    "S04: overlap: text runs across the edge of a card/photo that is not its own — \"Representative photo · lab mouse · Rama \" half on a photo/image at [54,1139,1023,1169] (mid-scene, 35% in)",
+    "S01: the hook scene holds 5.0 s; keep S01 to 2–4 s and change the picture in S02"
+  ],
+  "story": [
+    "hook 9/10: \"₹40,000 a drip. Slows your ageing? No trial says so.\" (name the company / person / place)",
+    "hook options: H1 9 · H2 9 · H3 9",
+    "re-hooks: 6 turns · longest gap 13s"
+  ]
+}

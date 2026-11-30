@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261024-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-24",
+    "story": "India's business activity hit a four-month high—but companies almost stopped hiring",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Jobs & Economy",
+    "hook": "India ka business growth four-month high par hai. Orders badh rahe hain. Services accelerate kar rahi hain. Lekin hiring? Almost stop. Economy grow kar rahi hai—but jobs kyun nahi?",
+    "mystery": "If Indian companies are getting more orders and producing more, why are they saying their existing workers are enough instead of hiring?",
+    "viral": "Jobs anxiety + growth-vs-hiring contradiction + nationwide relevance + productivity/AI question + strong official survey numbers",
+    "why": "HSBC/S&P Global flash PMI rose to 56.7 in October; services activity accelerated, but services employment was unchanged and manufacturing recruitment slowed. Firms said existing staff were sufficient for workloads.",
+    "angle": "Growth can become less job-intensive when companies absorb more work with existing staff, technology and productivity gains; if sustained, GDP/business growth may not translate into hiring at the old rate.",
+    "numbers": "",
+    "companies": "",
+    "visual": "PMI 56.7 ↑ → orders ↑ → office/factory workload ↑ → hiring line flat → existing workers/automation → jobs question",
+    "source1": "",
+    "source2": "",
+    "caveats": "Flash PMI is a survey indicator, not final GDP/jobs data. Do not claim AI caused the hiring stall; productivity/technology is a hypothesis to investigate in scripting.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "30e877b730da",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.150Z",
+  "sheet": {
+    "id": "IB-20261024-01",
+    "row": 88,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 29 words"
+    ]
+  }
+}

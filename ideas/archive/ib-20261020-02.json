@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261020-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-20",
+    "story": "India's airline seats are shrinking even as Akasa expands 36%",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Aviation Capacity",
+    "hook": "India mein travel demand huge hai. Phir October mein domestic airline seats 2.3% kam kyun ho rahi hain? Air India capacity -12.6%, SpiceJet -38.8%—while Akasa +35.6%. Same market, opposite strategies. Why?",
+    "mystery": "Why is India's domestic airline capacity falling in a growing travel market while one relatively new airline is expanding more than 35%?",
+    "viral": "Airfare/travel relatability + shrinking seats + airline divergence + fuel-cost pressure + capacity contradiction",
+    "why": "October 2026 domestic scheduled airline capacity is projected down 2.3% YoY to about 17.2 million seats; Air India is down 12.6%, SpiceJet 38.8%, while Akasa is up 35.6%. ATF prices have risen 13.2% in Delhi and airlines have added fuel surcharges.",
+    "angle": "Airfares are shaped by available seats as much as demand. When large carriers cut capacity while fuel costs rise, passengers can feel pressure even if a smaller challenger is expanding rapidly.",
+    "numbers": "",
+    "companies": "",
+    "visual": "17.2M seat counter ↓ → Air India/SpiceJet arrows down → Akasa +35.6% → fuel gauge +13.2% → airfare screen",
+    "source1": "",
+    "source2": "",
+    "caveats": "Scheduled capacity can change and does not equal passengers carried. Distinct from Oct 17 Saudi-route security suspensions.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8542d9aa048e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.122Z",
+  "sheet": {
+    "id": "IB-20261020-02",
+    "row": 66,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 31 words"
+    ]
+  }
+}

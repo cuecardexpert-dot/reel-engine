@@ -1,0 +1,49 @@
+{
+  "id": "nodate-gemini-imports-context-from-other-ai-assistants",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Gemini imports context from other AI assistants",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Consumer AI / Personal Data",
+    "hook": "AI badalne par purani chats dobara samjhani padengi?",
+    "mystery": "Why is switching AI assistants hard when answers seem interchangeable?",
+    "viral": "AI rivalry + lock-in",
+    "why": "Chat history and preferences matter",
+    "angle": "Context portability reduces switching cost",
+    "numbers": "",
+    "companies": "",
+    "visual": "Chat export → Gemini import",
+    "source1": "Google official blog",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "180829e5e1c4",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

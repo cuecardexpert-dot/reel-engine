@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261014-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "IndiGo found a new way to finance aircraft through GIFT City",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 91,
+    "type": "explainer",
+    "category": "Business Model / Aviation Finance",
+    "hook": "IndiGo ne 8 Airbus planes ke liye $328 million financing arrange ki. Interesting part planes nahi hain—interesting hai paisa kahan se aur kaise aa raha hai.",
+    "mystery": "How does an airline finance eight expensive Airbus jets without simply paying for them from its own cash or using a conventional Indian loan?",
+    "viral": "IndiGo familiarity + hidden aircraft economics + GIFT City + first-of-kind financing structure",
+    "why": "Citi arranged $328 million to finance eight Airbus narrow-body aircraft for IndiGo, with Belgian export-credit insurer Credendo and the transaction structured through IndiGo's GIFT IFSC financing subsidiary.",
+    "angle": "Airline scale depends on financial engineering as much as ticket sales: export-credit insurance and offshore-style financing inside GIFT City can lower or diversify the cost of acquiring fleets.",
+    "numbers": "",
+    "companies": "",
+    "visual": "IndiGo aircraft → $328M price tag → Citi → Belgian guarantee → GIFT City → eight aircraft icons",
+    "source1": "",
+    "source2": "",
+    "caveats": "Good business-model lesson but technical; the guarantee and IFSC structure must be simplified without distorting it.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "84d4e087c83c",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.062Z",
+  "sheet": {
+    "id": "IB-20261014-05",
+    "row": 20,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  }
+}

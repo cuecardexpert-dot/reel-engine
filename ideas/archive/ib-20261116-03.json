@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261116-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "Kaynes Technology profit attributable to owners falls 62% despite higher sales as finance costs triple",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Electronics Manufacturing",
+    "hook": "India electronics manufacturing boom ki baat karta hai. Kaynes ki sales badhi—phir bhi owners ka quarterly profit 62% gir gaya. Growth ka bill kaun pay kar raha hai?",
+    "mystery": "Why is an Indian electronics manufacturer selling more yet earning far less as it expands?",
+    "viral": "Manufacturing boom versus profit collapse + financing-cost reveal",
+    "why": "Shows Indian electronics manufacturing expansion can require heavy financing and operating investment before profits follow.",
+    "angle": "Revenue rose modestly while finance and staff costs climbed; investment-heavy growth is not automatically profitable growth.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Electronics factory → sales +4% → finance costs ₹13cr to ₹39cr → profit attributable ₹118cr to ₹45cr",
+    "source1": "https://el7.ai/en/news/2026-11-15-kaynes-technology-q2-profit-plummets-61-6-as-margins-narrow",
+    "source2": "https://www.nationpress.com/business/kaynes-technology-q2-profit-crashes-62percent",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "368d9bcdd5f6",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.300Z",
+  "sheet": {
+    "id": "IB-20261116-03",
+    "row": 198,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

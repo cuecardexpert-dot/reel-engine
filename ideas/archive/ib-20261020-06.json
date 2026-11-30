@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261020-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-20",
+    "story": "India is probing whether cheaper UK Scotch tariffs were used for bulk alcohol that becomes local Indian brands",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "story",
+    "category": "Business Mystery / Trade & Tax",
+    "hook": "India-UK trade deal ne Scotch tariff 150% se 75% kar diya. Simple? Not quite. Tax authorities ab probe kar rahe hain ki cheaper tariff bulk Scotch concentrate par bhi apply hua jo India mein local whisky brands banane mein use hota hai. Scotch exactly kab 'Scotch' hai?",
+    "mystery": "When a trade deal halves the tariff on Scotch, does the benefit apply only to bottled Scotch—or also bulk spirit imported as an ingredient for Indian whisky?",
+    "viral": "Trade-deal promise + 150%-to-75% tariff + famous liquor companies + classification loophole mystery + local-vs-imported product",
+    "why": "Indian tax authorities are investigating whether Pernod Ricard and Diageo misclassified bulk Scotch imports to receive the new 75% India-UK trade-pact tariff, down from 150%; the companies say they are cooperating and compliant.",
+    "angle": "Trade agreements ultimately depend on product definitions and rules of origin/classification. A single customs category can determine whether tariff benefits flow to finished imports, local blending operations or neither.",
+    "numbers": "",
+    "companies": "",
+    "visual": "150% tariff → 75% tariff → Scotch bottle vs bulk tanker → Indian blending plant → customs classification question",
+    "source1": "",
+    "source2": "",
+    "caveats": "Investigation only; no final finding of misclassification. Pernod and Diageo say they comply with law.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "db3b843b170d",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.128Z",
+  "sheet": {
+    "id": "IB-20261020-06",
+    "row": 70,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 47 words"
+    ]
+  }
+}

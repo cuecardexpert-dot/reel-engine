@@ -1,0 +1,47 @@
+{
+  "id": "ib-20261122-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "Madras High Court questions cancellation of ₹27,400-crore Parandur airport after substantial land acquisition and reported ₹680-crore spending",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 95,
+    "type": "story",
+    "category": "Business Mystery / Infrastructure",
+    "hook": "₹27,400 crore ka airport plan, ₹680 crore se zyada kharch ka daava; phir project kyun ruka?",
+    "mystery": "Why did Tamil Nadu abandon a major airport project after land acquisition, prompting a High Court challenge?",
+    "viral": "Big reversal + public money + land and environment conflict + unresolved court battle",
+    "why": "The fight involves taxpayer funds, local farmland and waterbodies, airport capacity and the rights of affected villagers.",
+    "angle": "Sunk spending and future economic benefits can conflict with environmental harm and changing political mandates; a court can require evidence for reversal.",
+    "numbers": "₹27,400 crore estimated project cost (2026); over 1,700 acres reported acquired (20 Nov 2026); over ₹680 crore expenditure claimed by petitioner (20 Nov 2026)",
+    "companies": "Tamil Nadu Government, Tamil Nadu Industrial Development Corporation, Airports Authority of India",
+    "visual": "Airport blueprint -> land acquisition map -> spending counter -> cancellation stamp -> court notice",
+    "source1": "https://www.dtnext.in/news/tamilnadu/how-can-parandur-airport-project-be-dropped-midway-after-land-acquisition-asks-madras-hc",
+    "source2": "https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/20/madras-hc-says-ruling-dispensation-cannot-drop-mega-project-like-parandur-airport-as-per-its-whims-and-fancies",
+    "caveats": "The court issued notices and questioned the decision; it has not reinstated the project. Land/acquisition spending figures cited in court reporting are petitioner's submissions, not an independent audit. Include environmental and landowner perspectives.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T05:36:47.235Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-07",
+    "row": 36
+  },
+  "hash": "24332e68310e",
+  "importedAt": "2026-11-22T05:36:47.235Z",
+  "updatedAt": "2026-11-22T11:43:20.006Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261014-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "Adani and Jabil want India to manufacture the physical machines behind AI",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "story",
+    "category": "Strategic Bet / AI Manufacturing",
+    "hook": "AI race mein sab models ki baat kar rahe hain. Adani ka next bet model banana nahi hai—AI ko physically chalane wali machines India mein banana hai.",
+    "mystery": "India talks about AI models and data centres—but can it capture more of the value by manufacturing racks, servers, cooling and power equipment too?",
+    "viral": "AI hype + Adani + hidden hardware layer + Make-in-India + massive infrastructure spend",
+    "why": "Adani Enterprises and Jabil signed a non-binding framework for a proposed 50:50 JV to manufacture AI racks, servers, storage, networking, power-distribution and liquid-cooling systems in India.",
+    "angle": "The AI boom creates an industrial supply chain beyond chips: racks, power, transformers and cooling. India may try to become a manufacturing/export base for that physical stack rather than only a consumer of compute.",
+    "numbers": "",
+    "companies": "",
+    "visual": "AI chatbot → zoom out to GPU rack → cooling pipes → transformer → Indian factory → export containers",
+    "source1": "",
+    "source2": "",
+    "caveats": "Non-binding framework is not the same as an operating factory or committed investment; keep the bet framing explicit.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "4775bf33acec",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.059Z",
+  "sheet": {
+    "id": "IB-20261014-03",
+    "row": 18,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 27 words"
+    ]
+  }
+}

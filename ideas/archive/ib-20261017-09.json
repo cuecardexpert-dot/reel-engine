@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-09",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "Snabbit spent about ₹16 for every ₹1 of operating revenue while racing to make house help instant",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "story",
+    "category": "Business Mystery / Quick Home Services",
+    "hook": "10-minute house help convenient lagta hai. Lekin Snabbit ke FY26 numbers dekho: operating revenue ₹12.2 crore, total expenses ₹194.8 crore. Roughly ₹16 spend for every ₹1 operating revenue. Why build a business like this?",
+    "mystery": "Can 10-minute house help become a profitable habit when the startup is spending many times more than the operating revenue it currently earns?",
+    "viral": "House-help relatability + 10-minute economy + shocking ₹16-to-₹1 ratio + startup war + hidden density economics",
+    "why": "Snabbit reported FY26 operating revenue of ₹12.2 crore, total expenses of ₹194.8 crore and net loss of ₹167.8 crore in its first full fiscal year; it says loss per job later fell below ₹200 as scale increased.",
+    "angle": "Instant home services may need dark-store-like neighbourhood density: platforms spend heavily upfront on professionals, customer acquisition and micro-market coverage hoping repeat demand eventually improves unit economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Doorbell/cleaner → 10-minute timer → ₹12.2cr revenue → ₹194.8cr expenses → dense neighbourhood map → loss/job falling",
+    "source1": "",
+    "source2": "",
+    "caveats": "FY26 was Snabbit's first full fiscal year; later loss-per-job improvement is a company claim. Distinct from Urban Company's capital-raise fingerprint.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1f6a0558e161",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.094Z",
+  "sheet": {
+    "id": "IB-20261017-09",
+    "row": 45,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  }
+}

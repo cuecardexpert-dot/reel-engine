@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "FOLLOW-UP: nearly half of India's coal power plants now have less than three days of fuel",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Power Security",
+    "hook": "Kal story thi India imported coal mandate shelve kar raha hai. Aaj government data ka next number dekho: 191 coal plants mein se 96 ke paas critical stock—less than three days ka fuel. Electricity system kitna close to the edge operate kar raha hai?",
+    "mystery": "India just rejected expensive coal imports and told domestic miners and railways to fill the gap—so why are 96 of 191 coal plants now critically low on fuel?",
+    "viral": "Electricity universality + 96-of-191 shock + less-than-3-days countdown + heatwave + policy escalation",
+    "why": "CEA data cited by Reuters shows 96 of India's 191 coal-fired plants had critically low stocks as of Oct 19, up from 60 in mid-September. Peak demand is running 45-50 GW above last year; hydro generation fell 20% YoY in September while coal generation rose 13.3%.",
+    "angle": "Climate-driven heat and weak hydro can turn coal logistics into an electricity-reliability bottleneck. Rejecting costly imports leaves domestic mining and railway delivery with very little margin for error.",
+    "numbers": "",
+    "companies": "",
+    "visual": "191 power plants → 96 flashing red → <3 days coal countdown → AC demand ↑ → hydro ↓ → coal train race",
+    "source1": "",
+    "source2": "",
+    "caveats": "FOLLOW-UP to Oct 20 coal-import-mandate story. Material escalation: critical-stock plants rose to 96/191. 'Critical' means less than three days of fuel under the cited classification.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2f5d4abb1c2f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.132Z",
+  "sheet": {
+    "id": "IB-20261021-02",
+    "row": 73,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 44 words"
+    ]
+  }
+}

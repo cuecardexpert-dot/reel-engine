@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261020-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-20",
+    "story": "Yes Madam says its revenue run-rate hit ₹402 crore—but customer transaction value is more than twice that",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 90,
+    "type": "explainer",
+    "category": "Business Model / Home Services",
+    "hook": "Yes Madam ka customer transaction-value run-rate ₹836 crore hai. Company revenue run-rate ₹402 crore. Baaki value gayi kahan? Yahin platform aur service-business economics samajh aati hai.",
+    "mystery": "If customers are transacting at an ₹836 crore annualised rate on Yes Madam, why does the company call only ₹402 crore of that revenue?",
+    "viral": "At-home beauty relatability + ₹836cr-vs-₹402cr mismatch + platform accounting reveal + Urban Company comparison potential",
+    "why": "Yes Madam says Q2 FY27 revenue rose 69% YoY to ₹79.4 crore and net transaction value rose 75% to ₹165.8 crore; annualised run-rates were ₹402 crore revenue and ₹836 crore NTV, across 55+ cities and 10,000+ professionals.",
+    "angle": "Gross customer transaction value and recognised revenue are different economic layers; understanding the gap reveals how service marketplaces share value with professionals and account for the services they facilitate.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Home salon booking → ₹836cr NTV counter → split into professional/platform → ₹402cr revenue counter → 55-city map",
+    "source1": "",
+    "source2": "",
+    "caveats": "Company-reported run-rate figures, not audited full-year results. Need deeper accounting/unit-economics evidence before a 9/10 script.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3531c36a753b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.130Z",
+  "sheet": {
+    "id": "IB-20261020-07",
+    "row": 71,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  }
+}

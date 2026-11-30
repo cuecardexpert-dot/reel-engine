@@ -1,0 +1,71 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Voice: auto → hm_omega. Regenerate: node scripts/voiceover.mjs reel-017",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "*17* bade NBFCs. Sirf ek *unlisted*: *Tata Sons*.",
+      "say": "सत्रह बड़े एन बी एफ सीज़... सिर्फ़ एक अनलिस्टेड! टाटा संस."
+    },
+    "S02": {
+      "line": "RBI bole *list karo*. *66%* ke maalik bole *nahi*.",
+      "say": "आर बी आई बोले, लिस्ट करो! छियासठ परसेंट के मालिक बोले... नहीं!"
+    },
+    "S03": {
+      "line": "Tata Sons, group ki parent company. Lagbhag *66%* ke maalik: *Tata Trusts*.",
+      "say": "टाटा संस, ग्रुप की पेरेंट कंपनी. लगभग छियासठ परसेंट के मालिक... टाटा ट्रस्ट्स."
+    },
+    "S04": {
+      "line": "Aur woh IPO nahi chahte. *Kyun?*",
+      "say": "और वो आई पी ओ नहीं चाहते. क्यों?"
+    },
+    "S05": {
+      "line": "Rule: RBI ki *Upper Layer* NBFC ko *teen saal* mein list hona padta hai.",
+      "say": "रूल: आर बी आई की अपर लेयर एन बी एफ सी को, तीन साल में लिस्ट होना पड़ता है!"
+    },
+    "S06": {
+      "line": "*2022* mein list mein aayi. Deadline: *30 September 2025*. Nikal gayi.",
+      "say": "दो हज़ार बाईस में लिस्ट में आई. डेडलाइन: तीस सितंबर दो हज़ार पच्चीस. निकल गई."
+    },
+    "S07": {
+      "line": "Bachne ka raasta? *₹20,000 crore* se zyada ka karz chukaya, *debt-free* bani.",
+      "say": "बचने का रास्ता? बीस हज़ार करोड़ से ज़्यादा का कर्ज़ चुकाया, डेट फ़्री बनी!"
+    },
+    "S08": {
+      "line": "Phir RBI se kaha: hamara *registration* wapas le lo.",
+      "say": "फिर आर बी आई से कहा: हमारा रजिस्ट्रेशन वापस ले लो."
+    },
+    "S09": {
+      "line": "*September 2026* mein RBI ne *mana* kar diya.",
+      "say": "सितंबर दो हज़ार छब्बीस में, आर बी आई ने... मना कर दिया!"
+    },
+    "S10": {
+      "line": "*16 November* ke letter mein saaf likha: *including the requirement of listing*.",
+      "say": "सोलह नवंबर के लेटर में साफ़ लिखा: इन्क्लूडिंग द रिक्वायरमेंट ऑफ़ लिस्टिंग!"
+    },
+    "S11": {
+      "line": "*Noel Tata* ki dalil: investors ka mandate *financial return*, *which is not ours*.",
+      "say": "नोएल टाटा की दलील: इन्वेस्टर्स का मैंडेट फ़ाइनेंशियल रिटर्न... विच इज़ नॉट आवर्स."
+    },
+    "S12": {
+      "line": "Doosri taraf *Shapoorji Pallonji*, lagbhag *18%* stake.",
+      "say": "दूसरी तरफ़ शापूरजी पालोनजी, लगभग अठारह परसेंट स्टेक!"
+    },
+    "S13": {
+      "line": "Listing se unka atka hua stake *cash* ban sakta hai.",
+      "say": "लिस्टिंग से उनका अटका हुआ स्टेक... कैश बन सकता है."
+    },
+    "S14": {
+      "line": "RBI peeche kyun nahi hatega? Ek ko *chhoot* di, toh rule hi *kamzor*.",
+      "say": "आर बी आई पीछे क्यों नहीं हटेगा? एक को छूट दी, तो रूल ही कमज़ोर!"
+    },
+    "S15": {
+      "line": "Listing hui, toh *Tata Sons* mein aap bhi hissa khareed paoge.",
+      "say": "लिस्टिंग हुई, तो टाटा संस में आप भी हिस्सा ख़रीद पाओगे!"
+    },
+    "S16": {
+      "line": "Ab nazar *26 November* ki board meeting par. Agla move?",
+      "say": "अब नज़र छब्बीस नवंबर की बोर्ड मीटिंग पर. अगला मूव?"
+    }
+  }
+}

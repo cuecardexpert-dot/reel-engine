@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261025-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-25",
+    "story": "Myntra swung from ₹546 crore profit to ₹582 crore loss while advertising revenue grew 35%",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / E-commerce Economics",
+    "hook": "Myntra FY25 mein ₹546 crore profit mein tha. FY26? ₹582 crore loss. Revenue bhi 13.5% gira—but ads revenue 35% badha. Fashion marketplace ke andar actually kaunsa engine weaken hua?",
+    "mystery": "How did India's best-known fashion marketplace go from a ₹546 crore profit to a ₹582 crore loss in one year even while its ad business grew strongly?",
+    "viral": "Myntra familiarity + ₹1,128cr profit swing + ads-vs-commerce contrast + fashion shopping + hidden revenue mix",
+    "why": "FY26 operating revenue fell 13.5% to ₹5,242.5 crore and net result swung to a ₹581.8 crore loss from ₹546.3 crore profit. Marketplace/collection revenue rose 3%, ads rose 35.2%, while logistics/shipping revenue fell 53.2%.",
+    "angle": "Marketplace businesses can have multiple revenue engines moving in opposite directions; a fast-growing ad business can coexist with deterioration in logistics/revenue recognition and heavy promotion spending.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Myntra app → ₹546cr profit → ₹582cr loss → split revenue: marketplace +3%, ads +35%, logistics -53% → ad spend ₹2,326cr",
+    "source1": "",
+    "source2": "",
+    "caveats": "Revenue decline is heavily influenced by a 53.2% drop in logistics/shipping revenue; investigate accounting/structural changes before attributing the full swing to weak consumer demand.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "0f87f2e0d524",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.163Z",
+  "sheet": {
+    "id": "IB-20261025-03",
+    "row": 97,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 29 words"
+    ]
+  }
+}

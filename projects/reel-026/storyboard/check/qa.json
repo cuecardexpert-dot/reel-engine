@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-23T02:32:44.983Z",
+  "theme": "paper",
+  "key": "5253c86d30afe5b9",
+  "startKey": "938bfb73b1ffb25e",
+  "errors": [
+    "frames mostly empty for 37% of the graphics (S03, S09): fill the frame with a bigger hero visual or a fuller layout",
+    "S02: no visual change for 6.5s (keep a beat every 2–5 s: build, swap, zoom, counter)",
+    "S03: says it shows a place, but there is no map or image (shows \"place: Andheri East, Mumbai (real Mumbai skyline photo) · India's first 7-Eleven, Oct 2021, run by Reliance Retail\")",
+    "S08: no visual change for 6.8s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "script review says REVISE (hook 7, story 7, clarity 6): S01: It doesn't say the loss is for one year, so it can read as the total over five years, and there's no viewer stake.",
+    "S03: frame mostly empty (content fills 32% of the frame height)",
+    "S09: frame mostly empty (content fills 12% of the frame height)",
+    "S01: the hook scene holds 5.3 s; keep S01 to 2–4 s and change the picture in S02"
+  ],
+  "story": [
+    "hook 8/10: \"₹90 crore lost on ₹92 crore sales. Who beat 7-Eleven?\" (make it the viewer’s own stake: you / your fuel, bill, EMI, recharge, salary)",
+    "hook options: H1 9 · H2 9 · H3 8",
+    "re-hooks: 8 turns · longest gap 15s"
+  ]
+}

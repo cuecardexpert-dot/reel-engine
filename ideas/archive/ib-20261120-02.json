@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261120-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "FirstClub reports ₹64 crore FY26 revenue but ₹97.5 crore loss while betting on premium quick-commerce groceries",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Quick Commerce",
+    "hook": "Premium grocery startup FirstClub ne FY26 mein ₹64 crore kamaye, par ₹97.5 crore loss kaise hua?",
+    "mystery": "Why can premium grocery delivery lose more money than it generates in sales?",
+    "viral": "Premium-brand paradox + startup losses + quick-commerce rivalry",
+    "why": "Customers may pay for quality but the delivery, spoilage and customer-acquisition costs determine whether the model survives.",
+    "angle": "Premium positioning does not erase inventory write-offs, staff costs and costly fulfilment infrastructure.",
+    "numbers": "₹64 crore operating revenue (FY26); ₹97.5 crore net loss (FY26); ₹10 crore inventory write-offs (FY26); ₹2.65 spent per ₹1 operating revenue (FY26)",
+    "companies": "FirstClub",
+    "visual": "Revenue bar versus loss bar with spoiled-inventory graphic",
+    "source1": "https://entrackr.com/fintrackr/firstclub-reports-rs-64-cr-revenue-and-rs-97-cr-loss-in-fy26-12819732",
+    "source2": "",
+    "caveats": "Based on company FY26 statements reviewed by Entrackr; first-year expansion costs may not represent steady-state economics.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T02:55:07.752Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261120-02",
+    "row": 222,
+    "missing": true
+  },
+  "hash": "f91528f7f51e",
+  "importedAt": "2026-11-20T02:55:07.752Z",
+  "updatedAt": "2026-11-22T11:43:20.323Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

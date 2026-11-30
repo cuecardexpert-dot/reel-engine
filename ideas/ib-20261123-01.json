@@ -1,0 +1,47 @@
+{
+  "id": "ib-20261123-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "NSEL's ₹1,950 crore settlement reaches payout stage after 2013 crisis; eligible creditors recover only part of claims",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 88,
+    "type": "story",
+    "category": "Business Mystery / Investor Restitution",
+    "hook": "2013 mein NSEL par paisa phansa. Ab ₹1,950 crore payout, par investors ko poora paisa kyun nahi?",
+    "mystery": "How did a 2013 exchange payment crisis reach a court-backed partial settlement after more than 13 years?",
+    "viral": "Ordinary investor money trapped for years; apparent closure reverses into partial repayment; emotional human stakes and court-backed proof",
+    "why": "Indian savers and investors can see how long recovery from a financial-market failure can take and why settlement does not mean full repayment.",
+    "angle": "2013 payment defaults led to enforcement and attached assets; courts approved asset monetisation and a negotiated settlement, but eligible creditors recover only a portion of verified claims.",
+    "numbers": "2013 NSEL payment defaults (year); ₹1,950 crore settlement deposited (20 Nov 2026); 5,682 specified creditors under scheme (Oct 2026); minimum about 42% recovery of verified claims (Oct 2026)",
+    "companies": "National Spot Exchange Limited, 63 moons technologies, NSEL Investors Forum, Enforcement Directorate",
+    "visual": "2013 exchange trade slip -> unpaid investor ledger -> seized property/court order -> ₹1,950 crore deposit proof -> 42% recovery split -> dated payout eligibility",
+    "source1": "https://nsearchives.nseindia.com/corporate/63MOONS_20112026183548_Exchangedisclosure.pdf",
+    "source2": "https://www.business-standard.com/india-news/nsel-case-pmla-court-allows-sale-of-3-464-crore-in-attached-assets-126101201144_1.html",
+    "caveats": "20 Nov exchange filing says ₹1,950 crore deposited and payout scheduled for 23 Nov; as of morning 23 Nov actual transfers are NOT independently verified. The 42% is a scheme minimum for eligible verified claims, not every investor's individual outcome. 5,682 refers to specified scheme creditors, not all roughly 13,000 investors in the original 2013 crisis. Allegations about trading without underlying stocks are not final findings for every accused. Avoid '14 years later' as exact elapsed duration; the crisis began in 2013.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-23T03:07:07.976Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261123-01",
+    "row": 39
+  },
+  "hash": "7334dd859ab7",
+  "importedAt": "2026-11-23T03:07:07.976Z",
+  "updatedAt": "2026-11-23T03:07:07.976Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

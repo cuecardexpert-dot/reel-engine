@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261025-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-25",
+    "story": "super.money processed ₹19,613 crore of UPI payments in September—but loans generate about 85% of its revenue",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Model / Fintech Monetisation",
+    "hook": "super.money ne September mein ₹19,613 crore+ UPI payments process kiye. Lekin FY26 revenue ka around 85% UPI se nahi—loan marketplace se aaya. Toh free payments app ka real business actually kya hai?",
+    "mystery": "If super.money is one of India's larger UPI apps, why does almost all of its actual revenue come from loans rather than payments?",
+    "viral": "UPI universality + ₹19,613cr payment volume + 85% revenue reveal + free-product-to-credit funnel + Flipkart ecosystem",
+    "why": "FY26 operating revenue tripled to ₹292.4 crore, while loan marketplace revenue was ₹247.8 crore (~84.7%). In September 2026 the app processed 40.51 crore UPI transactions worth ₹19,613.3 crore.",
+    "angle": "UPI can be the high-frequency acquisition/distribution layer rather than the main monetisation engine; the valuable business may be cross-selling credit, deposits, cards and commerce to payment users.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹19,613cr UPI flow → ₹0-ish payment monetisation → loan offer → ₹247.8cr loan revenue → 85% reveal",
+    "source1": "",
+    "source2": "",
+    "caveats": "Marketing spend was ₹341 crore and net loss widened to ₹263.8 crore; keep revenue-source and acquisition-cost tension separate.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "528af59c0a66",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.160Z",
+  "sheet": {
+    "id": "IB-20261025-01",
+    "row": 95,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 32 words"
+    ]
+  }
+}

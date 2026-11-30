@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261014-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "India's D2C brands can hit ₹100 crore online—but ₹500 crore often requires going offline",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Model / Consumer Brands",
+    "hook": "D2C ka promise tha—retail middlemen ko bypass karo, online brand banao. Lekin ₹100 crore ke baad wahi brands offline stores aur distributors ki taraf kyun bhaag rahe hain?",
+    "mystery": "If digital-first brands were built to bypass traditional retail, why do many need physical distribution to become truly large?",
+    "viral": "D2C familiarity + ₹100cr→₹500cr gap + online-vs-offline contradiction + founder/business lesson",
+    "why": "A new Google-WPP Media-Elevation Capital-Kantar playbook says challenger brands can reach about ₹100 crore relatively quickly, but scaling toward ₹500 crore generally requires broader distribution, new audiences and different media strategy.",
+    "angle": "Digital can be an efficient launch channel, but mass consumer scale still depends on physical availability, repeat distribution and reaching shoppers outside high-intent online audiences.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Instagram ad → D2C website → ₹100cr counter → kirana/supermarket shelf → ₹500cr counter",
+    "source1": "",
+    "source2": "",
+    "caveats": "₹100 crore and ₹500 crore should be presented as framework benchmarks, not universal laws for every brand.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "bbb6cb2b8d9b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.065Z",
+  "sheet": {
+    "id": "IB-20261014-07",
+    "row": 22,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

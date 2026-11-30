@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-20T15:31:33.849Z",
+      "file": "projects/reel-015/renders/v1-bharat.mp4",
+      "overall": 4.7,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 3,
+        "story": 6,
+        "visuals": 5,
+        "pacing": 4,
+        "clarity": 6,
+        "polish": 5
+      },
+      "notes": {
+        "hook": "Frames at 0.1–2 s show only an empty bharat background and a tiny source line. The ₹1,532 cr and the BSNL name only appear around 4 s.",
+        "story": "Clear question and a good mechanism (depreciation first, revenue later), with a what-to-watch ending. The middle is a flat list of numbers with no real turn after 0:34.",
+        "visuals": "Mostly the same card style, and the money-stack ghosts are decoration. The S07/S08 chart is 'illustrative', not BSNL data. There is no real headline or filing screenshot, and nobody on camera.",
+        "pacing": "Near-blank frames at 0:00–0:03, 0:16, 0:34, 1:01 and 1:10, plus a flat orange screen at 0:25. Scene entrances are too slow for a fast hook.",
+        "clarity": "The logic is easy to follow. The chart labels (₹1,131/₹1,513) don't match the spoken ₹1,106/₹1,532 mid-animation. 'Illustrative' and '~₹108' weaken trust.",
+        "polish": "'SASTA' is cut off at 1:16. Chart and source text are tiny on a phone. The large empty lower half makes cards look small. Captions sit consistently and inside safe zones."
+      },
+      "best": [
+        "The mechanism beat at S07–S08 ('Tower aaj, customer kal', depreciation first and revenue later) is a genuinely clear insight.",
+        "The ending at S10–S11 sets up something to watch: mobile revenue growth vs cost growth, or the taxpayer pays. It is not a summary."
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:03",
+          "problem": "The first frame is empty and the ₹1,532 cr reveal arrives around 4 s, so scrollers leave before anything appears.",
+          "fix": "Show '₹1,532 CRORE LOSS' plus the BSNL logo and '4G aa gaya, phir bhi?' fully set at frame 0, with motion on it. Drop the count-up from 0, or start it near the final value."
+        },
+        {
+          "where": "0:16, 0:25, 0:34, 1:01, 1:10 (S03/S05/S09/S10 entrances)",
+          "problem": "Each new scene opens on a blank or flat orange frame for 1–2 s, which creates dead air five times.",
+          "fix": "Make every scene's main element visible within 0.2 s, and replace the orange wipe with a quick cut and whoosh. Bring the ARPU rows and race bars in already full, then animate them."
+        },
+        {
+          "where": "S03 / S07–S08 / 0:19 and 0:49",
+          "problem": "There is no real proof artefact, and the key chart is labelled illustrative rather than BSNL data. The whole reel is the same card style.",
+          "fix": "Add a real Mint headline or a crop of the results filing in S03. Rebuild S08 from BSNL's actual depreciation vs revenue numbers across quarters. Enlarge chart labels to at least 32 px and fill the lower half of the frame."
+        }
+      ],
+      "oneLine": "There's a smart insight about depreciation coming before revenue, but it's buried under a blank opening and five dead frames, so nobody stays long enough to hear it.",
+      "costUsd": 0.239141,
+      "frames": "projects/reel-015/review/v1/frames.jpg"
+    }
+  ]
+}

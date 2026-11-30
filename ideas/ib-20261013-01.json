@@ -1,0 +1,651 @@
+{
+  "id": "ib-20261013-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "7-Eleven closes its final 31 India stores despite Reliance partnership",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 93,
+    "type": "explainer",
+    "category": "Failure Postmortem / Retail",
+    "hook": "Reliance ke saath 7-Eleven ke 31 India stores band hue. Global convenience giant yahan kyun fail hua?",
+    "mystery": "Why did the world's biggest convenience-store model fail in India even with Reliance as its partner?",
+    "viral": "Famous global brand + failure + Reliance + kirana/q-commerce relatability + counterintuitive India-market lesson",
+    "why": "7-Eleven peaked at roughly 60 India stores but shut its final 31; reports cite losses, low store density and competition from kiranas and quick commerce.",
+    "angle": "A format that wins through dense store networks abroad may lose in India because kiranas already offer proximity while quick commerce delivers convenience without needing a store visit.",
+    "numbers": "31 India stores closed (30 Sep 2026); about ₹92 crore revenue (FY26); about ₹90 crore net loss (FY26)",
+    "companies": "7-Eleven, Reliance Retail, Seven & i Holdings",
+    "visual": "7-Eleven sign → empty/closed store → kirana → Blinkit rider → India map with sparse store dots",
+    "source1": "https://www.business-standard.com/companies/news/why-7-eleven-s-india-ambitions-faltered-despite-reliance-retail-partnership-126101300347_1.html",
+    "source2": "https://india.entrepreneur.com/business-news/reliance-closes-all-7-eleven-stores-in-india",
+    "caveats": "Closure confirmed by franchise owner; loss figures reported from FY26 financials. Do not attribute failure to a single proven cause: store economics, kirana competition and quick commerce need separate evidence.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-22T15:36:34.218Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-22T15:39:22.282Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-22T15:40:13.163Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-22T15:43:45.965Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-22T15:53:07.846Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "da5884670521",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T15:53:07.846Z",
+  "sheet": {
+    "id": "IB-20261013-01",
+    "row": 2
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "story",
+        "score",
+        "hook",
+        "numbers",
+        "companies",
+        "source1",
+        "source2",
+        "caveats"
+      ]
+    }
+  ],
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-22T15:36:34.218Z",
+    "event": "Reliance Retail runs 7-Eleven in India as master franchisee through its unit 7-India Convenience Retail. It closed every one of the chain's remaining 31 stores, all in Mumbai and Pune, by 30 September 2026. That ended a partnership of about five years that began with a store in Andheri East in October 2021. 7-Eleven's Japanese parent, Seven & i Holdings, confirmed the closures around 6 October 2026 but gave no reason. Reliance has made no official statement.",
+    "eventDate": "2026-09-30",
+    "premise": {
+      "holds": "partly",
+      "note": "The closure, the 31-store figure, the ~60-store peak and the reported FY26 numbers (revenue ~₹92 crore, net loss ~₹90 crore) all hold across several outlets. The sheet's 'final 31' is correct: the spokesperson said there were 63 stores in December 2025 and 31 by September 2026. The cause is not proven. Neither company has given a reason. The kirana and quick-commerce explanation comes from media reports and analysts, so it must be presented as analysis, not fact. The sheet's caveat stands. The sheet's 'Reliance partnership' framing also misses the bigger story: this is 7-Eleven's second failed Indian partner. Future Group signed in 2019 and never opened a single store."
+    },
+    "mechanism": "Convenience economics need density and sales per store, and India removes both ends. A branded convenience store pays city rents, staff, inventory and logistics, plus a licence or royalty, so it needs high sales in every store. In India the kirana already owns proximity at low cost (Redseer, via Inside Retail: kiranas hold ~91% of grocery sales, and most baskets are ₹100–200). Quick commerce (Blinkit, Swiggy Instamart) owns instant convenience without a store visit. The chain never got past ~60 stores, so it never reached the density the model depends on. There is also an incentive problem: Reliance paid for the 7-Eleven brand while its own Smart Point stores and JioMart hyperlocal network chase the same customer without a licence fee. That last point is the author's analysis in Inside Retail, not a company statement.",
+    "claims": [
+      {
+        "claim": "Seven & i confirmed that its master franchisee Reliance closed all 31 7-Eleven stores in Mumbai and Pune as of 30 September 2026.",
+        "kind": "verified",
+        "source": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india",
+        "note": "Spokesperson statement reported by Retail Insight Network (6 Oct 2026), Entrepreneur India, ThePrint and C-Store Dive. Inside Retail Asia quotes it as 'on September 30'."
+      },
+      {
+        "claim": "India's first 7-Eleven opened in Andheri East, Mumbai, in October 2021, run by Reliance Retail, which signed within days of the Future Group deal ending.",
+        "kind": "verified",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "note": "ThePrint and Entrepreneur India confirm October 2021 in Mumbai. Inside Retail Asia gives Andheri East and the detail that it was on the first floor of an apartment complex (1,700 sq ft)."
+      },
+      {
+        "claim": "Future Group signed the 7-Eleven India master franchise in February 2019, opened no stores, and the agreement was mutually terminated on 5 October 2021 after Future7-India missed its store-opening and franchise-fee targets.",
+        "kind": "verified",
+        "source": "https://in.fashionnetwork.com/news/Future-Retail-terminates-franchise-agreement-with-7-Eleven,1341300.html",
+        "note": "Future Retail's exchange filing called it a 'Mutual Termination Agreement' dated 5 Oct 2021. Reuters, Business Today and Hindustan Times reported it. Inside Retail Asia gives Feb 2019 and zero stores. It was a mutual termination, not a unilateral default."
+      },
+      {
+        "claim": "The India network peaked at around 60 stores; a spokesperson said Reliance operated 63 as of December 2025, falling to 31 by September 2026.",
+        "kind": "verified",
+        "source": "https://www.cstoredive.com/news/7-eleven-exits-india/832181/",
+        "note": "'Around 60' appears in four outlets with no date. Only C-Store Dive has 63 (Dec 2025), attributed to the spokesperson."
+      },
+      {
+        "claim": "Reliance's 7-India Convenience Retail unit reported revenue of about ₹92 crore and a net loss of nearly ₹90 crore for FY26 (year ended March 2026).",
+        "kind": "verified",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/",
+        "note": "Reported by ThePrint, Entrepreneur India and Retail Insight Network, all apparently drawing on Business Standard's report of the unit's financials. I did not open the primary filing (Reliance annual report or MCA). Business Standard returned 403."
+      },
+      {
+        "claim": "Reliance Retail had 20,160 stores and gross revenue of ₹3.70 lakh crore in FY26, so the 31 7-Elevens were about 0.15% of its network.",
+        "kind": "company-claim",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "note": "Reliance FY26 figures as reported by Inside Retail Asia. Check against Reliance's FY26 results release before showing on screen."
+      },
+      {
+        "claim": "JioMart's hyperlocal service runs from 3,100+ stores in 1,200+ cities.",
+        "kind": "company-claim",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "note": "Attributed to Reliance Retail CFO Dinesh Taluja on the FY26 earnings call, as reported by Inside Retail Asia."
+      },
+      {
+        "claim": "Neighbourhood shops (kiranas) hold about 91% of India's grocery sales and are expected to stay around 86% in 2030; most kirana orders are ₹100–200.",
+        "kind": "unverified",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "note": "Redseer estimate cited by one outlet. The 2030 figure is a forecast."
+      },
+      {
+        "claim": "7-Eleven failed because of competition from kiranas and quick-commerce platforms, plus high rent, staff, inventory and logistics costs.",
+        "kind": "unverified",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/",
+        "note": "No official reason. ThePrint's heading is 'No official reason for the closure'. The explanation comes from media reports (Business Standard) and analysts (Christian Westphal, SilverSpoon Consultancy). Nikkei/Yomiuri reportedly cite severe local competition. Present it as analysis."
+      },
+      {
+        "claim": "7-Eleven India staff are being absorbed into Reliance Retail's grocery and neighbourhood retail businesses.",
+        "kind": "unverified",
+        "source": "https://india.entrepreneur.com/business-news/reliance-closes-all-7-eleven-stores-in-india",
+        "note": "Entrepreneur India and ThePrint say 'as per reports'. Reliance has not confirmed it."
+      },
+      {
+        "claim": "Seven & i says its 'aspiration to serve customers in India remains' and it will explore 'several options' for a long-term presence.",
+        "kind": "company-claim",
+        "source": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india",
+        "note": "Spokesperson statement, also carried by C-Store Dive and ThePrint (via CNBC)."
+      },
+      {
+        "claim": "Japan's Lawson plans its first India stores (five directly run) in Mumbai in 2027, about 100 stores by 2030, and 10,000 by 2050.",
+        "kind": "forecast",
+        "source": "https://static.japantoday.com/category/business/lawson-to-enter-india-in-2027-first-in-mumbai-plans-100-stores-by-2030",
+        "note": "Announced Feb 2026 (Jiji). The local subsidiary is due within fiscal 2026, which ends Feb 2027. Retail Insight Network also mentions the 2027 Mumbai and 100-by-2030 plan. I found no progress reports after February."
+      },
+      {
+        "claim": "Future's subsidiary Future 7-India Convenience booked a net loss of ₹17.3 crore in FY21 without a single store trading.",
+        "kind": "unverified",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "note": "Single outlet, and I did not check the filing."
+      },
+      {
+        "claim": "Grant Thornton Bharat partner Sohrab Bararia: the move 'seems more like a rethink of the current franchise arrangement, particularly given the losses under the existing model.'",
+        "kind": "verified",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/",
+        "note": "Analyst quote given to CNBC and reported by ThePrint. It is opinion, but the quote itself is verified."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "31",
+        "what": "7-Eleven stores closed (all remaining, Mumbai and Pune)",
+        "period": "as of 30 Sep 2026",
+        "source": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india"
+      },
+      {
+        "value": "~60 (63 per spokesperson)",
+        "what": "peak / store count",
+        "period": "peak undated; 63 as of Dec 2025",
+        "source": "https://www.cstoredive.com/news/7-eleven-exits-india/832181/"
+      },
+      {
+        "value": "~₹92 crore",
+        "what": "revenue of 7-India Convenience Retail",
+        "period": "FY26 (year ended Mar 2026)",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/"
+      },
+      {
+        "value": "~₹90 crore",
+        "what": "net loss of 7-India Convenience Retail",
+        "period": "FY26 (year ended Mar 2026)",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/"
+      },
+      {
+        "value": "0",
+        "what": "stores opened by Future Group under its 7-Eleven deal",
+        "period": "Feb 2019 – Oct 2021",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/"
+      },
+      {
+        "value": "20,160",
+        "what": "total Reliance Retail stores (7-Eleven ≈0.15%)",
+        "period": "FY26",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/"
+      },
+      {
+        "value": "₹3.70 lakh crore",
+        "what": "Reliance Retail gross revenue",
+        "period": "FY26",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/"
+      },
+      {
+        "value": "~91%",
+        "what": "kiranas' share of India grocery sales (Redseer)",
+        "period": "current estimate as reported Oct 2026",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/"
+      },
+      {
+        "value": "100",
+        "what": "Lawson's India store target",
+        "period": "by 2030 (first stores Mumbai 2027)",
+        "source": "https://static.japantoday.com/category/business/lawson-to-enter-india-in-2027-first-in-mumbai-plans-100-stores-by-2030"
+      }
+    ],
+    "companies": [
+      "7-Eleven",
+      "Seven & i Holdings",
+      "Reliance Retail",
+      "7-India Convenience Retail",
+      "Future Retail / Future Group",
+      "Lawson",
+      "JioMart",
+      "Blinkit",
+      "Swiggy Instamart"
+    ],
+    "sources": [
+      {
+        "url": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india",
+        "title": "7-Eleven closes all stores in India (Retail Insight Network, 6 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://india.entrepreneur.com/business-news/reliance-closes-all-7-eleven-stores-in-india",
+        "title": "Reliance Closes All 7-Eleven Stores in India (Entrepreneur India, 7 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.cstoredive.com/news/7-eleven-exits-india/832181/",
+        "title": "7-Eleven exits India (C-Store Dive, 8 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "title": "Squeezed from both sides: Why 7-Eleven could not make India work (Inside Retail Asia, 9 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/",
+        "title": "Reliance and 7-Eleven partnership ends with nearly Rs 90 crore loss in FY26 (ThePrint, 21 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.business-standard.com/companies/news/why-7-eleven-s-india-ambitions-faltered-despite-reliance-retail-partnership-126101300347_1.html",
+        "title": "Why 7-Eleven's India ambitions faltered despite Reliance Retail partnership (Business Standard) — could not open, 403",
+        "primary": false
+      },
+      {
+        "url": "https://in.fashionnetwork.com/news/Future-Retail-terminates-franchise-agreement-with-7-Eleven,1341300.html",
+        "title": "Future Retail terminates franchise agreement with 7-Eleven (FashionNetwork, 6 Oct 2021)",
+        "primary": false
+      },
+      {
+        "url": "https://bseindia.com/xml-data/corpfiling/AttachHis/843bc4f4-be6c-4ea1-b1ea-f2bf4ea7c792.pdf",
+        "title": "Future Retail BSE filing on 7-Eleven mutual termination (seen in search, not opened)",
+        "primary": true
+      },
+      {
+        "url": "https://www.businesstoday.in/latest/corporate/story/future-retail-terminates-agreement-for-7-eleven-stores-in-india-308544-2021-10-05",
+        "title": "Future Retail terminates agreement for 7-Eleven stores in India (Business Today, 5 Oct 2021)",
+        "primary": false
+      },
+      {
+        "url": "https://static.japantoday.com/category/business/lawson-to-enter-india-in-2027-first-in-mumbai-plans-100-stores-by-2030",
+        "title": "Lawson to enter India in 2027, first in Mumbai; plans 100 stores by 2030 (Japan Today)",
+        "primary": false
+      },
+      {
+        "url": "https://the-ken.com/podcasts/daybreak/7-eleven-promised-everything-essential-it-lost-to-indias-corner-shops/",
+        "title": "7-Eleven promised 'Everything essential'. It lost to India's corner shops (The Ken, seen in search)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "No official reason for the closure from Seven & i or Reliance. Kirana, quick-commerce and cost explanations are media and analyst inference.",
+      "The FY26 revenue (~₹92 crore) and loss (~₹90 crore) come from reporting of the unit's financials. I did not open the primary filing (Reliance annual report / MCA). Business Standard was not reachable (403).",
+      "The peak store count varies: 'around 60' (undated) vs 63 as of Dec 2025 (C-Store Dive only).",
+      "Whether the five-year franchise term simply expired or was ended early is unclear. ThePrint frames it as the franchise ending, and an analyst calls it a 'rethink'.",
+      "Staff redeployment to other Reliance formats is reported but not confirmed by Reliance.",
+      "Whether Seven & i will return to India with another partner or model is unknown.",
+      "I could not confirm the progress of Lawson's 2027 Mumbai launch after the Feb 2026 announcement.",
+      "Reliance FY26 store count and revenue (20,160 stores, ₹3.70 lakh crore) were taken from Inside Retail, not checked against Reliance's own release."
+    ],
+    "story": {
+      "twists": [
+        {
+          "fact": "The loss was almost as big as the revenue: about ₹92 crore of sales and nearly ₹90 crore of loss in FY26.",
+          "why": "Viewers expect a thin loss. Losing roughly a rupee for every rupee sold shows the model, not one bad year.",
+          "claim": "C5",
+          "surprise": 8
+        },
+        {
+          "fact": "Reliance wasn't 7-Eleven's first Indian partner. Future Group signed in 2019 and talked of 1,000 Mumbai stores, but opened zero and quit in October 2021. Reliance signed within days.",
+          "why": "The story looks like 'Reliance failed'. Two of India's biggest retailers both failed to make the format work, one without opening a single store.",
+          "claim": "C3",
+          "surprise": 8
+        },
+        {
+          "fact": "The store count halved in nine months, from 63 in December 2025 to 31 by September 2026, before the last ones shut. Meanwhile Japan's Lawson is still planning to enter Mumbai in 2027.",
+          "why": "A rival is walking into the same city right after the exit.",
+          "claim": "C12",
+          "surprise": 7
+        }
+      ],
+      "names": [
+        {
+          "name": "7-Eleven",
+          "what": "global convenience chain, owned by Japan's Seven & i Holdings",
+          "claim": "C1"
+        },
+        {
+          "name": "Reliance Retail / 7-India Convenience Retail",
+          "what": "master franchisee and operating unit",
+          "claim": "C5"
+        },
+        {
+          "name": "Andheri East, Mumbai",
+          "what": "first India store, Oct 2021",
+          "claim": "C2"
+        },
+        {
+          "name": "Mumbai and Pune",
+          "what": "the only two cities with stores",
+          "claim": "C1"
+        },
+        {
+          "name": "Future Group / Future7-India Convenience",
+          "what": "first partner (2019–21), opened zero stores",
+          "claim": "C3"
+        },
+        {
+          "name": "JioMart / Smart Point",
+          "what": "Reliance's own neighbourhood and hyperlocal formats",
+          "claim": "C7"
+        },
+        {
+          "name": "Lawson",
+          "what": "Japanese rival planning Mumbai entry in 2027",
+          "claim": "C12"
+        },
+        {
+          "name": "Sohrab Bararia, Grant Thornton Bharat",
+          "what": "analyst calling it a rethink of the franchise model",
+          "claim": "C14"
+        }
+      ],
+      "winners": [
+        {
+          "who": "Kirana stores",
+          "gain": "kept proximity-based grocery trade; ~91% share of grocery sales per Redseer (unverified estimate)"
+        },
+        {
+          "who": "Quick-commerce apps (Blinkit, Swiggy Instamart)",
+          "gain": "named by analysts as having redefined convenience (analysis, not proven cause)"
+        },
+        {
+          "who": "Reliance's own formats (Smart Point, JioMart hyperlocal)",
+          "gain": "no brand licence to pay; reportedly absorbing 7-Eleven staff"
+        }
+      ],
+      "losers": [
+        {
+          "who": "Reliance Retail (7-India Convenience Retail)",
+          "loss": "~₹90 crore net loss in FY26 alone on ~₹92 crore revenue"
+        },
+        {
+          "who": "Seven & i Holdings / 7-Eleven",
+          "loss": "second failed India entry; no stores left in India"
+        },
+        {
+          "who": "Future Group (earlier)",
+          "loss": "zero stores opened; deal terminated Oct 2021"
+        }
+      ],
+      "viewerStake": "The stake is indirect. It's about how you shop. The neighbourhood kirana and the 10-minute delivery app on your phone beat a global giant backed by India's biggest retailer. The ₹100–200 grocery basket and credit-friendly corner shop are not going away. If you are in Mumbai or Pune, the 7-Eleven near you is gone, and the next foreign chain (Lawson, 2027) will be fighting for the same habit. There is no direct effect on bills, EMIs or prices.",
+      "watch": [
+        {
+          "what": "Lawson's first India stores (five directly run) open in Mumbai",
+          "when": "2027",
+          "source": "https://static.japantoday.com/category/business/lawson-to-enter-india-in-2027-first-in-mumbai-plans-100-stores-by-2030"
+        },
+        {
+          "what": "Lawson sets up its India subsidiary (within its fiscal 2026)",
+          "when": "by 2027-02",
+          "source": "https://static.japantoday.com/category/business/lawson-to-enter-india-in-2027-first-in-mumbai-plans-100-stores-by-2030"
+        }
+      ],
+      "proof": [
+        {
+          "kind": "statement",
+          "outlet": "Seven & i Holdings spokesperson, via Retail Insight Network",
+          "date": "2026-10-06",
+          "text": "We confirm that our Master Franchisee, Reliance, which operates 7-Eleven stores in Mumbai and Pune, closed all 31 stores as of 30 September 2026.",
+          "url": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india"
+        },
+        {
+          "kind": "statement",
+          "outlet": "Seven & i Holdings spokesperson, via Retail Insight Network",
+          "date": "2026-10-06",
+          "text": "While our aspiration to serve customers in India remains, we look forward to exploring several options to advance our presence in the market over the long term.",
+          "url": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india"
+        },
+        {
+          "kind": "headline",
+          "outlet": "ThePrint",
+          "date": "2026-10-21",
+          "text": "Reliance and 7-Eleven partnership ends with nearly Rs 90 crore loss in FY26",
+          "url": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/"
+        },
+        {
+          "kind": "headline",
+          "outlet": "Entrepreneur India",
+          "date": "2026-10-07",
+          "text": "Reliance Closes All 7-Eleven Stores in India",
+          "url": "https://india.entrepreneur.com/business-news/reliance-closes-all-7-eleven-stores-in-india"
+        },
+        {
+          "kind": "headline",
+          "outlet": "Inside Retail Asia",
+          "date": "2026-10-09",
+          "text": "Squeezed from both sides: Why 7-Eleven could not make India work",
+          "url": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/"
+        }
+      ],
+      "photos": [
+        "7-Eleven store front sign",
+        "7-Eleven Andheri Mumbai store",
+        "Indian kirana store shopfront",
+        "Blinkit delivery rider Mumbai",
+        "Swiggy Instamart rider",
+        "Reliance Smart Point store",
+        "Mumbai street shops",
+        "Lawson convenience store Japan"
+      ],
+      "strength": 6,
+      "strengthNote": "There are named players and two real twists: the loss is roughly equal to revenue, and Future failed first with zero stores. The viewer stake is soft (shopping habits, not money), and the cause can't be stated as fact, so it is a solid 'why giants fail in India' story but not 8+."
+    },
+    "verdict": "go",
+    "verdictNote": "The closure, the store counts and the reported FY26 loss on revenue hold across multiple outlets, and there is a real hidden layer: two Indian partners failed, one opened zero stores, and the loss nearly equals sales. Frame the kirana and quick-commerce reasons as analysis, and make the viewer stake about how Indians shop and Lawson's 2027 entry.",
+    "model": "default",
+    "doneAt": "2026-11-22T15:39:22.282Z",
+    "basedOn": "da5884670521"
+  },
+  "draft": {
+    "title": "7-Eleven lost ₹90 Cr on ₹92 Cr sales, then shut in India",
+    "hooks": [
+      "7-Eleven India lost 90 crore rupees on 92 crore sales. Why?",
+      "7-Eleven lost nearly a rupee per rupee sold here. Who beat it?",
+      "Reliance shut all 31 7-Eleven stores. Who beat them? Check your street.",
+      "₹90 crore lost on ₹92 crore sales. 7-Eleven just quit India. Did your kirana win?"
+    ],
+    "hook": 0,
+    "script": "7-Eleven India lost 90 crore rupees on 92 crore sales. Why? Every store shut. So who beat a global giant? Look down your street. Reliance opened the first in Andheri East in October 2021. By December 2025: 63 stores. On September 30, 2026, the last 31, in Mumbai and Pune, shut. That loss? One year, FY26. Nearly a rupee lost for every rupee sold. But Reliance wasn't the first. Future Group signed in 2019, opened zero stores, and the deal ended in October 2021. Neither company gave a reason. Analysts' view: a branded store pays city rent, staff and a licence fee, so each store must sell big. Inside Retail: squeezed from both sides. Your kirana is already next door. Blinkit and Instamart deliver without a store visit. Seven & i says it still wants India. Japan's Lawson plans its first Mumbai stores in 2027. Can it beat your corner shop?",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "7-Eleven India lost 90 crore rupees on 92 crore sales / That loss? One year, FY26",
+        "status": "verified",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/",
+        "note": "Rests on C5: Reliance's 7-India Convenience Retail unit, which runs 7-Eleven India, had revenue of about ₹92 crore and a net loss of nearly ₹90 crore in FY26 (year ended March 2026). This comes from reporting on the unit's financials. The primary filing was not opened."
+      },
+      {
+        "claim": "Nearly a rupee lost for every rupee sold",
+        "status": "verified",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/",
+        "note": "Worked out from C5 (₹90 crore loss ÷ ₹92 crore revenue ≈ 0.98). Same FY26 period."
+      },
+      {
+        "claim": "Every store shut / On September 30, 2026, the last 31, in Mumbai and Pune, shut",
+        "status": "verified",
+        "source": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india",
+        "note": "Rests on C1: Seven & i confirmed that Reliance closed all 31 stores in Mumbai and Pune as of 30 Sep 2026."
+      },
+      {
+        "claim": "Reliance opened the first in Andheri East in October 2021",
+        "status": "verified",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "note": "Rests on C2."
+      },
+      {
+        "claim": "By December 2025: 63 stores",
+        "status": "verified",
+        "source": "https://www.cstoredive.com/news/7-eleven-exits-india/832181/",
+        "note": "Rests on C4: a spokesperson said Reliance ran 63 stores as of December 2025. Only C-Store Dive reports this; other outlets say a peak of 'around 60'."
+      },
+      {
+        "claim": "Future Group signed in 2019, opened zero stores, and the deal ended in October 2021",
+        "status": "verified",
+        "source": "https://in.fashionnetwork.com/news/Future-Retail-terminates-franchise-agreement-with-7-Eleven,1341300.html",
+        "note": "Rests on C3: signed February 2019, no stores opened, ended by mutual agreement on 5 October 2021. I dropped 'Reliance signed within days' to stay under the word limit."
+      },
+      {
+        "claim": "Neither company gave a reason",
+        "status": "verified",
+        "source": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india",
+        "note": "Rests on C1 and the dossier: Seven & i confirmed the closures without giving a reason, and Reliance has made no official statement."
+      },
+      {
+        "claim": "Analysts' view: a branded store pays city rent, staff and a licence fee, so each store must sell big",
+        "status": "unclear",
+        "source": "https://theprint.in/feature/reliance-and-7-eleven-partnership-ends/3078014/",
+        "note": "General store economics from the dossier's mechanism and C9 (unverified cost explanation). It is said as the analysts' view, not as the proven cause. That a franchise fee exists is backed by C3 (missed franchise-fee targets)."
+      },
+      {
+        "claim": "Inside Retail: squeezed from both sides. Your kirana is already next door. Blinkit and Instamart deliver without a store visit.",
+        "status": "unclear",
+        "source": "https://insideretail.asia/2026/10/09/squeezed-from-both-sides-why-7-eleven-could-not-make-india-work/",
+        "note": "Credited to Inside Retail as analysis (its headline wording is a proof headline). The kirana and quick-commerce cause is C9, unverified, so it is not stated as fact. The unverified 91% kirana share (C8) was left out."
+      },
+      {
+        "claim": "Seven & i says it still wants India",
+        "status": "verified",
+        "source": "https://www.retail-insight-network.com/news/7-eleven-closes-all-stores-india",
+        "note": "Rests on C11, a company claim credited to Seven & i ('aspiration to serve customers in India remains')."
+      },
+      {
+        "claim": "Japan's Lawson plans its first Mumbai stores in 2027",
+        "status": "verified",
+        "source": "https://static.japantoday.com/category/business/lawson-to-enter-india-in-2027-first-in-mumbai-plans-100-stores-by-2030",
+        "note": "Rests on C12, a forecast, phrased as a plan. Progress since the Feb 2026 announcement is not confirmed."
+      }
+    ],
+    "angle": "Follow the money: a loss almost as big as sales, then the reveal that Reliance was 7-Eleven's second failed Indian partner",
+    "review": {
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise",
+      "score": 6.8,
+      "words": 151,
+      "oneLine": "The loss-almost-equal-to-sales shock and the Future Group twist are strong, and Lawson 2027 gives a good dated ending. But the opening 'Why? Every store shut.' is muddled, 'Look down your street' answers the question in second 6 and states the kirana cause as fact, and the loss comes back as a restatement.",
+      "notes": {
+        "hook": "The first sentence (10 words) has the brand, a shock number and a question, which is solid. The viewer's stake is missing from the first 2 seconds: no 'your' until line 4. 'Why? Every store shut.' puts the question before the event, so 'Every store shut' sounds like the answer. The question should come after the closure: number, then exit, then the viewer's stake as a question.",
+        "story": "The Future Group reveal (signed 2019, zero stores) lands at about 40%. It's a real twist most viewers wouldn't guess. The analyst mechanism comes late, which is good. But 'So who beat a global giant? Look down your street.' gives the answer (kiranas) at about 6 seconds, so the late mechanism feels like a recap. 'That loss? One year, FY26. Nearly a rupee…' goes back to the hook number instead of escalating. The middle timeline (Andheri, 63, 31) is flat; '63 to 31 in nine months' is the escalation and should be said that way. The ending (Lawson Mumbai 2027 plus a stake question) is a proper what-to-watch. The Seven & i line is a side trip.",
+        "clarity": "Reliance's role is never explained. 'Reliance opened the first' sounds like Reliance's own store, not the 7-Eleven franchise. 'Who beat a global giant? Look down your street' presents the kirana cause as fact, which breaks the brief's caveat that the cause is analysis. 'Inside Retail: squeezed from both sides.' is a garbled source tag that a listener won't parse. The 63 → 31 drop isn't connected to the shutdown. Numbers have units and scope: the loss is clearly this one unit's FY26."
+      },
+      "fixes": [
+        {
+          "where": "Lines 1–2: '7-Eleven India lost 90 crore rupees on 92 crore sales. Why? Every store shut.'",
+          "problem": "The question comes before the event, the 'Why?' reads as answered by 'Every store shut', and there's no viewer stake in the first 2 seconds.",
+          "fix": "7-Eleven lost ₹90 crore on ₹92 crore of sales. Now every Indian store is shut. Did your corner shop win?"
+        },
+        {
+          "where": "Line 3: 'So who beat a global giant? Look down your street.'",
+          "problem": "It answers the open loop in second 6 and states the kirana cause as fact (the brief says the cause is analysis only).",
+          "fix": "Replace it with an open loop that gets answered late: 'And it wasn't 7-Eleven's first Indian failure.' (Answered by the Future Group beat; the kirana/quick-commerce mechanism then stays late, labelled as analysis.)"
+        },
+        {
+          "where": "'Reliance opened the first in Andheri East in October 2021. By December 2025: 63 stores. On September 30, 2026, the last 31, in Mumbai and Pune, shut.'",
+          "problem": "Reliance's role isn't clear, and the halving, the real escalation, is buried.",
+          "fix": "Reliance ran it as franchisee. First store: Andheri East, October 2021. 63 stores by December 2025. Nine months later, just 31, all in Mumbai and Pune. On September 30, 2026, they shut too."
+        },
+        {
+          "where": "'That loss? One year, FY26. Nearly a rupee lost for every rupee sold.'",
+          "problem": "It goes back to the hook number as a restatement and slows the turn.",
+          "fix": "Cut it to one line: 'That loss was one year, FY26: nearly a rupee lost for every rupee sold.' Or drop it if you're over budget."
+        },
+        {
+          "where": "'Analysts' view: … Inside Retail: squeezed from both sides.'",
+          "problem": "The garbled source tag is hard to follow by ear, and the attribution is split.",
+          "fix": "Neither company gave a reason. Analysts' view: a branded store pays city rent, staff and a licence fee, so every store must sell big. And it's squeezed from both sides: your kirana is already next door, and Blinkit and Instamart deliver without a store visit."
+        }
+      ],
+      "rounds": [
+        {
+          "at": "2026-11-22T15:42:13.825Z",
+          "kind": "drafts",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 7,
+              "clarity": 6
+            },
+            {
+              "hook": 6,
+              "story": 5,
+              "clarity": 7
+            }
+          ],
+          "picked": 1
+        },
+        {
+          "at": "2026-11-22T15:43:45.964Z",
+          "kind": "rewrite 1",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 7,
+              "clarity": 6
+            }
+          ],
+          "kept": true
+        }
+      ],
+      "alternative": {
+        "angle": "Open on the viewer's own street: the Mumbai/Pune 7-Eleven is gone while the kirana stays, then reveal that two Indian giants failed at this format",
+        "title": "Your kirana outlasted 7-Eleven, and two Indian giants",
+        "scores": {
+          "hook": 6,
+          "story": 5,
+          "clarity": 7
+        }
+      }
+    },
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-22T15:40:13.163Z",
+    "writtenAt": "2026-11-22T15:43:45.964Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-22T15:52:32.016Z",
+    "scriptHash": "7854617ff9f8",
+    "researchVersion": 1,
+    "override": "context"
+  },
+  "jobId": "j20261122-212307"
+}

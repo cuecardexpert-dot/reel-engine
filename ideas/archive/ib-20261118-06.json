@@ -1,0 +1,51 @@
+{
+  "id": "ib-20261118-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "India's top companies report strongest profit growth in four years, but consumer-sector margins remain squeezed",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 90,
+    "type": "explainer",
+    "category": "Industry Shift",
+    "hook": "Nifty companies ka profit growth 4 saal mein sabse strong… lekin har sector celebrate nahi kar raha. Paisa kisne banaya?",
+    "mystery": "How can India Inc enjoy a profit boom while some consumer businesses struggle with cost pressure?",
+    "viral": "A narrow group of sectors contributes most incremental earnings while others face input-cost pressure",
+    "why": "Investors, jobs and which parts of Indian economy are actually benefiting",
+    "angle": "Headline earnings strength can conceal uneven sector-level profit distribution",
+    "numbers": "",
+    "companies": "",
+    "visual": "Sector contribution bars and profit-vs-margin chart",
+    "source1": "https://www.reuters.com/world/india/india-inc-logs-best-quarterly-profit-growth-four-years-fuelling-market-revival-2026-11-17/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "bb7ce6bedc98",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.308Z",
+  "sheet": {
+    "id": "IB-20261118-06",
+    "row": 213,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

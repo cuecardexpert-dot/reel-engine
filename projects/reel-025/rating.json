@@ -1,0 +1,111 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-22T15:07:34.382Z",
+      "file": "projects/reel-025/renders/v1-newsprint.mp4",
+      "overall": 6.7,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 6,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "A huge 34% with IndiGo and a real plane works, but the loss and the 'why' are never on screen. Frame 0.1 has no caption, and the frame holds unchanged for about 4 s.",
+        "story": "Clear question and a real twist at 0:34 (it's the rupee, not fuel). S04 repeats the hook number, and S10 goes back to fuel after the twist, which undercuts it.",
+        "visuals": "There is a real Outlook headline, a fuel photo, a bar chart and a versus split. But the hook bottom half, S02b's lower half and S08's chart are mostly empty, S09 is just two pills on a reused photo, and S10's gauge sits small up top.",
+        "pacing": "Many shots hold about 6 s without change: S02 (0:07–0:12), S05 (0:22–0:27), S06 (0:28–0:33), S08 (0:37–0:42), S09 (0:43–0:48), S10 (0:49–0:54) and the S01 hold.",
+        "clarity": "'Fuel is tied to the dollar' blurs fuel and forex, so 'most of the loss isn't fuel' looks shaky. 'Passenger-km' and 'yield' are jargon. Sources are visible.",
+        "polish": "The red highlight boxes on the headline at 0:25 don't line up with the text. The '3RD LOSS IN A ROW' stamp sits on top of the card. Captions show half-faded words, and the photo credit is crammed at the top."
+      },
+      "best": [
+        "S05: the real Outlook Business headline plus Walsh's 'no choice' quote is strong proof that makes the fare stake believable",
+        "The 0:34 turn ('most of the loss isn't fuel', ₹1,879 → ₹724 Cr) is a real, surprising twist placed at the right point"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:05",
+          "problem": "The hook shows only +34%. 'Losing' and 'Why?' are spoken but not shown, the lower half of the frame is empty, and the frame is static for about 4 s.",
+          "fix": "At about 1.8 s, push in and stamp a red '₹1,879 Cr LOSS?' block under the plane in the empty lower half. Put the question on screen ('So why is it LOSING?'). Show the caption from frame 0."
+        },
+        {
+          "where": "S05–S10 / 0:22–0:54",
+          "problem": "Each graphic holds about 6 s with no visual change, so the middle drags.",
+          "fix": "Add a beat at about 3 s in each scene. S05: zoom to the quote. S06: count up ₹9,967 Cr, then show a +67% bar. S08: animate the ₹1,155 Cr forex gap as a red bracket between the bars. S09: draw a $→₹ arrow flow over the photo. S10: fill the gauge full-width."
+        },
+        {
+          "where": "S09–S10 / 0:43–0:54",
+          "problem": "After the twist, 'fuel tied to the dollar' and then 'fares cover 60% of the fuel rise' pull the story back to fuel and muddle what the twist means.",
+          "fix": "Rewrite S09 as 'Plane leases are paid in dollars. The rupee fell X%, so the same lease costs ₹Y more', with one concrete forex number. Cut S10 or merge it into S11 as the reason more hikes are coming."
+        }
+      ],
+      "oneLine": "The twist and the proof are real, but the hook never shows the loss, and the middle half crawls through 6-second static cards.",
+      "costUsd": 0.2575126,
+      "frames": "projects/reel-025/review/v1/frames.jpg"
+    },
+    {
+      "version": 2,
+      "at": "2026-11-22T15:28:37.454Z",
+      "file": "projects/reel-025/renders/v2-newsprint.mp4",
+      "overall": 7,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 7,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "The '₹1,879 Cr LOSS?' stamp now lands at 2 s. Frame 0.1 still has no caption, 'Why?' is never on screen, the lower half is empty and the plane cuts off the 34%.",
+        "story": "The twist now has a real mechanism (leases in dollars, ₹1,155 Cr hit). S04 still repeats the hook number, and S11 opens on 'fuel rise' after the twist.",
+        "visuals": "New useful beats: the forex bracket in S08, the step-by-step flow in S09 and the fuel bars in S06. The hook's lower half and the space under S11's small cards are still empty.",
+        "pacing": "Cutting S10 and the new beats in S05, S08 and S09 fixed most of the 6 s holds. S06 (0:28–0:33), S02 (0:07–0:12) and the S01 hold are still static.",
+        "clarity": "'Leases in dollars → weaker rupee → ₹1,155 Cr hit' is now concrete and believable. 'Passenger-km' is still jargon. Sources are visible.",
+        "polish": "The plane card covers the bottom of '34%'. The LOSS stamp sits on the plane. The headline highlight boxes at 0:25 still don't line up. 'IT'S THE RUPEE' overlaps the bar. Captions still have half-faded words."
+      },
+      "best": [
+        "The S09 flow (dollar lease → weaker rupee → ₹1,155 Cr hit) on a real IndiGo photo makes the twist concrete and believable",
+        "The S08 bracket shows the ₹1,155 Cr forex gap between ₹1,879 and ₹724, so the payoff is visual, not just spoken"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:05",
+          "problem": "The plane card cuts off the bottom of '34%', frame 0 has no caption, 'Why?' never appears, and the lower half of the frame is empty.",
+          "fix": "Shrink the 34% so it clears the plane, or move the plane below it. Show the caption from frame 0. Move the '₹1,879 Cr LOSS?' stamp into the empty space under the plane and add a big 'So why is it LOSING?' line there at about 3 s."
+        },
+        {
+          "where": "S04 / 0:17–0:21 and S11 / 0:50–0:53",
+          "problem": "S04 repeats the hook's number with jargon ('passenger-km'). S11 opens with 'fuel rise' right after the rupee twist, which blurs the payoff.",
+          "fix": "Cut S04, or reword it as 'A Delhi–Mumbai seat: ₹X then, ₹Y now' with a fare example. Rewrite the S11 opener to 'And fuel is still only 60% covered' so it reads as a second pressure on fares, not a step back."
+        },
+        {
+          "where": "S06 / 0:28–0:33, S05 / 0:25, S08 / 0:37",
+          "problem": "S06 is static for about 5 s. The highlight boxes on the headline at 0:25 are offset from the words. The 'IT'S THE RUPEE' stamp covers the ₹1,879 bar.",
+          "fix": "In S06, grow the Jul–Sep 2026 bar from ₹5,960 to ₹9,967 at about 2 s. Re-align the highlight rectangles to the text bounds of 'No Choice' and 'Raise Fares'. Move the rupee stamp above the bars."
+        }
+      ],
+      "oneLine": "The twist finally makes sense and the middle moves, but the hook still doesn't put the 'why is it losing' question on screen, and small layout clashes keep it below the bar.",
+      "changes": {
+        "better": [
+          "S09 0:43–0:49: rewritten as a lease → rupee → ₹1,155 Cr flow, clearing up the fuel/forex blur",
+          "S10 cut: the fuel gauge no longer drags the story back after the twist",
+          "S08 0:40: an animated ₹1,155 Cr forex bracket adds a beat and the proof",
+          "S05 0:25: zooms in on the headline; S06 now has fuel comparison bars",
+          "S01 2 s: the loss is now shown on screen in the hook"
+        ],
+        "worse": [
+          "S01: the bigger 34% is now cut off by the plane card, and the LOSS stamp sits on top of the plane photo"
+        ]
+      },
+      "comparedTo": 1,
+      "costUsd": 0.30147619999999997,
+      "frames": "projects/reel-025/review/v2/frames.jpg"
+    }
+  ]
+}

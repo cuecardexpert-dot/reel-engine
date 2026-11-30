@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "Foreign banks are entering India by buying local banks instead of building their own from scratch",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Industry Shift / Banking M&A",
+    "hook": "India banking market itna attractive hai toh foreign banks khud branches kyun nahi khol rahe? Fairfax IDBI kharid raha hai, SMBC Yes Bank mein, Emirates NBD RBL mein. Strategy hai: build nahi—buy. Why?",
+    "mystery": "Why are global banks willing to pay billions to buy Indian banks instead of simply opening branches and building their own customer base?",
+    "viral": "Bank-account familiarity + billions of dollars + foreign capital + buy-vs-build contradiction + banking consolidation",
+    "why": "Reuters identifies a broader buy-not-build pattern: Fairfax's $5.56B IDBI Bank deal, SMBC's 24% Yes Bank stake, Emirates NBD's 60% RBL Bank acquisition and Bank of America's Jio Financial investment as foreign capital seeks scalable regulated Indian financial platforms.",
+    "angle": "Banking is unusually hard to build from zero because licences, branches, deposits, customers, compliance systems and trust take years. Buying an existing regulated platform can compress that timeline dramatically, potentially intensifying competition for Indian deposits and borrowers.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Foreign bank logo → empty India map → years-long branch build crossed out → IDBI/Yes/RBL deal cards → existing customers/deposits instantly appear",
+    "source1": "",
+    "source2": "",
+    "caveats": "Distinct from Oct 15 IDBI turnaround story: this is the broader foreign-bank acquisition strategy across multiple institutions, not IDBI's cleanup. Some transactions remain subject to regulatory approvals.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "23509e5a85ef",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.137Z",
+  "sheet": {
+    "id": "IB-20261021-06",
+    "row": 77,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

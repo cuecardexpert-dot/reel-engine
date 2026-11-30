@@ -1,0 +1,84 @@
+{
+  "at": "2026-11-22T14:41:30.381Z",
+  "linesHash": "49297ca69a00",
+  "words": 158,
+  "verdict": "revise",
+  "scores": {
+    "hook": 8,
+    "story": 7,
+    "clarity": 6
+  },
+  "oneLine": "A strong name-number-stake hook and a real currency twist, but the ₹1,333 crore and ₹724 crore figures don't add up on screen, the 34% is explained twice, revenue arrives as a flat afterthought, and the ending reaches past the brief.",
+  "notes": {
+    "hook": "S01 has the brand, the number, the viewer's stake and a question, all in 2 s. But 'Your IndiGo fare: up 34% a km' says your ticket price rose 34%. The 34% is IndiGo's average earnings per passenger km (yield), not your fare. The colon-fragment wording is also clipped. Saying 'IndiGo earns 34% more per km from you' is accurate and hits harder.",
+    "story": "There is one clear question ('what's eating your extra fare?'), asked at S03 and answered at S09 (~65%). The timing is right. The rupee twist is real: viewers will blame fuel. The middle sags, though. S04 explains the 34% again right after the hook. S07 ('revenue still rose 26%') is a 2-second flat beat that belongs in the setup, not after the fuel suspect. The 'fewer flyers' suspect from the brief is dropped, which leaves only one red herring before the twist. The ending ('may cost more again') is a soft maybe. A dated what-to-watch tied to Walsh's own words would land harder.",
+    "clarity": "1) S09 says currency cost ₹1,333 crore and that without it the loss is ₹724 crore. But 1,879 − 1,333 = 546, so a viewer doing the sum stops trusting the numbers. The two figures are probably on different bases (pre-tax vs net). 2) S02 says 'in one quarter' without saying which (July–September). 3) 'Per km' needs 'per passenger' once, or it reads as your ticket price. 4) S12's 'rupee still weak' is a claim about the present, and the brief doesn't support it. 5) The 34% is effectively said twice (S01 and S04's ₹4.69→₹6.30)."
+  },
+  "fixes": [
+    {
+      "where": "S09",
+      "problem": "₹1,333 crore forex cost and a ₹724 crore ex-forex loss don't subtract from ₹1,879 crore (that would leave ₹546 crore). On screen it looks like a maths error, and the basis isn't in the brief.",
+      "fix": "Say only one of the two figures: \"It's the rupee. Without currency losses, IndiGo's loss shrinks to just ₹724 crore.\" (graphic: ₹1,879 Cr → ₹724 Cr bar). Keep ₹1,333 Cr off screen unless the filing confirms both are on the same basis."
+    },
+    {
+      "where": "S02 + S07",
+      "problem": "Revenue +26% lands after the fuel suspect as a flat 2-second beat. It belongs in the setup as part of the paradox. S02 also doesn't say which quarter.",
+      "fix": "S02: \"Revenue up 26%. Yet a ₹1,879 crore loss in July–September. Its third loss in a row.\" Then delete S07."
+    },
+    {
+      "where": "S01",
+      "problem": "'Your IndiGo fare: up 34% a km' misstates the number: the 34% is IndiGo's average earnings per passenger km, not your ticket price. The clipped fragments also read like a slide, not speech.",
+      "fix": "\"IndiGo earns 34% more per km from you. Still a loss. Why?\""
+    },
+    {
+      "where": "S04",
+      "problem": "This repeats the hook's 34% as ₹4.69→₹6.30 and spends ~18 words on it, so the same number is said twice.",
+      "fix": "Shorten it to the proof of the hook: \"₹4.69 a passenger-km last year. ₹6.30 now.\" (on screen as a before/after). Or cut it and put both figures under the S01 number."
+    },
+    {
+      "where": "S12",
+      "problem": "'Rupee still weak' goes beyond the brief, and 'may cost more again' is a soft maybe. It needs a dated consequence in the CEO's own words.",
+      "fix": "\"Walsh says there's no choice but to raise fares. Booking for December? Watch the holiday fares.\""
+    }
+  ],
+  "hook": "IndiGo earns 34% more per km from you. Yet it's still losing crores. Why?",
+  "cut": [
+    "S07: merge into S02 (revenue +26% as part of the paradox)",
+    "S04: cut it down to the two numbers, or fold them into S01's graphic",
+    "S09: say either ₹1,333 Cr or ₹724 Cr, not both",
+    "Together these bring the spoken words from about 161 down to about 140–145, inside the ~150 budget"
+  ],
+  "costUsd": 0.23594739999999997,
+  "rounds": [
+    {
+      "at": "2026-11-22T14:39:13.595Z",
+      "linesHash": "f195e8c7ee96",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-22T14:40:30.747Z",
+      "linesHash": "1154bfea6b33",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "clarity": 7
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-22T14:41:30.381Z",
+      "linesHash": "49297ca69a00",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-23T02:26:47.455Z",
+  "theme": "luxe",
+  "key": "06ec12a270af9bea",
+  "startKey": "06ec12a270af9bea",
+  "errors": [
+    "add \"shows\" in lines.json for S15: what each graphic shows, as \"<kind>: <what>\" with kind = number / name / compare / proof / place / timeline / process / punch (e.g. \"number: ₹1.08 → ₹2.03 lakh crore\"). No real number, name, comparison or proof = decoration: cut it or rethink it",
+    "S02: text touches the frame edge (keep 40+ px from both sides) — \"State pumps' diesel sales · 1–15 Oct vs last year\" at [10,464,1070,544]",
+    "scenes open on a blank frame, filled at 0.15 s vs 70% in: S02 (0% → 52%), S09 (0% → 97%). Have the main element on screen from the cut (bars at full height, cards complete, counters at their value) and animate from there",
+    "S07: no visual change for 5.5s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "S01: frame mostly empty (content fills 21% of the frame height)",
+    "S12: overlap: text covered by another element (move it to empty space, never on top) — \"Oct\" under a drawing at [764,773,809,803] (mid-scene, 35% in)",
+    "S13: text under Instagram's right-side buttons — \"WORLD DIESEL STAYED HIGH\" at [49,1074,1031,1196]",
+    "S15: text under Instagram's right-side buttons — \"Price frozen since 25 May\" at [643,1028,1016,1064]",
+    "S01: the hook scene holds 4.8 s; keep S01 to 2–4 s and change the picture in S02",
+    "scenes enter nearly empty, filled at 0.15 s vs 70% in: S10 (35% → 80%). Have the main element on screen from the cut (bars at full height, cards complete, counters at their value) and animate from there"
+  ],
+  "story": [
+    "hook 9/10: \"₹28 lost a litre. Yet Indian Oil sells more. Why?\"",
+    "hook options: H1 9 · H2 8 · H3 9",
+    "re-hooks: 9 turns · longest gap 14s"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ib-20261115-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-15",
+    "story": "Blackstone's ₹5,000 crore IIFL bet shows why lending growth needs capital before loans",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 90,
+    "type": "explainer",
+    "category": "Business Model / Lending",
+    "hook": "IIFL customers ko loan deta hai. Lekin loans badhane se pehle company ko khud ₹6,414 crore capital kyun chahiye?",
+    "mystery": "Why does a lender need ₹6,414 crore of fresh capital to expand gold and secured loans?",
+    "viral": "Money-behind-money puzzle + gold loans + foreign capital + regulatory capital ratios",
+    "why": "Blackstone plans ₹5,000 crore investment for ~16% of IIFL as part of ₹6,414 crore raise; projected capital adequacy 17% to ~30%.",
+    "angle": "Lenders' capacity to grow is constrained by regulatory capital and borrowing cost; stronger equity may improve funding economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Gold jewellery → secured loan → capital adequacy meter 17%→30% → Blackstone investment",
+    "source1": "https://www.iifl.com/",
+    "source2": "https://www.reuters.com/world/india/blackstone-buy-about-16-stake-indias-iifl-finance-535-million-2026-11-10/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "27cadee1cfed",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.299Z",
+  "sheet": {
+    "id": "IB-20261115-05",
+    "row": 195,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

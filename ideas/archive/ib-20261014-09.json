@@ -1,0 +1,60 @@
+{
+  "id": "ib-20261014-09",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "Urban Company wants more capital despite already sitting on roughly ₹2,000 crore cash",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Capital Strategy",
+    "hook": "Urban Company ke paas roughly ₹2,000 crore cash hai. IPO ka paisa bhi pura use nahi hua. Phir company ₹2,000–2,500 crore aur kyun raise karna chahti hai?",
+    "mystery": "Why is a recently listed company considering another ₹2,000–2,500 crore fundraise while it already has around ₹2,000 crore in cash/treasury investments and unused IPO proceeds?",
+    "viral": "Famous startup + huge cash contradiction + post-IPO surprise + house-help relatability + competitive burn",
+    "why": "Urban Company's board is considering fresh equity-linked fundraising while InstaHelp remains loss-making and competition from Snabbit and Pronto intensifies.",
+    "angle": "An IPO may not be the end of startup fundraising. Listed new-age companies can use public markets repeatedly to finance expensive category creation—if investors believe future returns justify dilution.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Urban Company app → ₹2,000cr cash pile → IPO bell → InstaHelp cleaner → competitors → fresh fundraise arrow",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "skipped",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "skipped",
+      "at": "2026-11-20T12:31:54.050Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "99b61fe96566",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.068Z",
+  "sheet": {
+    "id": "IB-20261014-09",
+    "row": 24,
+    "missing": true
+  },
+  "check": {
+    "state": "duplicate",
+    "reasons": [
+      "Same story as IB-20261014-06"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 27 words"
+    ],
+    "duplicateOf": "ib-20261014-06"
+  },
+  "skipReason": ""
+}

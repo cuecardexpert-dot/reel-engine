@@ -1,0 +1,76 @@
+{
+  "_comment": "Hinglish version (v2). `line` = on-screen caption in Roman Hinglish (*x* = emphasis). `say` = what the voice reads, in Devanagari so the Hindi voice pronounces it naturally. Edit, then run: node scripts/voiceover.mjs reel-004",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "voDir": "reel-004-hi",
+  "lines": {
+    "S01": {
+      "line": "Reliance coal ko bina khode, *gas mein badalna* chahta hai.",
+      "say": "रिलायंस... कोल को बिना खोदे, गैस में बदलना चाहता है!"
+    },
+    "S02": {
+      "line": "Aur iske liye *₹43,000 crore* ka plan hai.",
+      "say": "और इसके लिए... तैंतालीस हज़ार करोड़ का प्लान है!"
+    },
+    "S03": {
+      "line": "Reuters ke mutabik, *Andhra Pradesh* ke saath *draft deal* hai.",
+      "say": "रॉयटर्स के मुताबिक, आंध्र प्रदेश के साथ ड्राफ़्ट डील है।"
+    },
+    "S04": {
+      "line": "Lekin yahan hai *twist*.",
+      "say": "लेकिन... यहाँ है ट्विस्ट!"
+    },
+    "S05": {
+      "line": "Normally coal *khod ke jalaya* jaata hai. Lekin Reliance use *zameen ke andar hi* gas banana chahta hai.",
+      "say": "नॉर्मली कोल खोद के जलाया जाता है. लेकिन रिलायंस... उसे ज़मीन के अंदर ही गैस बनाना चाहता है!"
+    },
+    "S06": {
+      "line": "Wells coal seam tak jaate hain. *Oxygen aur steam* andar, controlled reaction se gas banti hai, aur *upar aa jaati hai*.",
+      "say": "वेल्स कोल सीम तक जाते हैं। ऑक्सीजन और स्टीम अंदर, कंट्रोल्ड रिएक्शन से गैस बनती है, और ऊपर आ जाती है।"
+    },
+    "S07": {
+      "line": "Ab *₹43,000 crore* ko dhyaan se dekho.",
+      "say": "अब... तैंतालीस हज़ार करोड़ को ध्यान से देखो."
+    },
+    "S08": {
+      "line": "Sirf *₹3,000 crore* phase one ke liye: exploration aur pilots.",
+      "say": "सिर्फ़ तीन हज़ार करोड़... फ़ेज़ वन के लिए: एक्सप्लोरेशन और पायलट्स."
+    },
+    "S09": {
+      "line": "Baaki *₹40,000 crore* tabhi, jab trials safal hon aur *regulators approve* karein.",
+      "say": "बाकी चालीस हज़ार करोड़? तभी, जब ट्रायल्स सफल हों, और रेगुलेटर्स अप्रूव करें!"
+    },
+    "S10": {
+      "line": "Matlab zyaadatar paisa abhi *sawaal* hai.",
+      "say": "मतलब ज़्यादातर पैसा... अभी सवाल है."
+    },
+    "S11": {
+      "line": "Toh *coal* pe daav kyun?",
+      "say": "तो कोल पे दाँव... क्यों?"
+    },
+    "S12": {
+      "line": "India fertiliser aur chemicals ke liye gas aur feedstock *import* karta hai. Desi coal se bani gas kuch *imports kam* kar sakti hai.",
+      "say": "इंडिया फ़र्टिलाइज़र और केमिकल्स के लिए गैस और फ़ीडस्टॉक इम्पोर्ट करता है. देसी कोल से बनी गैस... कुछ इम्पोर्ट्स कम कर सकती है!"
+    },
+    "S13": {
+      "line": "Yahi hai *energy security*.",
+      "say": "यही है... एनर्जी सिक्योरिटी!"
+    },
+    "S14": {
+      "line": "Lekin sawaal bhi hain: *carbon*, *groundwater*, aur *economics*.",
+      "say": "लेकिन सवाल भी हैं: कार्बन! ग्राउंडवॉटर! और इकोनॉमिक्स!"
+    },
+    "S15": {
+      "line": "Energy security aur decarbonisation *hamesha ek goal nahi*.",
+      "say": "एनर्जी सिक्योरिटी और डीकार्बनाइज़ेशन... हमेशा एक गोल नहीं!"
+    },
+    "S16": {
+      "line": "Asli sawaal technology nahi. Kya ye *commercially aur environmentally sustainable* hoga?",
+      "say": "असली सवाल टेक्नोलॉजी नहीं... क्या ये कमर्शियली और एनवायरनमेंटली सस्टेनेबल होगा?"
+    },
+    "S17": {
+      "line": "Aapki kya raay hai? Comment karo, aur *follow* karo.",
+      "say": "आपकी क्या राय है? कमेंट करो, और फ़ॉलो करो!"
+    }
+  }
+}

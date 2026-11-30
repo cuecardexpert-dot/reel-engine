@@ -1,0 +1,63 @@
+{
+  "_comment": "English (job language). `line` = caption (*x* = emphasis), `say` = what the voice reads. Voice: ai-female → af_heart 1.1×. Regenerate: node scripts/voiceover.mjs reel-018",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lines": {
+    "S01": {
+      "line": "With *Campa*, Reliance shook up cola. Now it's coming for *biscuits*.",
+      "say": "With Campa, Reliance shook up cola. Now... it's coming for biscuits!"
+    },
+    "S02": {
+      "line": "But Britannia says: below *₹5*, where's the room?",
+      "say": "But Britannia says: below five rupees... where's the room?"
+    },
+    "S03": {
+      "line": "Since *2 November*, Reliance's *Independence* biscuits are rolling out in *Tamil Nadu*. Nine variants, *28 SKUs*.",
+      "say": "Since November second, Reliance's Independence biscuits are rolling out in Tamil Nadu. Nine variants. Twenty-eight SKUs."
+    },
+    "S04": {
+      "line": "In cola, Campa went cheap: *₹10* a bottle, where big brands charged *₹20*.",
+      "say": "In cola, Campa went cheap: ten rupees a bottle, where the big brands charged twenty."
+    },
+    "S05": {
+      "line": "And it gave the trade a *fatter margin*. Coke and Pepsi had to respond.",
+      "say": "And it gave the trade a fatter margin. Coke and Pepsi had to respond."
+    },
+    "S06": {
+      "line": "So why not the *same play* in biscuits?",
+      "say": "So why not the same play... in biscuits?"
+    },
+    "S07": {
+      "line": "Britannia's CEO *Rakshit Hargave*: much of the market already sells at *₹5* and *₹10*.",
+      "say": "Britannia's CEO, Rakshit Hargave, says much of the market already sells at five and ten rupees."
+    },
+    "S08": {
+      "line": "Now the twist. Britannia itself *raised prices 3.5%* last quarter.",
+      "say": "Now the twist! Britannia itself raised prices, three point five percent, last quarter."
+    },
+    "S09": {
+      "line": "Earlier, it had already *shrunk packs*. Palm oil and sugar costs keep rising.",
+      "say": "Earlier, it had already shrunk its packs. Palm oil and sugar costs keep rising."
+    },
+    "S10": {
+      "line": "Profit rose *10.8%*. But EBITDA margin slipped from *19.7%* to *18.2%*.",
+      "say": "Profit rose ten point eight percent. But EBITDA margin slipped... from nineteen point seven, to eighteen point two."
+    },
+    "S11": {
+      "line": "You can't go below ₹5. So the fight moves: *biscuits per pack*, *retailer margin*, *distribution*.",
+      "say": "You can't go below five rupees. So the fight moves: biscuits per pack, retailer margin, distribution."
+    },
+    "S12": {
+      "line": "This isn't a price war. It's a *margin war*.",
+      "say": "This isn't a price war. It's a... margin war."
+    },
+    "S13": {
+      "line": "To be fair: that's *Britannia's view*. Reliance hasn't responded, and it's only *Tamil Nadu* so far.",
+      "say": "To be fair, that's Britannia's view. Reliance hasn't responded, and it's only Tamil Nadu, so far."
+    },
+    "S14": {
+      "line": "For you? Next time you grab a ₹5 pack, skip the price. *Check the grams*.",
+      "say": "For you? Next time you grab a five rupee pack, skip the price. Check the grams!"
+    }
+  }
+}

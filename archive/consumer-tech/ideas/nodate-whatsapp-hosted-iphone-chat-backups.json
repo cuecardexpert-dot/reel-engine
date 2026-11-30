@@ -1,0 +1,49 @@
+{
+  "id": "nodate-whatsapp-hosted-iphone-chat-backups",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "WhatsApp-hosted iPhone chat backups",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Messaging / Cloud Storage",
+    "hook": "WhatsApp Meta ka… backup Apple iCloud par kyun?",
+    "mystery": "Why should WhatsApp iPhone backups depend on iCloud?",
+    "viral": "WhatsApp + lock-in + money",
+    "why": "Backup choice may change cloud dependence",
+    "angle": "Chat backup infrastructure and portability",
+    "numbers": "",
+    "companies": "",
+    "visual": "iCloud full → alternate backup",
+    "source1": "WABetaInfo",
+    "source2": "MacRumors",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "82f8a24e5623",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

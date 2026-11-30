@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261112-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-12",
+    "story": "Fake high-court orders triggered blocking of 129 websites—how did forged documents reach India's internet infrastructure?",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Business Mystery / Regulation",
+    "hook": "129 websites block karne ke orders aaye—high court ke naam par. Reuters ne check kiya toh court orders fake nikle. Internet ko block karne wali system mein verification kaise fail hua?",
+    "mystery": "How could apparently forged court orders lead to government website-blocking instructions without being detected?",
+    "viral": "Institutional contradiction; document-forgery reveal; digital infrastructure vulnerability",
+    "why": "Online platforms, ISPs and every internet user depend on authentic legal instructions.",
+    "angle": "Legal-document authenticity and verification workflows are cybersecurity infrastructure; investigation has not identified the forger.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Fake court seal and QR → telecom blocking notice → 129 websites → court records check → police probe",
+    "source1": "https://www.reuters.com/world/india-ordered-website-takedowns-fake-court-orders-reuters-finds-police-launch-2026-11-11/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "060ae27257b5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.965Z",
+  "sheet": {
+    "id": "IB-20261112-01",
+    "row": 16
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 31 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

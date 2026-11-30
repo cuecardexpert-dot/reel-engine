@@ -1,0 +1,49 @@
+{
+  "id": "nodate-ring-smart-lock-can-generate-emergency-power-by-hand",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Ring smart lock can generate emergency power by hand",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smart Home / Weird Gadget",
+    "hook": "Smart lock ki battery dead ho gayi… toh ghar ke andar kaise jaoge?",
+    "mystery": "If a smart lock battery dies, do you get locked out of your own home?",
+    "viral": "WTF + universal problem + contradiction + demo",
+    "why": "Shows how smart-home convenience creates new failure modes.",
+    "angle": "The smarter the home gets, the more important dumb backups become.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Dead battery icon → hand turns dial → lock powers on",
+    "source1": "Ring Blog",
+    "source2": "Consumer-tech coverage",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "668a278793ec",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261028-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-28",
+    "story": "Japanese companies are pitching ₹8–10 lakh crore for India—but their wish list exposes what could block the investment",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 92,
+    "type": "explainer",
+    "category": "Strategic Bet / Foreign Investment",
+    "hook": "Japanese business delegation India mein ₹8–10 lakh crore investment opportunity ki baat kar rahi hai. Sounds massive. But same delegation ki wish list dekho: faster approvals, predictable taxes, skilled workers. Investment ka bottleneck paisa hai—or execution?",
+    "mystery": "Why would Japanese companies talk about ₹8–10 lakh crore of India investment while simultaneously asking India to fix approvals, tax predictability and skilled-worker shortages?",
+    "viral": "₹8–10L cr scale + Japan/India + China+1 + bullet train + investment-promise-vs-execution tension",
+    "why": "A 32-member Japanese business delegation proposed ₹8–10 lakh crore of potential infrastructure/manufacturing investment over coming years, while highlighting faster approvals, predictable taxation and skilled-worker availability as requirements.",
+    "angle": "Foreign capital does not choose countries on market size alone. Execution friction—permits, tax certainty, skills and project sequencing—can determine how much announced interest converts into factories and infrastructure.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Japan → ₹8–10L cr counter → India factories/bullet train → red tape/tax/skills gates → proposal vs actual investment meter",
+    "source1": "",
+    "source2": "",
+    "caveats": "This is proposed/pitched investment interest, not committed capex. Keep MAYBE until specific company/project commitments emerge.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "17a04382a325",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.190Z",
+  "sheet": {
+    "id": "IB-20261028-05",
+    "row": 116,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

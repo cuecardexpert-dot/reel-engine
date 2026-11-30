@@ -1,0 +1,299 @@
+{
+  "id": "nodate-aeon-mobile-android-remote-wipe-no-longer-works",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Aeon Mobile Android remote wipe no longer works",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Android / Security",
+    "hook": "Android secure hua… aur security app ka wipe feature fail?",
+    "mystery": "Why can stronger OS restrictions break a paid security feature?",
+    "viral": "Security paradox",
+    "why": "Remote erase promises must be reliable",
+    "angle": "Permissions can break third-party management features",
+    "numbers": "",
+    "companies": "",
+    "visual": "Wipe command → lock screen",
+    "source1": "Aeon Mobile notice",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T11:33:30.610Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T11:36:52.735Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T11:37:32.234Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T11:38:13.983Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-20T11:47:59.347Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "7e3fa7aa0df0",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:47:59.347Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-20T11:33:30.610Z",
+    "event": "On 17 Nov 2026 Aeon Mobile, a Japanese MVNO owned by the AEON retail group, posted an outage notice. Its optional Android app 'Aeon Mobile Security Plus' (¥220/month incl. tax, managed through the 'My AhnLab' account) cannot remotely factory-reset (wipe) phones running Android 14 or later. When a wipe is sent, the phone shows a 'remote control running' message, then only locks and turns its screen off. Aeon blames a revision of Android's security policy. It is investigating whether it can keep offering device wipe on Android 14+ at all, and says it will announce next steps later.",
+    "eventDate": "2026-11-17",
+    "premise": {
+      "holds": "yes",
+      "note": "The premise is accurate: a paid remote-wipe feature fails on Android 14+ because of OS restrictions. The official notice and ASCII.jp both confirm it. But it is a small, Japan-only story. The product is not sold in India, and the notice mentions no refunds, user numbers or fix. Android 14 shipped in Oct 2023, yet Aeon only flagged this in Nov 2026, so the trigger was probably an app update, not a new OS change (see uncertainties)."
+    },
+    "mechanism": "Platform control over third-party features. Since Android 9, Google has been phasing out the old 'Device Admin' API that consumer security apps used for powers like wiping a phone. It is pushing those powers into Android Enterprise, where only a fully managed 'device owner' (usually a company's management system, set up when the phone is configured) gets them. From API 34 (Android 14), an app that targets the new SDK and calls the old wipeData() from the phone's main user gets an IllegalStateException. The full factory-reset call, wipeDevice(), is meant for Device Owners or organisation-owned Profile Owners. An ordinary Play Store security app is neither, so it loses the ability to factory-reset. Google's own Find My Device keeps that ability, so the OS owner holds a capability that third-party paid apps used to sell. The 2+ year gap suggests the trigger was the Play Store forcing apps to target a newer API level, not the OS update itself; that part is inference.",
+    "claims": [
+      {
+        "claim": "Aeon Mobile announced on 17 Nov 2026 that Aeon Mobile Security Plus cannot factory-reset (remote wipe) devices on Android 14 and later",
+        "kind": "verified",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "Official notice (障害情報) titled 「イオンモバイルセキュリティPlus」で端末を初期化できない事象が発生しています, confirmed by ASCII.jp on 18 Nov 2026"
+      },
+      {
+        "claim": "The failure is caused by a change to Android OS security policy",
+        "kind": "company-claim",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "Notice says 「Android OSのセキュリティポリシーの改定」. This fits Google's API 34 restrictions on wipeData/wipeDevice, but Aeon does not name the specific API"
+      },
+      {
+        "claim": "When a wipe is sent, the target phone shows a 'remote control running' message and then only locks and turns its screen off instead of wiping",
+        "kind": "company-claim",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "Described in the notice. A wipe sent from another device on the same account only locks the screen"
+      },
+      {
+        "claim": "Aeon is considering whether to keep offering device wipe on Android 14+ at all; no fix or date announced",
+        "kind": "company-claim",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "「今後の対応につきましては、決まり次第あらためてご案内申し上げます」"
+      },
+      {
+        "claim": "Aeon Mobile Security Plus costs ¥220/month incl. tax",
+        "kind": "verified",
+        "source": "https://aeonmobile.jp/option/",
+        "note": "Also stated in the notice. Bundled in イオンスマホ安心パックPlus. Non-subscriber iOS users pay ¥250 in-app"
+      },
+      {
+        "claim": "From API 34 (Android 14), an app targeting UPSIDE_DOWN_CAKE that calls wipeData() from the primary/last full user gets an IllegalStateException, and the full factory reset moves to the new wipeDevice()",
+        "kind": "verified",
+        "source": "https://developer.android.com/reference/android/app/admin/DevicePolicyManager",
+        "note": "Google's API reference, though I read it through a page summary, so recheck the exact wording. wipeDevice() was added in API 34. Android's own DeviceLock and TestDPC code moved to wipeDevice for Android U"
+      },
+      {
+        "claim": "Some security vendors have removed remote wipe for Android 14+ devices from their apps",
+        "kind": "verified",
+        "source": "https://www.av-comparatives.org/tests/mobile-security-review-2025/",
+        "note": "Independent test lab, review released 13 Jun 2025. The sentence names no vendors. So the Aeon case is part of a wider industry pattern"
+      },
+      {
+        "claim": "MDM vendors no longer support Wipe Device on Android 14+ devices enrolled via legacy/generic (Device Admin) enrollment",
+        "kind": "verified",
+        "source": "https://www.hexnode.com/forums/topic/wipe-option-availability/",
+        "note": "Vendor forum (Hexnode), consistent with Google's Device Admin deprecation page"
+      },
+      {
+        "claim": "Google has been deprecating Device Admin in favour of Android Enterprise since Android 9/10",
+        "kind": "verified",
+        "source": "https://developers.google.com/android/work/device-admin-deprecation",
+        "note": "Primary Google documentation"
+      }
+    ],
+    "numbers": [
+      {
+        "value": "¥220/month (incl. tax)",
+        "what": "price of Aeon Mobile Security Plus",
+        "period": "as listed Nov 2026",
+        "source": "https://aeonmobile.jp/option/"
+      },
+      {
+        "value": "¥250/month (incl. tax)",
+        "what": "in-app price for non-Aeon-Mobile iOS users",
+        "period": "as listed Nov 2026",
+        "source": "https://aeonmobile.jp/option/"
+      },
+      {
+        "value": "Android 14 (API 34) and later",
+        "what": "OS versions where the remote wipe fails",
+        "period": "notice of 17 Nov 2026",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/"
+      }
+    ],
+    "companies": [
+      "Aeon Mobile (AEON Retail)",
+      "AhnLab",
+      "Google"
+    ],
+    "sources": [
+      {
+        "url": "https://aeonmobile.jp/news/notice_261117_01/",
+        "title": "「イオンモバイルセキュリティPlus」で端末を初期化できない事象が発生しています (2026.11.17)",
+        "primary": true
+      },
+      {
+        "url": "https://aeonmobile.jp/option/",
+        "title": "Aeon Mobile options page (Security Plus pricing)",
+        "primary": true
+      },
+      {
+        "url": "https://ascii.jp/en/elem/000/004/452/4452486/",
+        "title": "Aeon Mobile Reports Remote Wipe Bug Affecting Android 14 and Later Smartphones (ASCII.jp, 18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://developer.android.com/reference/android/app/admin/DevicePolicyManager",
+        "title": "DevicePolicyManager API reference (wipeData / wipeDevice)",
+        "primary": true
+      },
+      {
+        "url": "https://developers.google.com/android/work/device-admin-deprecation",
+        "title": "Google: Device admin deprecation",
+        "primary": true
+      },
+      {
+        "url": "https://www.av-comparatives.org/tests/mobile-security-review-2025/",
+        "title": "AV-Comparatives Mobile Security Review 2025",
+        "primary": false
+      },
+      {
+        "url": "https://www.hexnode.com/forums/topic/wipe-option-availability/",
+        "title": "Hexnode forum: Wipe Option Availability",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "Why Aeon flagged it only in Nov 2026 when Android 14 launched in Oct 2023. Possibly a recent app update targeting a newer SDK (Play's target-API rule) or the older behaviour lingering, but this is not confirmed.",
+      "Whether the exact restriction hit is the API 34 wipeData IllegalStateException, the wipeDevice owner requirement, or something else. Aeon and AhnLab don't say.",
+      "No user numbers, refunds or price changes announced, and no fix date.",
+      "Whether AhnLab's own V3 app or other global security apps sold in India (Norton, Kaspersky, Quick Heal, McAfee) have the same limitation. AV-Comparatives names no vendors.",
+      "No India link: the product is Japan-only. Any ₹ conversion of ¥220 would need the date's rate, and I didn't check it.",
+      "The DevicePolicyManager wording comes from a summary of the page, not a verbatim read. Recheck before quoting on screen."
+    ],
+    "verdict": "weak",
+    "verdictNote": "The event is real, sourced from Aeon's own notice and an independent outlet, and the API 34 mechanism is well documented. But it is a small Japan-only, ¥220 add-on story with no India beat and no numbers on scale. It works only if reframed as 'Android 14+ quietly took remote wipe away from third-party security apps — use Google Find My Device', with the Indian-market vendor angle verified first.",
+    "model": "default",
+    "doneAt": "2026-11-20T11:36:52.735Z",
+    "basedOn": "7e3fa7aa0df0"
+  },
+  "draft": {
+    "title": "₹ nahi, ¥220 ka security app: Android 14 pe remote wipe fail kyun?",
+    "hooks": [
+      "Japan mein log ¥220 har mahine dete hain ek security app ko… aur uska sabse bada feature ab chalta hi nahi.",
+      "Phone chori, wipe command bheji… par Android 14 pe phone sirf lock hua. Data wahin ka wahin. Kyun?",
+      "Android zyada secure hua… aur Aeon Mobile ka paid remote wipe feature fail ho gaya."
+    ],
+    "hook": 0,
+    "script": "Japan mein log ¥220 har mahine dete hain ek security app ko… aur uska sabse bada feature ab chalta hi nahi. Feature hai remote wipe. Phone chori hua? Ek command bhejo, saara data mit jaata hai. Par 17 November ko Aeon Mobile ne notice daala. Android 14 aur usse naye phones pe wipe fail ho raha hai. Company kehti hai, command bhejo toh phone pe 'remote control running' aata hai… phir phone bas lock hota hai, screen off. Wipe nahi hota. Toh paid feature toda kisne? Hacker ne nahi. Company ke hisaab se, Android ki security policy ke badlaav ne. Google Android 9-10 ke daur se purana Device Admin system phase out kar raha hai. Aur Android 14 se, naye SDK wale app ka purana wipe call main user pe error deta hai. Aeon ne exact technical wajah nahi batayi. Par yeh akela case nahi. Kuch security vendors ne Android 14+ pe remote wipe hata hi diya. Aur Aeon ab soch raha hai ki yeh feature rakhe bhi ya nahi. Yeh app India mein nahi bikta. Par aap kisi anti-theft app ko paise dete ho? Pehle check karo… Android 14 pe wipe sach mein hota hai, ya sirf lock?",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "Aeon Mobile Security Plus costs ¥220 har mahine",
+        "status": "verified",
+        "source": "https://aeonmobile.jp/option/",
+        "note": "rests on C5 (¥220/month incl. tax, listed Nov 2026). Not converted to ₹: the dossier did not check the date's rate"
+      },
+      {
+        "claim": "17 November ko Aeon Mobile ne notice daala: Android 14 aur naye phones pe wipe fail",
+        "status": "verified",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "rests on C1"
+      },
+      {
+        "claim": "Company kehti hai: 'remote control running' aata hai, phir phone sirf lock hota hai, screen off",
+        "status": "verified",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "rests on C3, a company claim attributed with 'company kehti hai'"
+      },
+      {
+        "claim": "Company ke hisaab se Android ki security policy ke badlaav se hua",
+        "status": "verified",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "rests on C2, a company claim attributed with 'company ke hisaab se'"
+      },
+      {
+        "claim": "Google Android 9-10 ke daur se Device Admin phase out kar raha hai",
+        "status": "verified",
+        "source": "https://developers.google.com/android/work/device-admin-deprecation",
+        "note": "rests on C9"
+      },
+      {
+        "claim": "Android 14 se naye SDK wale app ka purana wipe call main user pe error deta hai",
+        "status": "verified",
+        "source": "https://developer.android.com/reference/android/app/admin/DevicePolicyManager",
+        "note": "rests on C6. Kept general on purpose: the dossier says the wording came from a summary, so no verbatim API text goes on screen"
+      },
+      {
+        "claim": "Aeon ne exact technical wajah nahi batayi",
+        "status": "verified",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "rests on the dossier's uncertainty: Aeon and AhnLab don't say which restriction applies. This keeps C6 from being read as the confirmed cause"
+      },
+      {
+        "claim": "Kuch security vendors ne Android 14+ pe remote wipe hata diya",
+        "status": "verified",
+        "source": "https://www.av-comparatives.org/tests/mobile-security-review-2025/",
+        "note": "rests on C7. No vendors are named because the source names none"
+      },
+      {
+        "claim": "Aeon soch raha hai ki feature rakhe ya nahi",
+        "status": "verified",
+        "source": "https://aeonmobile.jp/news/notice_261117_01/",
+        "note": "rests on C4, a company claim. No fix or date is promised"
+      },
+      {
+        "claim": "Yeh app India mein nahi bikta",
+        "status": "verified",
+        "source": "https://aeonmobile.jp/option/",
+        "note": "rests on the dossier premise that the product is Japan-only. It is the India beat, and it does not claim Indian apps are affected"
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T11:37:32.234Z",
+    "writtenAt": "2026-11-20T11:38:13.983Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-20T11:38:50.514Z",
+    "scriptHash": "ce8df0d4a9bc",
+    "researchVersion": 1,
+    "override": "weak"
+  },
+  "jobId": "j20261120-171759"
+}

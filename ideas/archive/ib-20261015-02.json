@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261015-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-15",
+    "story": "Jio seeks up to $108 billion valuation in India's biggest IPO",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "story",
+    "category": "Strategic Bet / Telecom & Digital",
+    "hook": "2016 mein Jio ne free voice aur cheap data se telecom hila diya. Ab up to $108 billion valuation par India ka biggest IPO. Investor actually kis business ko value kar raha hai?",
+    "mystery": "Jio used free data to build 533 million subscribers. Ten years later, what exactly are public investors being asked to pay $108 billion for?",
+    "viral": "Jio familiarity + India's largest IPO + 2016-to-2026 transformation + huge valuation + platform economics",
+    "why": "Jio plans to raise up to about $3.2 billion through 270 million new shares at ₹1,065–1,119 each, implying valuation up to roughly $108.3 billion; subscription is scheduled for Oct 21–23.",
+    "angle": "The deeper story is Jio's transition from a subsidised telecom challenger into a digital platform spanning connectivity, cloud and AI, while data-monetisation regulation remains a disclosed risk.",
+    "numbers": "",
+    "companies": "",
+    "visual": "2016 free Jio SIM → 533M users → 60% data traffic → cloud/AI → ₹1,119 share price → $108B valuation",
+    "source1": "https://www.reuters.com/world/india/mukesh-ambanis-jio-files-updated-prospectus-record-india-ipo-2026-10-14/",
+    "source2": "https://www.moneycontrol.com/news/business/ipo/jio-platforms-ipo-price-band-set-at-rs-1-065-1-119-for-india-s-biggest-share-sale-14052300.html",
+    "caveats": "Distinct from the historical Jio-vs-Airtel pricing-war fingerprint.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3764762f8875",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.072Z",
+  "sheet": {
+    "id": "IB-20261015-02",
+    "row": 28,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

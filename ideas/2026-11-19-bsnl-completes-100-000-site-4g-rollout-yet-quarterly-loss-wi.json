@@ -1,0 +1,71 @@
+{
+  "id": "2026-11-19-bsnl-completes-100-000-site-4g-rollout-yet-quarterly-loss-wi",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "BSNL completes 100,000-site 4G rollout yet quarterly loss widens to ₹1,532 crore",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": 97,
+    "type": "",
+    "category": "Business Mystery / Telecom",
+    "hook": "BSNL ne 1 lakh 4G sites rollout kar diye. Phir bhi loss ₹1,532 crore tak badh gaya.",
+    "mystery": "Why does a nationwide 4G rollout initially worsen BSNL finances?",
+    "viral": "Public brand",
+    "why": "Millions depend on affordable telecom.",
+    "angle": "Depreciation arrives before revenue.",
+    "numbers": "",
+    "companies": "",
+    "visual": "1 lakh towers map",
+    "source1": "https://tele.net.in/national-news/bsnl-announces-results-for-q2-fy27-12819139",
+    "source2": "https://allpress.in/article/645dc11adae6.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "skipped",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:18:16.517Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-19T17:22:50.838Z"
+    },
+    {
+      "stage": "shortlisted",
+      "at": "2026-11-19T17:22:57.873Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-19T17:23:42.353Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-19T17:28:14.676Z"
+    },
+    {
+      "stage": "skipped",
+      "at": "2026-11-19T18:09:00.013Z"
+    }
+  ],
+  "source": "paste",
+  "hash": "36b9a0893e14",
+  "importedAt": "2026-11-19T17:18:16.517Z",
+  "updatedAt": "2026-11-19T18:09:00.014Z",
+  "check": {
+    "state": "duplicate",
+    "reasons": [
+      "Same story as IB-20261119-01"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ],
+    "duplicateOf": "ib-20261119-01"
+  },
+  "mergedInto": "ib-20261119-01",
+  "skipReason": "Duplicate of IB-20261119-01"
+}

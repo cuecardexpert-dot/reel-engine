@@ -1,0 +1,435 @@
+{
+  "id": "ib-20261014-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "India wastes solar power during shortages—while planning much more coal",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Energy Transition",
+    "hook": "India ke paas solar power thi. Power shortage bhi thi. Phir bhi July-August mein 1.8 billion units renewable electricity waste hui. Aur ab India keh raha hai—humein aur coal plants chahiye. Dono ek saath kaise?",
+    "mystery": "How can India curtail solar electricity during power shortages and simultaneously conclude that it may need 105–150 GW more coal capacity by 2035?",
+    "viral": "Huge contradiction + electricity relatability + climate tension + infrastructure bottleneck + surprising numbers",
+    "why": "CREA analysis reported 1.8 billion units of renewable electricity curtailed in July-August, while the CEA chief says rising demand and reliability needs could require coal capacity beyond existing plans.",
+    "angle": "The real bottleneck in the energy transition is not just building solar panels; transmission, storage, grid flexibility and dependable power at the right hour determine whether clean generation can replace thermal capacity.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Solar farm → power-cut visual → electricity being curtailed → transmission lines → coal plant → demand curve",
+    "source1": "",
+    "source2": "",
+    "caveats": "Numbers and time periods must be stated precisely; avoid framing curtailment as simple 'waste' without explaining grid constraints.; Top immediate scripting candidate.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T02:33:48.408Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T02:37:12.963Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T02:37:27.382Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T02:38:31.047Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-20T02:56:40.314Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "489eb21c65a9",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.055Z",
+  "sheet": {
+    "id": "IB-20261014-01",
+    "row": 16,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-20T02:33:48.408Z",
+    "event": "On 12 Oct 2026, CREA's 'Quarterly Energy Snapshot for India: Q2 2026–27' reported that about 1,835 MU of renewable power (1,462 MU solar, 373 MU wind) was curtailed in July–August 2026, about 4.2% of solar generation, because of grid and operational limits. This happened while demand hit records, evening (non-solar) hours had small shortages and coal stocks were falling. The next day, 13 Oct 2026, CEA Chairperson Ghanshyam Prasad told the 20th India Energy Summit (Indian Chamber of Commerce) that India's plan to add 97 GW of coal by 2035 'probably… will go up to 105 GW or even 150 GW'.",
+    "eventDate": "2026-10-12",
+    "premise": {
+      "holds": "partly",
+      "note": "Both halves are real and came a day apart. But the sheet's framing needs two fixes. (1) The shortages and the curtailment happened at different hours. Power is wasted at midday because transmission and storage can't move or hold it. The shortages were in the evening, after sunset, and were small: about 1–2 GW in August, while the monthly peak was fully met. Saying 'wasted during shortages' without this is misleading, as the sheet's own caveat warns. (2) 105–150 GW is a revised total for new coal by 2035, replacing the 97 GW plan. It is not 105–150 GW on top of the 97 GW, and it is a statement from the CEA chief, not an approved plan. Fixed this way, the contradiction is real, and explaining it is what the reel is about."
+    },
+    "mechanism": "Power has to be there at the right hour and in the right place. Solar floods the grid at midday in Rajasthan and Gujarat, but transmission lines are slow to build, so some of it can't be carried away. About 9.1 GWh of batteries are running against about 151 GWh tendered, so midday power can't be stored for the evening either, and coal plants can't go below about 55% output. So the grid cuts solar at noon. At 7–10 pm, when solar is gone and the weak monsoon cut hydro output by about 11–20%, demand has to be met by sources that run on command. That gap is how planners justify more coal: India has plenty of clean energy, but not clean power on demand. The second-order point: the cheapest fix is transmission plus storage, and every year that lags locks in coal plants that will run for 25+ years. Developers also lose money on curtailed units (up to ₹700 crore in 2025 by one industry estimate).",
+    "claims": [
+      {
+        "claim": "About 1,835 MU (≈1.8 billion units) of renewable electricity was curtailed in July–August 2026: 1,462 MU solar, 373 MU wind",
+        "kind": "verified",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months",
+        "note": "From CREA's Quarterly Energy Snapshot Q2 2026–27. Business Today and The Edge report the same numbers. I couldn't extract the text of the primary CREA PDF, so check the figures in the PDF before putting them on screen."
+      },
+      {
+        "claim": "About 4.2% of total solar generation could not be absorbed by the grid in July–August 2026",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "note": "CREA figure, reported by Business Today and The Edge. Some headlines round it to 'over 4%'."
+      },
+      {
+        "claim": "CREA puts the curtailment down to grid and operational constraints / inadequate transmission, plus limited storage",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "note": "CREA's own wording: 'curtailed because of grid and operational constraints'. TaiyangNews adds the storage point."
+      },
+      {
+        "claim": "India was facing 'power shortages' during July–August 2026",
+        "kind": "verified",
+        "source": "https://www.tribuneindia.com/news/business/peak-power-demand-rises-12-yoy-to-258-gw-in-august-despite-persisting-non-solar-shortages-report/",
+        "note": "True but small, and at a different time of day. In August, 'around 1 to 2 GW of shortages occurred during non-solar hours, even while the monthly peak was met entirely' (Antique report citing CEA data, via ANI). Say 'evening shortages', not a general power shortage."
+      },
+      {
+        "claim": "CEA chief Ghanshyam Prasad said the 97 GW coal addition plan to 2035 'probably… will go up to 105 GW or even 150 GW'",
+        "kind": "forecast",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea",
+        "note": "Said on 13 Oct 2026 at the 20th India Energy Summit (ICC), also carried by Reuters via OilPrice. It is an official's estimate, not an approved plan. It revises the total new coal to 105–150 GW versus 97 GW, not 105–150 GW extra."
+      },
+      {
+        "claim": "The existing plan is 97 GW of new coal by 2035, taking installed coal capacity to about 307 GW",
+        "kind": "verified",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Indias-97-GW-Coal-Expansion-Plan-Looks-Too-Small-Senior-Official-Says.html",
+        "note": "Also reported by Down To Earth and Outlook Business on the CEA study. Note that 231 GW plus 97 GW does not equal 307 GW, presumably because of retirements and the plan's base year. Don't do that arithmetic on screen."
+      },
+      {
+        "claim": "Electricity demand is currently 45–50 GW higher than last year",
+        "kind": "company-claim",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea",
+        "note": "The CEA chair's own statement at the summit (an official claim, not a company one)."
+      },
+      {
+        "claim": "Peak demand hit 270 GW on 16 July 2026, up 18% from 230 GW a year earlier",
+        "kind": "verified",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months",
+        "note": "CREA figure, also in Business Today and The Edge. The all-time high is 270.82 GW in May 2026 (NLDC, via Outlook Business), so July only matched the record."
+      },
+      {
+        "claim": "Coal supplied about two-thirds of electricity in the July–September quarter; hydro fell (≈20% per CREA/Reuters; over 11% for April–August per CEA chair coverage)",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "note": "The two hydro figures cover different periods. Pick one and state its period."
+      },
+      {
+        "claim": "Prasad said the coal push doesn't mean slowing renewables; India will keep adding about 50 GW of renewables a year",
+        "kind": "company-claim",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea",
+        "note": "Official statement. Show it for balance."
+      },
+      {
+        "claim": "About 9.1 GWh of battery storage is operational against about 151 GWh tendered (as of August 2026)",
+        "kind": "verified",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months",
+        "note": "Comes from CREA's snapshot via TaiyangNews, so it's a single secondary source. Check it in the CREA PDF before using."
+      },
+      {
+        "claim": "Coal plants with stocks below 25% of normative requirement rose from 32 (22 Aug) to 85 (1 Oct)",
+        "kind": "unverified",
+        "note": "Only seen in a search-result summary. Not found on The Edge or Business Today pages, which only say 'nearly half of coal plants had under four days of stock early this month' (October). Leave it out unless it's confirmed from CEA daily coal reports."
+      },
+      {
+        "claim": "14% of solar output was held back in April–June 2026, per government data",
+        "kind": "unverified",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "note": "Reported without a named primary source. It looks unusually high next to Ember's 300 MU for Q1 2026. Don't use it."
+      },
+      {
+        "claim": "The 2018 National Electricity Plan said no new coal beyond projects already under construction was needed",
+        "kind": "unverified",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea",
+        "note": "Only in KNN's framing. Check the NEP 2018 text before calling it a 'U-turn'."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "1,835 MU (~1.8 billion units)",
+        "what": "renewable electricity curtailed (solar + wind)",
+        "period": "July–August 2026",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months"
+      },
+      {
+        "value": "1,462 MU",
+        "what": "solar curtailed",
+        "period": "July–August 2026",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months"
+      },
+      {
+        "value": "373 MU",
+        "what": "wind curtailed",
+        "period": "July–August 2026",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months"
+      },
+      {
+        "value": "~4.2%",
+        "what": "share of solar generation not absorbed by the grid",
+        "period": "July–August 2026",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12"
+      },
+      {
+        "value": "97 GW",
+        "what": "planned new coal capacity (current plan)",
+        "period": "by 2035",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Indias-97-GW-Coal-Expansion-Plan-Looks-Too-Small-Senior-Official-Says.html"
+      },
+      {
+        "value": "105–150 GW",
+        "what": "CEA chair's revised estimate of new coal needed (instead of 97 GW)",
+        "period": "by 2035; said 13 Oct 2026",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea"
+      },
+      {
+        "value": "231 GW",
+        "what": "installed coal-fired capacity",
+        "period": "as of Oct 2026",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Indias-97-GW-Coal-Expansion-Plan-Looks-Too-Small-Senior-Official-Says.html"
+      },
+      {
+        "value": "45–50 GW",
+        "what": "how much higher demand is than last year (CEA chair)",
+        "period": "Oct 2026 statement",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea"
+      },
+      {
+        "value": "270 GW",
+        "what": "peak demand, up 18% YoY from 230 GW",
+        "period": "16 July 2026",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months"
+      },
+      {
+        "value": "1–2 GW",
+        "what": "shortages during non-solar hours (monthly peak fully met)",
+        "period": "August 2026",
+        "source": "https://www.tribuneindia.com/news/business/peak-power-demand-rises-12-yoy-to-258-gw-in-august-despite-persisting-non-solar-shortages-report/"
+      },
+      {
+        "value": "258 GW",
+        "what": "peak demand and peak met, +12% YoY",
+        "period": "August 2026",
+        "source": "https://www.tribuneindia.com/news/business/peak-power-demand-rises-12-yoy-to-258-gw-in-august-despite-persisting-non-solar-shortages-report/"
+      },
+      {
+        "value": "245 GW",
+        "what": "evening peak demand, +8% YoY",
+        "period": "August 2026",
+        "source": "https://www.tribuneindia.com/news/business/peak-power-demand-rises-12-yoy-to-258-gw-in-august-despite-persisting-non-solar-shortages-report/"
+      },
+      {
+        "value": "~9.1 GWh vs ~151 GWh",
+        "what": "operational vs tendered battery storage",
+        "period": "as of August 2026",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months"
+      },
+      {
+        "value": "168 GW",
+        "what": "installed solar capacity",
+        "period": "as of August 2026",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months"
+      },
+      {
+        "value": "~50 GW/year",
+        "what": "renewable capacity India expects to keep adding (CEA chair)",
+        "period": "annual, going forward",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea"
+      },
+      {
+        "value": "118.6 GW",
+        "what": "renewable capacity affected by curtailment (96.9 GW solar, 21.7 GW wind); 1.28% of RE generation",
+        "period": "September 2026",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Curtailed-119-GW-of-Renewables-in-India-in-September.html"
+      }
+    ],
+    "companies": [
+      "Central Electricity Authority (CEA)",
+      "Grid Controller of India (Grid-India)",
+      "Centre for Research on Energy and Clean Air (CREA)",
+      "JMK Research & Analytics",
+      "Ember",
+      "Indian Chamber of Commerce"
+    ],
+    "sources": [
+      {
+        "url": "https://energyandcleanair.org/wp/wp-content/uploads/2026/10/CREA_India-Energy-Snapshot-Q2-2026.pdf",
+        "title": "CREA India Energy Snapshot Q2 2026 (PDF, fetched but text not extractable)",
+        "primary": true
+      },
+      {
+        "url": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "title": "Business Today: India wastes 4.2% of solar power in July-August due to inadequate infra: CREA (12 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://theedgemalaysia.com/node/821490",
+        "title": "The Edge Malaysia: India wastes 4% of solar power amid power shortages in July, August, report shows (12 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months",
+        "title": "TaiyangNews: India Curtails 1.46 Billion Units Of Solar Power In 2 Months (15 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea",
+        "title": "KNN India: India may need up to 150 GW additional coal power capacity by 2035: CEA (14 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-97-GW-Coal-Expansion-Plan-Looks-Too-Small-Senior-Official-Says.html",
+        "title": "OilPrice: India's 97 GW Coal Expansion Plan Looks Too Small, Senior Official Says (13 Oct 2026, citing Reuters)",
+        "primary": false
+      },
+      {
+        "url": "https://www.tribuneindia.com/news/business/peak-power-demand-rises-12-yoy-to-258-gw-in-august-despite-persisting-non-solar-shortages-report/",
+        "title": "Tribune/ANI: Peak power demand rises 12% YoY to 258 GW in August despite persisting non-solar shortages (7 Sep 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Curtailed-119-GW-of-Renewables-in-India-in-September.html",
+        "title": "OilPrice: Grid Constraints Curtailed 119 GW of Renewables in India in September (22 Oct 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.downtoearth.org.in/energy/curtailment-transmission-bottlenecks-and-storage-gaps-dominate-indias-power-transition-outlook",
+        "title": "Down To Earth: Curtailment, transmission bottlenecks and storage gaps dominate India's power transition outlook (27 Feb 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.engineeringnews.co.za/article/india-may-need-to-raise-coal-power-capacity-as-demand-surges-official-says-2026-10-13",
+        "title": "Engineering News (Reuters): India may need to raise coal power capacity as demand surges, official says (seen in search, fetch blocked)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "The primary CREA PDF couldn't be read as text. The 1,835 / 1,462 / 373 MU, 4.2% and storage figures rest on three secondary outlets that agree. Check them in the PDF before showing a source card.",
+      "No primary CEA or Grid-India figure for July–August 2026 shortages was opened (the CEA PSP PDF returned 404). The 1–2 GW evening shortage figure comes from a broker report via ANI.",
+      "105–150 GW is a verbal estimate from the CEA chair, not a revised National Electricity Plan or ministry decision. It's unclear whether it will be formalised.",
+      "The 307 GW total in the 97 GW plan doesn't reconcile with today's 231 GW (likely retirements or a different base year). Avoid totals on screen.",
+      "Hydro decline figures vary by period and source (~20% vs over 11%).",
+      "The coal-stock figures (32 → 85 plants below 25% of norm) and '14% solar held back in April–June' weren't confirmed on any page opened.",
+      "I didn't find hour-by-hour evidence of curtailment at midday versus shortages in the evening for these exact months. The timing gap is backed by the 'non-solar hours' shortage reporting and the solar-hour curtailment pattern, but not by one dataset covering both."
+    ],
+    "verdict": "go",
+    "verdictNote": "Both events are real, dated 12–13 Oct 2026, and the core numbers are corroborated (1.8 billion units / 4.2% solar curtailed in July–August 2026; coal plan possibly raised from 97 GW to 105–150 GW by 2035). The script must say the shortages were evening-hour and small, call 105–150 GW an official's estimate replacing 97 GW (not extra on top of it), and explain the curtailment as grid constraints rather than simple 'waste'.",
+    "model": "default",
+    "doneAt": "2026-11-20T02:37:12.962Z",
+    "basedOn": "489eb21c65a9"
+  },
+  "draft": {
+    "title": "Solar bijli grid le nahi paaya, phir bhi aur coal kyun?",
+    "hooks": [
+      "July-August mein 1.8 billion units solar-wind bijli grid le hi nahi paaya. Phir bhi CEA chief: shayad aur coal chahiye.",
+      "July-August mein India ki 4.2% solar bijli grid ne kaat di. Phir bhi power shortage thi. Dono sach kaise?",
+      "Plan tha 97 GW naya coal. Ab CEA chief keh rahe hain ki shayad 150 GW tak jaayega. Jabki solar kat rahi thi."
+    ],
+    "hook": 0,
+    "script": "July-August mein 1.8 billion units solar-wind bijli grid le hi nahi paaya. Phir bhi CEA chief kehte hain ki shayad aur coal chahiye. Dono ek saath kaise? Usi time India mein power shortage ki khabrein thi. Demand record par thi. 16 July ko peak 270 GW pahunchi. Aur ab twist. 2035 tak 97 GW naye coal ka plan tha. 13 October ko CEA chief Ghanshyam Prasad ne kaha ki ye shayad 105, ya 150 GW tak jaayega. Ye unka estimate hai, approved plan nahi. Toh raaz kya hai? Ghadi. Solar dopahar mein aati hai. Transmission kam pad gayi, toh grid ne 4.2% solar kaat di. Store karein? Sirf 9.1 GWh batteries chal rahi hain, jabki 151 GWh tender ho chuki hain. Shortage shaam ko thi, sooraj dhalne ke baad. August mein bas 1 se 2 GW. Hydro bhi kam raha. Us waqt aisi bijli chahiye jo command par chale. Aaj woh coal hai. India ke paas clean energy hai. Clean power on demand nahi. Aapke liye matlab: aapki shaam ki bijli panels se nahi, wires aur batteries se tay hogi. Dekhte rehna, woh 151 GWh kitni jaldi chalu hoti hain.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "July-August mein 1.8 billion units solar-wind bijli grid le hi nahi paaya",
+        "status": "verified",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months",
+        "note": "Rests on C1 (1,835 MU curtailed, July–Aug 2026: 1,462 MU solar + 373 MU wind). Secondary outlets only. Check the CREA PDF before showing a source card."
+      },
+      {
+        "claim": "CEA chief kehte hain ki shayad aur coal chahiye",
+        "status": "verified",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea",
+        "note": "Rests on C5. A forecast, attributed to him and hedged with 'shayad'."
+      },
+      {
+        "claim": "Usi time India mein power shortage ki khabrein thi",
+        "status": "verified",
+        "source": "https://www.tribuneindia.com/news/business/peak-power-demand-rises-12-yoy-to-258-gw-in-august-despite-persisting-non-solar-shortages-report/",
+        "note": "Rests on C4. Later in the script it is limited to non-solar (evening) hours, as the caveat asks."
+      },
+      {
+        "claim": "Demand record par thi, 16 July ko peak 270 GW pahunchi",
+        "status": "verified",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months",
+        "note": "Rests on C8 (270 GW peak on 16 July 2026)."
+      },
+      {
+        "claim": "2035 tak 97 GW naye coal ka plan tha",
+        "status": "verified",
+        "source": "https://oilprice.com/Latest-Energy-News/World-News/Indias-97-GW-Coal-Expansion-Plan-Looks-Too-Small-Senior-Official-Says.html",
+        "note": "Rests on C6. The 307 GW total is left out on purpose because it doesn't reconcile with today's 231 GW."
+      },
+      {
+        "claim": "13 October ko CEA chief Ghanshyam Prasad ne kaha ki ye shayad 105, ya 150 GW tak jaayega. Ye unka estimate hai, approved plan nahi.",
+        "status": "verified",
+        "source": "https://knnindia.co.in/news/newsdetails/sectors/energy/india-may-need-up-to-150-gw-additional-coal-power-capacity-by-2035-cea",
+        "note": "Rests on C5 (forecast, said 13 Oct 2026). Framed as a revised total replacing the 97 GW, not extra on top of it, and as a verbal estimate rather than a plan."
+      },
+      {
+        "claim": "Transmission kam pad gayi, toh grid ne 4.2% solar kaat di",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "note": "Rests on C2 (4.2% of solar generation, July–Aug 2026) and C3 (inadequate transmission / grid constraints). The period is set by the opening line. The script says when solar is generated (dopahar), not when it was cut, because there is no hour-by-hour dataset."
+      },
+      {
+        "claim": "Sirf 9.1 GWh batteries chal rahi hain, jabki 151 GWh tender ho chuki hain",
+        "status": "verified",
+        "source": "https://taiyangnews.info/markets/india-curtails-146-billion-units-solar-power-2-months",
+        "note": "Rests on C11 (as of August 2026). Put 'as of Aug 2026' on screen."
+      },
+      {
+        "claim": "Shortage shaam ko thi, sooraj dhalne ke baad. August mein bas 1 se 2 GW.",
+        "status": "verified",
+        "source": "https://www.tribuneindia.com/news/business/peak-power-demand-rises-12-yoy-to-258-gw-in-august-despite-persisting-non-solar-shortages-report/",
+        "note": "Rests on C4 and the dossier's 1–2 GW non-solar-hours figure for August 2026. It comes from a broker report via ANI, not a primary CEA or Grid-India source. Attribute it on screen."
+      },
+      {
+        "claim": "Hydro bhi kam raha",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "note": "Rests on C9. No percentage is used because the figures vary by source and period (~20% vs over 11%)."
+      },
+      {
+        "claim": "Aaj woh (command par chalne wali bijli) coal hai",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/india/story/india-wastes-4-2-percent-of-solar-power-in-july-august-due-to-inadequate-infra-crea-561055-2026-10-12",
+        "note": "Rests on C9 (coal supplied about two-thirds of electricity in July–Sept 2026) and the dossier's mechanism. Interpretation, not a separate statistic."
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T02:37:27.381Z",
+    "writtenAt": "2026-11-20T02:38:31.046Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-20T02:56:14.273Z",
+    "scriptHash": "63c3b561afa9",
+    "researchVersion": 1
+  },
+  "jobId": "j20261120-082640"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261109-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-09",
+    "story": "Mahindra's SUVs hold up while weak monsoon forces a tractor-market forecast cut",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Auto and Rural Economy",
+    "hook": "Mahindra ke SUVs ki demand strong hai, quarterly profit 13% up. But company ne tractor industry growth forecast 5% se zero kar diya. Same India mein car aur tractor ki demand opposite kyun?",
+    "mystery": "How can one automaker see robust SUV demand while downgrading tractor growth to zero?",
+    "viral": "Same brand two Indias + city versus farm spending + monsoon economics",
+    "why": "SUV demand and tractor purchases reveal different income cycles across urban consumers and agricultural households.",
+    "angle": "Auto demand is not one market: farm income and rainfall can weaken tractor purchases even as SUV demand remains resilient.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Mahindra SUV showroom versus farm tractor → rainfall → two demand curves",
+    "source1": "https://www.reuters.com/world/india/indias-mahindra-mahindra-up-after-quarterly-profit-rise-steady-suv-demand-2026-11-06/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "388f3d7f845a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.272Z",
+  "sheet": {
+    "id": "IB-20261109-02",
+    "row": 172,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

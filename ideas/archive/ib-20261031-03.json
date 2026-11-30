@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261031-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-31",
+    "story": "Reliance's oil and Jio engines boomed while its retail engine weakened because quick commerce is expensive to build",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Conglomerate Economics",
+    "hook": "Reliance ka quarterly profit 41% jump hua. Refining core earnings +68%, Jio strong. But Reliance Retail ka core profit 10.2% down and margin 7.8%—partly because company JioMart, dark stores aur delivery capacity mein invest kar rahi hai. Same conglomerate ke andar old oil cash machine aur new quick-commerce war opposite direction mein kyun move kar rahe hain?",
+    "mystery": "How can Reliance post 41% profit growth while the consumer business it spent years building sees core earnings fall?",
+    "viral": "Reliance familiarity + 41% profit vs retail weakness + oil-to-quick-commerce contrast + cross-subsidy + dark-store economics",
+    "why": "Reliance Industries' quarterly net profit rose 40.6%. Refining core earnings surged 68% and Jio core earnings rose 16.6%, while retail core earnings fell 10.2% and margin narrowed to 7.8% amid digital-commerce investment and higher costs.",
+    "angle": "Conglomerates can use mature cash-generating businesses to finance expensive new distribution wars. Reliance's strength is not that every segment wins simultaneously; it is that cash from refining/digital can provide strategic patience while retail builds quick-commerce infrastructure.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Reliance split screen: refinery +68% → Jio +16.6% → retail -10.2% → JioMart dark store → cash arrows between engines",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "43b295e8acf8",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.207Z",
+  "sheet": {
+    "id": "IB-20261031-03",
+    "row": 129,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 57 words"
+    ]
+  }
+}

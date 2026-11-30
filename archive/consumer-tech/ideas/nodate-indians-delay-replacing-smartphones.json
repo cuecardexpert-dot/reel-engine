@@ -1,0 +1,49 @@
+{
+  "id": "nodate-indians-delay-replacing-smartphones",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Indians delay replacing smartphones",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smartphones / India",
+    "hook": "Indians smartphones use karna band nahi kar rahe… replace karna band kar rahe hain",
+    "mystery": "Why do people keep using phones but buy fewer new ones?",
+    "viral": "Relatability + money",
+    "why": "Longer upgrade cycles affect consumers and brands",
+    "angle": "Hardware maturity changes replacement demand",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old phone → new phone pricing",
+    "source1": "Omdia",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "380efab31426",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "id": "ib-20261122-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "Varanasi counterfeit-drug probe leads investigators to 2 suspected illegal medicine-production units in Himachal Pradesh",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 96,
+    "type": "story",
+    "category": "Business Mystery / Medicine",
+    "hook": "Varanasi ki 1 medical-store raid se Himachal ki 2 suspected medicine factories tak investigators kaise pahunche?",
+    "mystery": "How did a raid on one unlicensed medicine shop expose a suspected interstate counterfeit-drug supply chain?",
+    "viral": "Familiar everyday product + investigative trail + successive discoveries + consumer trust",
+    "why": "Anyone buying medicines in India needs to understand the risks of unlicensed supply and misleading branded packaging.",
+    "angle": "Following invoices, suppliers and delivery networks can expose production operations that appear legitimate to patients downstream.",
+    "numbers": "1 unlicensed Varanasi shop raided (30 Oct 2026); 2 suspected Himachal units raided (18 Nov 2026); ₹7.57 crore fake/suspect medicine seizures across broader UP crackdown (reported 20 Nov 2026); 24 FIRs across broader crackdown (reported 20 Nov 2026)",
+    "companies": "UP Food Safety and Drug Administration, Himachal Pradesh Drugs Control Administration",
+    "visual": "Medicine strip -> Varanasi pharmacy -> invoice and courier trail -> Himachal factory raid -> brand-label reveal",
+    "source1": "https://www.hindustantimes.com/cities/lucknow-news/fake-drug-manufacturing-racket-spanning-up-himachal-busted-101795118111466.html",
+    "source2": "https://www.indiatoday.in/india/story/fake-medicines-racket-upfsda-uncovers-illegal-pharmaceutical-units-himachal-pradesh-3042863-2026-11-20",
+    "caveats": "Allegations and seizures remain under investigation; 7.57 crore and 24 FIRs refer to a wider UP crackdown, not solely the Varanasi-to-Himachal case. Do not imply branded medicine companies manufactured the suspected counterfeits.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T05:36:47.235Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-22T05:37:06.450Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-22T05:40:05.621Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-22T05:42:27.541Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-22T05:43:06.289Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-22T05:49:23.387Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-06",
+    "row": 35
+  },
+  "hash": "e0d60c848dea",
+  "importedAt": "2026-11-22T05:36:47.235Z",
+  "updatedAt": "2026-11-22T11:43:20.003Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-22T05:37:06.450Z",
+    "event": "A UP FSDA probe began when counterfeit medicines turned up at an unlicensed medical store in Varanasi. Seizures in Varanasi, Moradabad and Lucknow followed, and the trail led a joint UP FSDA and UP STF team to an illegal medicine factory on the Rajpura–Khera bypass in Nalagarh, Solan district, Himachal Pradesh. The team found blister-packing, alu-alu packing and capsule-filling machines and printed foils, plus fakes of drugs such as Pan-D, Clavam 625, Zerodol SP and Shelcal 500, and sealed the unit. Two other units in the Baddi area were inspected, but both turned out to hold valid licences.",
+    "eventDate": "2026-11-18",
+    "premise": {
+      "holds": "partly",
+      "note": "The core holds: one Varanasi store led investigators to an illegal Himachal factory. Five outlets agree on that. The sheet's '2 suspected illegal units in Himachal' is shaky. Hindi daily Sandesh Wahak lists two illegal units in Solan. The News Himachal reports one illegal Nalagarh unit plus two inspected units that were licensed: a food unit in Gurumajra and a licensed wholesaler in Baddi whose samples went for testing. The sheet's dates '30 Oct' and '18 Nov' raid were not found in any source I opened. The420 says a sample from a shop in Jansa, Varanasi, was taken on 2 Nov 2026; the Nalagarh raid was reported on 18–19 Nov 2026."
+    },
+    "mechanism": "Counterfeiters use 'parallel supply chain' arbitrage. Fakes of high-selling, high-margin branded medicines (antibiotics, pregabalin, PPIs, calcium) are packed on proper pharma machinery with printed foils that copy the brands. This happens in India's biggest pharma cluster (Baddi–Barotiwala–Nalagarh), where one more factory doesn't stand out. The fakes reach the market through unlicensed shops and through fake billing or cross-billing by firms that look licensed. That is why investigators work back from the last shop, through invoices and suppliers, to the factory. The patient sees a familiar brand at a normal price. The forger's margin comes from the brand's trust, and the real brand owner had nothing to do with it.",
+    "claims": [
+      {
+        "claim": "The probe began after counterfeit medicines were found at an unlicensed medical store in Varanasi",
+        "kind": "verified",
+        "source": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh",
+        "note": "FPJ says this. The420 adds that a sample from Ashok Verma's shop in Jansa, Varanasi district, was taken on 2 Nov and failed lab tests. It is not confirmed that this is the same 'unlicensed store'."
+      },
+      {
+        "claim": "A joint UP FSDA + UP STF team raided an illegal medicine factory at Rajpura, Khera bypass, Nalagarh (Solan, HP), and it was sealed",
+        "kind": "verified",
+        "source": "https://www.uniindia.com/north-india/crime-up-fake-meds-raid-by-fsda-stf/249929",
+        "note": "UNI (18 Nov), Aaj Samaaj and The420 agree, and DrugsControl's headline says 'Illegal Factory Sealed in Solan'. The News Himachal credits a joint operation of the HP Drug Control Administration and UP FDA."
+      },
+      {
+        "claim": "2 suspected illegal medicine-production units in Himachal Pradesh",
+        "kind": "unverified",
+        "source": "https://thenewshimachal.com/2026/11/illegal-drug-manufacturing-unit-busted-in-nalagarh-67000-antibiotic-tablets-pregabalin-capsules-seized/",
+        "note": "Sources conflict. Sandesh Wahak (Hindi) says two illegal units in Solan. The News Himachal says one illegal Nalagarh facility, and that the Gurumajra unit (food products, valid D&C licence) and the Baddi unit (valid wholesale licence, samples sent for testing) showed no proven wrongdoing. Use '1 illegal factory'."
+      },
+      {
+        "claim": "About 67,000 antibiotic tablets, 6,500 Pregabalin 300 mg capsules and about 100 kg of printed aluminium foil seized at Nalagarh",
+        "kind": "unverified",
+        "source": "https://thenewshimachal.com/2026/11/illegal-drug-manufacturing-unit-busted-in-nalagarh-67000-antibiotic-tablets-pregabalin-capsules-seized/",
+        "note": "Single outlet, citing the HP Drug Control Department. No ₹ value given."
+      },
+      {
+        "claim": "Equipment found: blister-packing, alu-alu packing and capsule-filling machines, weighing scales, printed foils, stereo printing equipment",
+        "kind": "verified",
+        "source": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/",
+        "note": "The420, Aaj Samaaj and FPJ agree."
+      },
+      {
+        "claim": "Fakes of brands including Pan-D, Clavam 625, Zerodol SP, Shelcal 500, C-AZ, Montina-L and Neuro-300 were seized",
+        "kind": "allegation",
+        "source": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/",
+        "note": "Aaj Samaaj also lists them, citing FSDA. These are counterfeit copies of the brands. The real brand owners are not accused. Lab confirmation is official but the case is not proven in court."
+      },
+      {
+        "claim": "About ₹7 lakh of fakes (17 varieties) seized at Parmanandpur, Rohaniya (Varanasi); one case against 4 people, Abhishek Singh arrested; he allegedly supplied about 50 varieties from the Solan factory",
+        "kind": "allegation",
+        "source": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/",
+        "note": "Single outlet. Police allegations."
+      },
+      {
+        "claim": "Arrests at Nalagarh",
+        "kind": "unverified",
+        "source": "https://www.aajsamaaj.com/state/himachal-pradesh/fake-medicine-factory-busted-in-nalagarh-chickpea-husk-and-powder-used-to-make-counterfeit-drugs/544542/",
+        "note": "The count conflicts. Aaj Samaaj says 3 (two from Saharanpur, one from Himachal). The News Himachal says 2, remanded for 3 days."
+      },
+      {
+        "claim": "Fakes were made from chickpea husk and powder",
+        "kind": "unverified",
+        "source": "https://www.aajsamaaj.com/state/himachal-pradesh/fake-medicine-factory-busted-in-nalagarh-chickpea-husk-and-powder-used-to-make-counterfeit-drugs/544542/",
+        "note": "Headline claim from one Hindi outlet only. Don't use it without corroboration."
+      },
+      {
+        "claim": "UP FSDA has seized about ₹7.57 crore of fake or suspect medicines and filed 24 FIRs (45 firms, 90 people named)",
+        "kind": "verified",
+        "source": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh",
+        "note": "FPJ, Sandesh Wahak, Greater Jammu and ind24 agree on ₹7.57 crore and 24 FIRs. It is a campaign-wide UP total 'so far' with no start date given, not the Varanasi–Himachal case. FIRs: Agra 9, Lucknow 9, Varanasi 2, one each in Saharanpur, Gonda, Meerut and Raebareli. 45 firms and 90 people appear in Hindi outlets only."
+      },
+      {
+        "claim": "The shop was raided on 30 Oct 2026",
+        "kind": "unverified",
+        "note": "Not found in any source I opened. The420 gives 2 Nov for the sampling."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "₹7.57 crore",
+        "what": "fake/suspect medicines seized by UP FSDA, campaign-wide",
+        "period": "'so far' as reported 20–21 Nov 2026; start date not stated",
+        "source": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh"
+      },
+      {
+        "value": "24",
+        "what": "FIRs in the UP campaign (Agra 9, Lucknow 9, Varanasi 2, others 1 each)",
+        "period": "as reported 20–21 Nov 2026",
+        "source": "https://www.thesandeshwahak.com/fake-drug-network-busted-in-up-medicines-worth-rs-7-57-crore-seized/"
+      },
+      {
+        "value": "45 firms, 90 people",
+        "what": "named in the FIRs",
+        "period": "as reported 21 Nov 2026",
+        "source": "https://www.thesandeshwahak.com/fake-drug-network-busted-in-up-medicines-worth-rs-7-57-crore-seized/"
+      },
+      {
+        "value": "~67,000 tablets; 6,500 capsules; ~100 kg foil",
+        "what": "antibiotic tablets, Pregabalin 300 mg capsules and printed foil seized at Nalagarh",
+        "period": "raid reported 18–20 Nov 2026",
+        "source": "https://thenewshimachal.com/2026/11/illegal-drug-manufacturing-unit-busted-in-nalagarh-67000-antibiotic-tablets-pregabalin-capsules-seized/"
+      },
+      {
+        "value": "~₹7 lakh, 17 varieties",
+        "what": "fakes seized at Parmanandpur, Rohaniya, Varanasi",
+        "period": "Nov 2026",
+        "source": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/"
+      },
+      {
+        "value": "~50 varieties",
+        "what": "fake drugs allegedly supplied from the Solan factory",
+        "period": "Nov 2026",
+        "source": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/"
+      }
+    ],
+    "companies": [
+      "UP Food Safety and Drug Administration (FSDA)",
+      "UP Special Task Force (STF)",
+      "Himachal Pradesh Drug Control Administration"
+    ],
+    "sources": [
+      {
+        "url": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh",
+        "title": "UP Fake Medicine Racket Exposed, ₹7.57 Crore Drugs Seized, 24 FIRs Filed; Illegal Manufacturing Units Traced To Himachal Pradesh (FPJ, 20 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.uniindia.com/north-india/crime-up-fake-meds-raid-by-fsda-stf/249929",
+        "title": "UP FSDA and STF raid illegal medicine factory in Solan, Himachal (UNI, 18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/",
+        "title": "Varanasi Police Book Four in Interstate Fake Drug Supply Network (The420, 19 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://thenewshimachal.com/2026/11/illegal-drug-manufacturing-unit-busted-in-nalagarh-67000-antibiotic-tablets-pregabalin-capsules-seized/",
+        "title": "Illegal Drug Manufacturing Unit Busted in Nalagarh; 67,000 Antibiotic Tablets, Pregabalin Capsules Seized (The News Himachal, 20 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.aajsamaaj.com/state/himachal-pradesh/fake-medicine-factory-busted-in-nalagarh-chickpea-husk-and-powder-used-to-make-counterfeit-drugs/544542/",
+        "title": "Himachal: fake medicines made from chickpea husk, UP STF caught factory (Aaj Samaaj, 19 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.thesandeshwahak.com/fake-drug-network-busted-in-up-medicines-worth-rs-7-57-crore-seized/",
+        "title": "UP fake-drug network exposed, ₹7.57 crore seized, 24 FIR, 90 named (Sandesh Wahak, 21 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://drugscontrol.org/news-detail.php?newsid=46424",
+        "title": "Interstate Counterfeit Medicine Racket Busted in Himachal Pradesh; Illegal Factory Sealed in Solan (DrugsControl, 19 Nov 2026; teaser only)",
+        "primary": false
+      },
+      {
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/fake-drug-manufacturing-racket-spanning-up-himachal-busted-101795118111466.html",
+        "title": "Fake drug manufacturing racket spanning UP, Himachal busted (HT; site blocked fetch, not read)",
+        "primary": false
+      },
+      {
+        "url": "https://www.indiatoday.in/india/story/fake-medicines-racket-upfsda-uncovers-illegal-pharmaceutical-units-himachal-pradesh-3042863-2026-11-20",
+        "title": "Fake medicines racket: UPFSDA uncovers illegal pharmaceutical units in Himachal Pradesh (India Today; site blocked fetch, not read)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "No primary source (an official UP FSDA or UP government release, or an HP Drug Controller statement) was found or opened. All figures come from news reports.",
+      "How many illegal Himachal units: 1 (The News Himachal, UNI, Aaj Samaaj) or 2 in Solan (Sandesh Wahak). The Baddi and Gurumajra units inspected had valid licences.",
+      "The sheet's dates '30 Oct' (shop raid) and '18 Nov' (Himachal raids) are unconfirmed. The420 gives 2 Nov for the Varanasi sampling, and UNI reported the Nalagarh raid on 18 Nov.",
+      "Whether the 'unlicensed Varanasi store' is Ashok Verma's shop in Jansa or another outlet.",
+      "Arrest count at Nalagarh: 2 or 3. Who led the raid: UP STF + FSDA, or HP DCA + UP FDA.",
+      "Start date of the ₹7.57 crore / 24 FIR campaign, and whether it includes the Himachal seizures.",
+      "The 'chickpea husk' composition and the Nalagarh seizure value are unconfirmed. Lab reports and charge sheets are pending.",
+      "All allegations are under investigation, and no one has been convicted."
+    ],
+    "verdict": "go",
+    "verdictNote": "Five outlets independently confirm the core trail: one Varanasi store led to a sealed illegal factory in Nalagarh, with brand-copying packing machinery found there. It has a real stake for every Indian buying medicines. Build it around '1 illegal factory', not '2', use ₹7.57 crore / 24 FIRs only as the wider UP campaign total, drop the 30 Oct date, and say on screen that the case is under investigation and the brand owners are victims, not suspects.",
+    "model": "default",
+    "doneAt": "2026-11-22T05:40:05.620Z",
+    "basedOn": "e0d60c848dea"
+  },
+  "draft": {
+    "title": "One Varanasi medicine shop led to an illegal Himachal drug factory",
+    "hooks": [
+      "One unlicensed Varanasi medicine shop. The trail ended at an illegal factory in Himachal. How?",
+      "Fake medicines in one Varanasi shop. Investigators followed them 1,000 km to a Himachal factory. Who made them?",
+      "₹7.57 crore of fake or suspect medicines seized in UP. One shop's trail led to Himachal. How?"
+    ],
+    "hook": 1,
+    "script": "One unlicensed medicine shop in Varanasi. The trail ended at an illegal factory in Himachal. How? It started small. UP's drug regulator, the FSDA, found counterfeit medicines at an unlicensed store in Varanasi. Just one shop. So who was making them? Investigators didn't stop at the counter. They worked the trail backwards, out of Uttar Pradesh. It led a joint FSDA and UP STF team to Nalagarh, in Himachal's Solan district. An illegal medicine factory. And this was no backyard operation. Blister-packing machines. Alu-alu packing. Capsule filling. Printed foils. That's the twist. This is the kit that makes a fake strip look real. Here's the business logic. A forger doesn't need your trust. They borrow a brand's. Familiar strip, normal price, and the real company has nothing to do with it. The unit is now sealed. Across UP's wider crackdown, about ₹7.57 crore of fake or suspect medicines have been seized so far, with 24 FIRs. It's all still under investigation. So next time, check the shop's licence, and always ask for a bill.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "UP FSDA found counterfeit medicines at an unlicensed store in Varanasi; the probe began there",
+        "status": "verified",
+        "source": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh",
+        "note": "Rests on C1"
+      },
+      {
+        "claim": "The trail led a joint FSDA and UP STF team to an illegal medicine factory at Nalagarh, Solan district, Himachal Pradesh",
+        "status": "verified",
+        "source": "https://www.uniindia.com/north-india/crime-up-fake-meds-raid-by-fsda-stf/249929",
+        "note": "Rests on C2. Says one illegal factory only. The sheet's '2 suspected units' (C3) is unverified and was left out of the hooks and the script"
+      },
+      {
+        "claim": "The unit is now sealed",
+        "status": "verified",
+        "source": "https://www.uniindia.com/north-india/crime-up-fake-meds-raid-by-fsda-stf/249929",
+        "note": "Rests on C2"
+      },
+      {
+        "claim": "Blister-packing machines, alu-alu packing, capsule filling, printed foils found",
+        "status": "verified",
+        "source": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/",
+        "note": "Rests on C5"
+      },
+      {
+        "claim": "This is the kit that makes a fake strip look real",
+        "status": "unclear",
+        "source": "https://the420.in/varanasi-police-book-four-in-interstate-fake-drug-supply-network/",
+        "note": "An inference from the C5 equipment and the dossier's mechanism. It names no brand: the list of copied brands (C6) is an allegation, so it was left out"
+      },
+      {
+        "claim": "A forger borrows a brand's trust: familiar strip, normal price, and the real company has nothing to do with it",
+        "status": "unclear",
+        "note": "How counterfeiting works in general, taken from the dossier's mechanism section, not a claim about this case. It follows the caveat that branded companies did not make the fakes"
+      },
+      {
+        "claim": "Across UP's wider crackdown, about ₹7.57 crore of fake or suspect medicines seized so far, with 24 FIRs",
+        "status": "verified",
+        "source": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh",
+        "note": "Rests on C10, campaign-wide 'so far' as reported 20–21 Nov 2026. The script says 'wider crackdown' so it doesn't read as this case alone. The start date is not stated. Date-stamp on screen: 'as reported 20 Nov 2026'"
+      },
+      {
+        "claim": "It's all still under investigation",
+        "status": "verified",
+        "source": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh",
+        "note": "Follows the dossier's caveat: no convictions, lab reports pending"
+      },
+      {
+        "claim": "Hook 2: 'followed them 1,000 km'",
+        "status": "unclear",
+        "note": "Distance is not in the dossier. Don't use hook 2 unless the distance is removed or checked; hook 1 is the opener"
+      },
+      {
+        "claim": "Hook 3: ₹7.57 crore seized in UP",
+        "status": "verified",
+        "source": "https://www.freepressjournal.in/uttar-pradesh/up-fake-medicine-racket-exposed-757-crore-drugs-seized-24-firs-filed-illegal-manufacturing-units-traced-to-himachal-pradesh",
+        "note": "Rests on C10. It is the campaign-wide figure, so the hook must not suggest the one shop's trail accounts for it"
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-22T05:42:27.541Z",
+    "writtenAt": "2026-11-22T05:43:06.288Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-22T05:49:00.315Z",
+    "scriptHash": "b7a75408af9f",
+    "researchVersion": 1,
+    "override": "anyway",
+    "overridden": [
+      "3 script claims are not verified"
+    ]
+  },
+  "jobId": "j20261122-111923"
+}

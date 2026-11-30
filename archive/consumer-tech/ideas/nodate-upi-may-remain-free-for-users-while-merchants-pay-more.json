@@ -1,0 +1,49 @@
+{
+  "id": "nodate-upi-may-remain-free-for-users-while-merchants-pay-more",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "UPI may remain free for users while merchants pay more",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Digital Payments / India",
+    "hook": "UPI aapke liye free reh sakta hai… phir dukandaar cash maang sakta hai",
+    "mystery": "Could merchant-side costs change how shops accept UPI?",
+    "viral": "Money + contradiction",
+    "why": "Merchant incentives affect payment acceptance",
+    "angle": "Consumer-free does not imply cost-free for everyone",
+    "numbers": "",
+    "companies": "",
+    "visual": "QR payment → merchant economics",
+    "source1": "India Today",
+    "source2": "Financial Times",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "83082d7d21da",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261024-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-24",
+    "story": "Meesho built its reputation on unbranded value shopping—now branded products are surging fastest in small-town India",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Strategic Bet / E-commerce Consumer Shift",
+    "hook": "Meesho ka original superpower tha affordable, often unbranded shopping. Ab Meesho Mall ka branded merchandise value 93% grow hua. Strange part? Big opportunity metros nahi—small towns hain. Brands ki demand wahan suddenly kyun unlock ho rahi hai?",
+    "mystery": "Why is a platform famous for low-priced unbranded products building a branded-products engine—and why is the strongest opportunity outside the biggest metros?",
+    "viral": "Meesho familiarity + small-town aspiration + unbranded-to-branded reversal + 93% growth + consumer access story",
+    "why": "Business Standard reports Meesho Mall's net merchandise value rose 93% YoY in the June quarter and transacting consumers rose 88%, as the company pushes branded assortment deeper into smaller towns.",
+    "angle": "E-commerce may be changing brand distribution: consumers in smaller towns can bypass the limited assortment of local retail, while Meesho can move up the value ladder from low-price discovery into branded commerce.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Small-town kirana with limited brands → Meesho app → Meesho Mall branded shelf → NMV +93% → India tier-2/3 map",
+    "source1": "",
+    "source2": "",
+    "caveats": "Quarterly NMV/transacting-user metrics are company-reported. Distinct from the broader grocery-vs-smartphone e-commerce category-shift fingerprint.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2919fb262124",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.155Z",
+  "sheet": {
+    "id": "IB-20261024-05",
+    "row": 92,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261119-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Amazon commits $7 billion more to India renewables—but buying green power does not mean every facility runs on green electricity every hour",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Infrastructure",
+    "hook": "Amazon shopping aur cloud chalata hai. Phir India mein $7 billion aur wind-solar power par kyun lagane wala hai?",
+    "mystery": "Why is an e-commerce and cloud company becoming one of India's major renewable power buyers?",
+    "viral": "Unexpected business pivot + data-centre power demand + clean-energy fine print",
+    "why": "Data centres and logistics need affordable reliable power; corporate PPAs influence Indian renewable investment.",
+    "angle": "Long-term power purchase agreements can finance projects; annual energy matching is not proof of round-the-clock clean electricity.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Amazon packages → AWS racks → solar/wind PPAs → day-night power timeline",
+    "source1": "https://www.aboutamazon.in/news/sustainability/amazon-renewable-energy-investment-india",
+    "source2": "https://www.reuters.com/business/energy/amazon-invest-7-billion-renewable-energy-india-2026-11-17/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "aa422812468d",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.315Z",
+  "sheet": {
+    "id": "IB-20261119-04",
+    "row": 217,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Story is 22 words"
+    ]
+  }
+}

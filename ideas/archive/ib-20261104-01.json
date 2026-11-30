@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261104-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-04",
+    "story": "Jio explores licensing Indian broadband technology to Comcast and Charter for equity",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Strategic Bet / Telecom",
+    "hook": "Jio India mein broadband bana raha tha. Ab reports kehti hain Comcast aur Charter se technology-for-equity talks hain. Indian telecom US giants ko technology kaise export karega?",
+    "mystery": "Why would US cable giants want Indian wireless-broadband technology rather than build more fibre?",
+    "viral": "India-to-US reversal; technology-for-equity; AI/connectivity",
+    "why": "Reuters Nov 3: exploratory talks over unlicensed-band radio technology, over 6.5m Jio users; no deal signed.",
+    "angle": "Exporting technology licensing instead of investing in foreign networks changes Jio's capital needs.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Rooftop radio to US home; equity arrows",
+    "source1": "https://www.reuters.com/business/media-telecom/ambanis-jio-explores-tech-for-equity-talks-with-comcast-charter-sources-say-2026-11-03/",
+    "source2": "https://www.reuters.com/world/india/reliance-set-best-day-1-12-years-strong-o2c-jio-performance-boosts-earnings-2026-11-02/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8903e61a76c0",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.239Z",
+  "sheet": {
+    "id": "IB-20261104-01",
+    "row": 147,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 27 words"
+    ]
+  }
+}

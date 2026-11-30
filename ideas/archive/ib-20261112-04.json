@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261112-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-12",
+    "story": "RentoMojo's rental subscriptions deliver 53% revenue growth and ₹18 crore quarterly profit after IPO",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Model / Consumer Retail",
+    "hook": "Fridge aur furniture khareedne ke bajay monthly rent par lena? RentoMojo ka quarterly revenue 53% badhkar ₹142 crore hua aur ₹18 crore profit bhi. Rental model mein paisa kaise banta hai?",
+    "mystery": "Why are urban consumers renting furniture and appliances instead of buying them—and can recurring rentals be profitable?",
+    "viral": "Familiar household decision; ownership-versus-access economics; profitable recurring revenue",
+    "why": "Students, relocating professionals and young households face furniture purchase versus rental tradeoffs.",
+    "angle": "Recurring rental income must cover asset purchase, depreciation, financing, maintenance and churn; reported growth alone doesn't establish customer-level returns.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Furniture purchase price vs monthly rental → asset reuse → ₹142 crore sales → ₹18.1 crore profit",
+    "source1": "https://entrackr.com/fintrackr/rentomojo-reports-first-quarterly-results-post-listing-q2-fy27-revenue-grows-53-12800852",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "15deafc69d25",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.281Z",
+  "sheet": {
+    "id": "IB-20261112-04",
+    "row": 181,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 31 words"
+    ]
+  }
+}

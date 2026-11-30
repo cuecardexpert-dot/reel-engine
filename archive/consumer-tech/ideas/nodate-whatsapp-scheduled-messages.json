@@ -1,0 +1,49 @@
+{
+  "id": "nodate-whatsapp-scheduled-messages",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "WhatsApp scheduled messages",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Apps / Messaging",
+    "hook": "WhatsApp ko almost do decades ho gaye… scheduled messages ab kyun?",
+    "mystery": "Why did one of the world's biggest messaging apps wait so long for scheduled messages?",
+    "viral": "Mass recognition + usefulness + saveability",
+    "why": "Birthdays, work messages, reminders and time zones make scheduling immediately useful.",
+    "angle": "Scheduling nudges WhatsApp from live chat toward a broader communication/productivity layer.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Hold Send → pick time → phone offline → message delivered",
+    "source1": "WABetaInfo",
+    "source2": "Android beta coverage",
+    "caveats": "",
+    "notes": "Beta rollout; frame carefully.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "cef887694482",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261113-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-13",
+    "story": "Kia plans $2 billion second India plant for both petrol and electric vehicles despite EV transition",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 92,
+    "type": "explainer",
+    "category": "Strategic Bet / Auto Manufacturing",
+    "hook": "EV future ki baat ho rahi hai, lekin Kia India mein $2 billion ki new factory bana raha hai jo petrol aur electric dono cars banayegi. 2030 ke liye dono technologies par bet kyun?",
+    "mystery": "Why build capacity for petrol and electric vehicles together in a long-term 2030 factory investment?",
+    "viral": "Two-future hedge + huge investment + manufacturing jobs",
+    "why": "India's auto jobs, suppliers and export capacity depend on how carmakers allocate investment across technologies.",
+    "angle": "Flexible product strategy can hedge uncertain EV adoption, but the plant's exact model mix and economics are not yet disclosed.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Kia Seltos → new Andhra plant → ICE/EV split → 200,000 extra capacity → 12,000 jobs",
+    "source1": "https://www.reuters.com/world/asia-pacific/kia-india-plans-2-billion-investment-andhra-pradesh-plant-add-12000-jobs-2026-11-12/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "4a5b0b4beab2",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.289Z",
+  "sheet": {
+    "id": "IB-20261113-04",
+    "row": 185,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  }
+}

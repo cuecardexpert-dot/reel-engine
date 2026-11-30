@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261018-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-18",
+    "story": "FOLLOW-UP: expired and rejected food allegedly moved from Reliance and Blinkit disposal chains back toward consumers",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "versus",
+    "category": "Business Mystery / Food Supply Chain",
+    "hook": "Expired food warehouse se bahar gaya matlab story khatam? Maharashtra FDA probe ka allegation exactly opposite hai: rejected aur expired products contractors ko destruction ke liye diye gaye, lekin kuch allegedly repack hokar market mein wapas aa gaye.",
+    "mystery": "When a retailer rejects or expires food, how can it allegedly re-enter the market instead of being destroyed—and who is responsible after the waste leaves the warehouse?",
+    "viral": "Blinkit/Reliance familiarity + food fear + hidden reverse supply chain + contractor loophole + FIR escalation",
+    "why": "Maharashtra FDA alleges expired/customer-rejected food from Reliance and Eternal-linked operations was handed to disposal contractors but reached unlicensed sorting yards, was repackaged and sold; an FIR names executives and licences of five linked entities were suspended.",
+    "angle": "Modern retail's food-safety responsibility does not end at delivery: reverse logistics, rejected inventory and waste destruction form a hidden supply chain where weak contractor controls can create consumer risk.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Rejected grocery → disposal truck → unlicensed sorting yard → repackaging → market shelf → FIR",
+    "source1": "",
+    "source2": "",
+    "caveats": "FOLLOW-UP to Oct 17 Maharashtra food-safety crackdown. New development is a separate expired-food reverse-logistics allegation involving Reliance/Blinkit-linked operations and an FIR. Allegations are under investigation; preserve that distinction.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "cd2d15018bd7",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.108Z",
+  "sheet": {
+    "id": "IB-20261018-02",
+    "row": 54,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 38 words"
+    ]
+  }
+}

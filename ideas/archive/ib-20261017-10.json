@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-10",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "Six Domino's outlets were among 25 food establishments hit in Maharashtra's food-safety crackdown",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Food Safety Regulation",
+    "hook": "Domino's jaisa famous brand dekhkar hum assume karte hain food-safety system standard hoga. Maharashtra FDA crackdown mein six Domino's outlets bhi action face kar rahe hain. Toh brand trust aur outlet-level reality mein gap kitna ho sakta hai?",
+    "mystery": "When you buy from a famous food chain, how much safety comes from the brand—and how much still depends on the individual outlet?",
+    "viral": "Famous food brand + universal eating-out relevance + trust contradiction + regulatory action + strong visuals",
+    "why": "Maharashtra FDA said 25 food establishments and four edible-oil/spice units faced licence action in a statewide crackdown; six Domino's outlets in Pune division were among them, and 81,330 kg of suspected substandard/adulterated/mislabelled food worth ₹1.73 crore was seized across 37 establishments.",
+    "angle": "Chain restaurants sell consistency as part of the product, but compliance is operationally local: storage, hygiene, ingredients and staff practices can make outlet-level execution the weakest link.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Domino's box → trusted chain logo → individual outlet kitchen → FDA inspection → licence action → 81,330kg seizure counter",
+    "source1": "",
+    "source2": "",
+    "caveats": "Laboratory tests/further legal action pending for seized products; do not imply all seized food or every named outlet was finally proven unsafe.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c601098c4c4d",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.095Z",
+  "sheet": {
+    "id": "IB-20261017-10",
+    "row": 46,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 38 words"
+    ]
+  }
+}

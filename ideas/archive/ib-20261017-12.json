@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-12",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "FirstCry is no longer one kids-commerce business—it is four revenue engines fighting for capital and attention",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Model / Ecommerce Portfolio",
+    "hook": "FirstCry ko kids-shopping app samajhna easy hai. But ab group ke andar India retail, international operations, GlobalBees aur faster-delivery bets alag economics ke saath compete kar rahe hain. Real money engine kaunsa hai?",
+    "mystery": "If FirstCry's India business is growing, why can the group still struggle to turn scale into clean profits?",
+    "viral": "Known consumer brand + hidden multi-engine structure + quick-commerce pressure + profitable-core-vs-drag tension",
+    "why": "FirstCry's Q1 FY27 consolidated revenue rose 13.1% YoY to ₹2,106.2 crore and net loss narrowed to ₹44 crore, while India multichannel grew 17.7% and GlobalBees revenue was largely flat.",
+    "angle": "A company can look like one ecommerce app to customers while internally behaving like a portfolio: a stronger core must fund weaker geographies, acquisitions and faster-delivery experiments.",
+    "numbers": "",
+    "companies": "",
+    "visual": "FirstCry app → split screen into India stores / international / GlobalBees / fast delivery → arrows showing different growth and margin profiles",
+    "source1": "",
+    "source2": "",
+    "caveats": "Needs segment-level margin detail to make the payoff fully quantitative.; Do not treat every FirstCry segment as equally important; script should identify the core India engine first, then show what the other bets do to group economics.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "b5376aff9fbb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.099Z",
+  "sheet": {
+    "id": "IB-20261017-12",
+    "row": 48,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

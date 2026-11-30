@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "Mahindra says EV demand is 10,000–11,000 a month—but it can currently sell only around 8,000",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "story",
+    "category": "Business Mystery / EV Supply",
+    "hook": "EV ki problem demand hai—yeh story hum years se sunte aaye. Mahindra ab keh raha hai demand 10–11 hazaar EVs per month ki hai, lekin supply roughly 8 hazaar. Problem buyer nahi… factory hai?",
+    "mystery": "What if India's EV problem is starting to flip—from not enough buyers to not enough cars and components?",
+    "viral": "EV buyer relevance + narrative reversal + waiting-period economics + manufacturing bottleneck + 3,000 missed-sales number",
+    "why": "Mahindra says monthly EV demand has risen to 10,000–11,000 units while it has been retailing over 8,000; it estimates 2,000–3,000 more monthly sales if supply constraints ease and is raising EV capacity toward 12,000.",
+    "angle": "EV adoption can be constrained upstream by production and component availability even after consumer acceptance improves; the bottleneck shifts from demand creation to industrial scaling.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Empty EV showroom slot → 11k demand counter → 8k supply counter → factory/component line → 12k target",
+    "source1": "",
+    "source2": "",
+    "caveats": "Company estimate; distinguish demand/interest from completed retail sales.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "229d0f4657c5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.088Z",
+  "sheet": {
+    "id": "IB-20261017-04",
+    "row": 40,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nodate-india-premium-refurbished-phone-boom",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "India premium refurbished phone boom",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Refurbished Tech / India",
+    "hook": "India mein log ₹50,000 ke phones lena band nahi kar rahe. Bas ab woh naye phones nahi khareed rahe",
+    "mystery": "Why are premium used phones growing while new phone sales struggle?",
+    "viral": "Money + contradiction",
+    "why": "Used devices alter ownership economics",
+    "angle": "Refurbished shifts premium affordability",
+    "numbers": "",
+    "companies": "",
+    "visual": "Used premium phone vs new midrange",
+    "source1": "Counterpoint",
+    "source2": "Cashify",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "211e24c58725",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

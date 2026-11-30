@@ -1,0 +1,123 @@
+{
+  "at": "2026-11-23T12:46:43.782Z",
+  "linesHash": "271f5ce05179",
+  "words": 158,
+  "verdict": "revise",
+  "scores": {
+    "hook": 7,
+    "story": 7,
+    "clarity": 6
+  },
+  "oneLine": "Well-shaped mystery with a real reversal (the regulator did act, on a different drip). The weak points are a cluttered hook, an awkward S03, a 'Delhi' that isn't in the brief, and a reveal that has to stay clearly framed as one doctor's reading.",
+  "notes": {
+    "hook": "Shock number plus contradiction is the right mechanism. 'plus tax, one Bengaluru drip' is clutter and hard to say, and 'one Bengaluru drip' is unclear (a drip from Bengaluru?). Viewer relevance is limited to urban people with money to spend. The line never says what the drip is sold for until 'slow your ageing', so the price lands before the reason to care. About 7.",
+    "story": "There are 4 real developments, with the answer arriving from about 57% to 80%, which is good. The payoff beats the obvious guess: the regulator did act, but it named a beauty drip, and NAD+ hides under 'wellness'. That reveal rests entirely on one doctor's opinion piece, and the CDSCO text was never opened. So it must be framed as her reading, which also softens it. Human stake is thin: the ₹1 lakh/month line is the only moment the viewer feels the cost, and it isn't drawn out. S05 is a filler bridge.",
+    "clarity": "S03's spoken line is broken ('Open Magazine reported? It'll reach the cell'). 'Delhi dermatologist' is not in the brief, which only says 'one doctor'. S07's 'injected beauty products aren't cosmetics, and aren't allowed' is muddled. S09 states the wellness/beauty split as fact, but the brief only supports 'may have slipped through'. 'Open reports' and 'per Open Magazine' repeat attribution and cost words. Scope is mostly fine: the ₹40,000 is one clinic and is said as such."
+  },
+  "fixes": [
+    {
+      "where": "S01 (hook)",
+      "problem": "'plus tax, one Bengaluru drip' is clutter. The claim the price is for arrives late, and the first sentence is hard to say.",
+      "fix": "Caption: '₹40,000 a drip, to slow your ageing. No trial shows it works.' Spoken: 'Forty thousand rupees a drip, to slow your ageing. No controlled trial shows it works.' Move 'one Bengaluru clinic, plus tax' to the S01 on-screen source line and to S03."
+    },
+    {
+      "where": "S03",
+      "problem": "The spoken line is broken (a stray question mark, 'It'll'), and the clinic's scope belongs here once the hook is cut.",
+      "fix": "Spoken: 'It's N-A-D plus, a molecule your cells use. One Bengaluru clinic's pitch, Open Magazine reports: it reaches the cell and slows the clock.' Caption: 'NAD+, a molecule your cells use. One Bengaluru clinic's pitch: reach the cell, slow the clock.'"
+    },
+    {
+      "where": "S08–S09",
+      "problem": "'Delhi' is not in the brief. The beauty/wellness gap is stated as fact, but it is one doctor's reading and the CDSCO text was not verified.",
+      "fix": "S08: 'But the drip it names, one dermatologist writes, is glutathione, for skin glow.' S09: 'NAD+ is sold as wellness, not beauty. Her reading: drips like it still run without clear oversight.'"
+    },
+    {
+      "where": "S07",
+      "problem": "'injected beauty products aren't cosmetics, and aren't allowed' is muddled.",
+      "fix": "'The regulator did act. In May, CDSCO said cosmetics can't be injected. Not allowed under law.'"
+    },
+    {
+      "where": "S05–S06",
+      "problem": "S05 is a filler bridge and 'Open reports' wastes words. The human cost (a monthly bill for an unproven benefit) is never said.",
+      "fix": "Merge into S06: 'And it's rarely one drip. The Wellness Co says about one lakh rupees a month buys a set number of drips. A monthly bill, for an unproven benefit.' Caption: '≈ ₹1 lakh a month. Drips included. Benefit unproven.'"
+    }
+  ],
+  "hook": "₹40,000 a drip, to slow your ageing. No controlled trial shows it works.",
+  "cut": [
+    "'plus tax' in S01 (move it to the source line)",
+    "'Open reports' in S06 (keep the source on screen)",
+    "Merge S05 into S06",
+    "Keep S10 and S11 but tighten them: 'Watch whether CDSCO names NAD+. No date yet. Till then, ₹40,000 buys a promise, not proof.'"
+  ],
+  "costUsd": 0.47898280000000004,
+  "audit": {
+    "pass": false,
+    "problems": [
+      {
+        "line": "Per Dr Deepali Bhardwaj's opinion piece, ThePrint (S08 on-screen)",
+        "claim": "The dermatologist's opinion piece was published in ThePrint",
+        "issue": "unsupported",
+        "evidence": "The record says C6 is an opinion piece by dermatologist Dr Deepali Bhardwaj (Max Hospital, Saket). It never names the outlet, and ThePrint does not appear anywhere in the record.",
+        "fix": "Per an opinion piece by dermatologist Dr Deepali Bhardwaj (drop 'ThePrint' unless someone confirms the outlet)"
+      },
+      {
+        "line": "Forty thousand rupees plus tax, one Bengaluru drip.",
+        "claim": "One Bengaluru clinic charges ₹40,000 plus tax for an NAD+ drip, said as a plain fact in the opening line",
+        "issue": "unsupported",
+        "evidence": "C2 is tagged unverified. It was reported by a single outlet (Open, V Shoba), and the clinic is not named. The spoken opener gives no attribution. The attribution only comes two lines later, and only S01's on-screen note says 'as reported'.",
+        "fix": "Forty thousand rupees plus tax, for one drip at a Bengaluru clinic, Open Magazine reports."
+      }
+    ]
+  },
+  "structure": "mystery",
+  "developments": [
+    "S03 / ~8 s: what the drip is (NAD+, a molecule your cells use) and the clinic's claim, 'reach the cell, slow the clock'. It is a weak development because it explains the product rather than changing the question.",
+    "S04 / ~15 s: the evidence is a 2026 review of 113 studies, mostly in rodents, and its verdict is 'inconclusive'. This partly repeats the hook's 'no trial says so', but the rodent detail is new.",
+    "S06 / ~24 s: the money is a recurring membership of about ₹1 lakh a month, not one ₹40,000 drip. This raises the stakes.",
+    "S07 / ~31 s: the regulator did act. In May, CDSCO said injectable cosmetics aren't allowed. This reverses the assumption behind S02.",
+    "S08–S09 / ~36–44 s: the drip it named is glutathione, for skin glow. NAD+ is sold as 'wellness', so in the doctor's reading it sits outside the notice. This is the reveal and answers S02."
+  ],
+  "obvious": "The regulator hasn't noticed, or it's a plain illegal scam nobody has caught.",
+  "payoffBeatsObvious": true,
+  "rounds": [
+    {
+      "at": "2026-11-23T09:25:42.156Z",
+      "linesHash": "69b580493137",
+      "scores": {
+        "hook": 7,
+        "story": 6,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-23T09:27:24.511Z",
+      "linesHash": "83de44bc0e44",
+      "scores": {
+        "hook": 7,
+        "story": 6,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-23T12:44:48.438Z",
+      "linesHash": "39e587b46340",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    },
+    {
+      "at": "2026-11-23T12:46:43.782Z",
+      "linesHash": "271f5ce05179",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise"
+    }
+  ]
+}

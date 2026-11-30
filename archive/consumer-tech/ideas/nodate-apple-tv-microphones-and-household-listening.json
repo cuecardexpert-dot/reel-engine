@@ -1,0 +1,49 @@
+{
+  "id": "nodate-apple-tv-microphones-and-household-listening",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Apple TV microphones and household listening",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "TV / Privacy",
+    "hook": "TV ko microphone kyun chahiye?",
+    "mystery": "Why would a television platform need microphones in the home?",
+    "viral": "Privacy + living room + debate",
+    "why": "Microphones in shared spaces create trust questions",
+    "angle": "Voice convenience versus ambient listening",
+    "numbers": "",
+    "companies": "",
+    "visual": "TV → microphone → privacy settings",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "86e25e1c01d4",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

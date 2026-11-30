@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261021-09",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "China's 18 November tunnel-boring-machine export controls expose India's hidden metro-construction dependency",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 88,
+    "type": "story",
+    "category": "Business Mystery / Infrastructure Supply Chain",
+    "hook": "India mein metro tunnels ban rahi hain, lekin 18 November se Chinese machines ko export licence kyun chahiye?",
+    "mystery": "India can finance and build huge metro and tunnel projects—but what happens if the giant machines needed to dig them depend on a country that can restrict exports?",
+    "viral": "Metro/tunnel visuals + China dependency + invisible machine bottleneck + infrastructure nationalism + supply-chain surprise",
+    "why": "China has announced export controls on tunnel-boring machines effective Nov 18, highlighting India's reliance on foreign suppliers for high-value infrastructure equipment; India is separately working on a roughly $1.2 billion incentive plan for domestic construction-equipment manufacturing.",
+    "angle": "Infrastructure sovereignty sits below roads and metros: a country can fund projects domestically yet remain exposed if specialised machines, components and technology are controlled abroad. The next Make-in-India layer may be the machines that build the infrastructure.",
+    "numbers": "18 Nov 2026 Chinese export licensing starts; $1.2 billion proposed Indian construction-equipment incentive (reported Aug 2026)",
+    "companies": "Chinese equipment exporters, BEML, Larsen & Toubro",
+    "visual": "Metro tunnel → giant TBM underground → China export-control stamp → stalled-project question → Indian equipment factory incentive",
+    "source1": "https://indianexpress.com/article/explained/explained-economics/china-tbm-export-restrictions-india-bullet-train-project-10929349/",
+    "source2": "https://www.reuters.com/world/china/india-set-approve-12-billion-incentive-plan-make-building-equipment-sources-say-2026-08-21/",
+    "caveats": "Export licensing is not a blanket prohibition; don't imply all Indian metro projects stopped. Domestic $1.2bn incentives were reported as proposed, not necessarily finalised.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "33193aa3a4fd",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.955Z",
+  "sheet": {
+    "id": "IB-20261021-09",
+    "row": 9
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "story",
+        "score",
+        "hook",
+        "numbers",
+        "companies",
+        "source1",
+        "source2",
+        "caveats"
+      ]
+    }
+  ]
+}

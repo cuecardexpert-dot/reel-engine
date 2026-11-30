@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261122-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "Oxyzo generates ₹218 crore H1 FY27 profit on ₹910 crore revenue from SME lending",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Model / SME Lending",
+    "hook": "Oxyzo ne 6 mahine mein ₹218 crore profit banaya; factories ko loan dene mein paisa kaise banta hai?",
+    "mystery": "How does an SME-focused lender turn working-capital loans into substantial profits?",
+    "viral": "Invisible profitable B2B finance",
+    "why": "Small Indian businesses need working capital but often struggle to secure fast financing.",
+    "angle": "A lending platform can monetise credit demand through spreads and risk selection, unlike low-margin procurement marketplaces.",
+    "numbers": "₹910 crore revenue (H1 FY27); ₹218 crore consolidated PAT (H1 FY27); ₹11,531 crore loan book (Sep 2026); 0.82% gross NPA (Sep 2026)",
+    "companies": "Oxyzo, OfBusiness",
+    "visual": "SME invoice becomes working-capital loan and interest spread diagram",
+    "source1": "https://entrackr.com/fintrackr/oxyzos-h1-fy27-revenue-grows-31-to-rs-910-cr-with-rs-218-cr-pat-12818116",
+    "source2": "",
+    "caveats": "Figures are from company financial update; lending returns require funding, provisioning and credit risk.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T04:35:06.031Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-04",
+    "row": 240,
+    "missing": true
+  },
+  "hash": "b0ba58a3bd01",
+  "importedAt": "2026-11-22T04:35:06.031Z",
+  "updatedAt": "2026-11-22T11:43:20.353Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

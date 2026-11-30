@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261107-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-07",
+    "story": "MakeMyTrip buys Quick Ride to turn occasional travel customers into daily commuters",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Strategic Bet / Mobility",
+    "hook": "MakeMyTrip par aap saal mein kuch trips book karte ho. Ab company ne office commute wali Quick Ride mein majority stake le liya. Holiday app daily habit kyun banana chahta hai?",
+    "mystery": "Why would a holiday-booking platform buy a daily office carpooling business?",
+    "viral": "Unexpected acquisition + frequency shift + relatable commute",
+    "why": "Travel customers can be served on daily commutes and longer trips.",
+    "angle": "High-frequency journeys can create more customer touchpoints, but carpool liquidity and unit economics remain unproven.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Holiday flight → office commute → Quick Ride + redBus map",
+    "source1": "https://www.business-standard.com/companies/news/makemytrip-acquires-majority-stake-in-quick-ride-to-enter-ride-pooling-126110601337_1.html",
+    "source2": "https://skift.com/2026/11/06/makemytrip-buys-into-daily-commutes-with-quick-ride-stake/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "38315909c804",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.255Z",
+  "sheet": {
+    "id": "IB-20261107-02",
+    "row": 163,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 31 words"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261027-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-27",
+    "story": "India's privacy law is being challenged by 21 publishers because consent and deletion rights can collide with investigative journalism",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "story",
+    "category": "Regulation / Data & Media",
+    "hook": "Privacy law bolta hai personal data par aapka control hona chahiye. Investigative journalism bolta hai powerful person se permission lekar investigation nahi hoti. India ke 21 publishers ab Supreme Court mein exactly isi collision ko challenge kar rahe hain.",
+    "mystery": "If privacy law says people can control and delete their personal data, what happens when that data is evidence in a legitimate news investigation?",
+    "viral": "Privacy vs press freedom + Ambani/Adani-owned outlets on same side + Supreme Court + consent/deletion paradox",
+    "why": "A coalition of 21 publishers including Network18, NDTV, Indian Express and Times Internet has challenged provisions of India's privacy law due to take effect in May 2027, arguing consent/deletion obligations could impede journalism.",
+    "angle": "Digital rights can conflict: stronger individual control over personal data may create unintended costs for journalism, archives, whistleblowers and public-interest investigations unless exemptions are carefully designed.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Privacy consent toggle → investigative documents → subject says delete → article redaction → Supreme Court scales: privacy vs public interest",
+    "source1": "",
+    "source2": "",
+    "caveats": "These are publishers' legal arguments, not a court finding. Government says press freedom will be protected; provisions are scheduled for May 2027.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1f89a9f30d33",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.181Z",
+  "sheet": {
+    "id": "IB-20261027-05",
+    "row": 110,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 39 words"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nodate-whatsapp-can-block-login-on-outdated-phone-software",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "WhatsApp can block login on outdated phone software",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Apps / Security / Longevity",
+    "hook": "Kabhi-kabhi phone old nahi hota… software usse old bana deta hai.",
+    "mystery": "Can software make a perfectly working phone effectively obsolete?",
+    "viral": "WhatsApp + fear + old phones + security-vs-upgrades debate",
+    "why": "Major apps can determine the useful lifespan of otherwise working hardware.",
+    "angle": "Software support is becoming as important as physical durability.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Working phone → login blocked → OS update requirement",
+    "source1": "WABetaInfo",
+    "source2": "Consumer-tech coverage",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8e9576e92564",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

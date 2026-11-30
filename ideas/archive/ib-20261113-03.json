@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261113-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-13",
+    "story": "HomeLane acquires Design Cafe but FY26 sales stagnate while losses grow 23%",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Startup Economics",
+    "hook": "HomeLane ne Design Cafe acquire karke scale badhane ki strategy choose ki. But FY26 revenue ₹748 crore se ₹738 crore, aur losses 23% badhkar ₹137 crore. Acquisition se growth kahan gayi?",
+    "mystery": "Why hasn't acquiring another interiors business produced meaningful growth?",
+    "viral": "Acquisition promise versus financial outcome + high-ticket relatable home renovation",
+    "why": "Home renovation customers and founders can learn why service-heavy marketplaces struggle to scale profitably.",
+    "angle": "Acquisitions add complexity and costs before synergies; reported numbers alone cannot prove integration caused losses.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Home design app → Design Cafe acquisition → revenue flat → losses up → site execution",
+    "source1": "https://entrackr.com/fintrackr/homelanes-fy26-revenue-stays-flat-at-rs-738-cr-in-fy26-losses-up-23-12802894",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "70b3261277fb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.286Z",
+  "sheet": {
+    "id": "IB-20261113-03",
+    "row": 184,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 31 words"
+    ]
+  }
+}

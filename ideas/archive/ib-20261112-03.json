@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261112-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-12",
+    "story": "Bajaj Finance raises over $1 billion even as its loan book grows 26%—why does rapid lending require fresh equity?",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Financial Services",
+    "hook": "Bajaj Finance ka loan book 26% grow hua. Ab company $1 billion se zyada equity raise kar rahi hai. Customers loans le rahe hain—toh lender ko naye shareholders ka paisa kyun chahiye?",
+    "mystery": "Why does a fast-growing lender need to sell new shares despite an existing large loan portfolio?",
+    "viral": "Growth-versus-capital paradox; lending balance sheet explained",
+    "why": "Borrowers, shareholders and Indian fintech watchers can understand why lending growth consumes regulatory capital.",
+    "angle": "Lenders need loss-absorbing equity capital alongside debt funding; capital adequacy fell to 20.33% from 21.23% a year earlier.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Loan book +26% → capital adequacy 21.23% to 20.33% → $1bn+ QIP",
+    "source1": "https://www.reuters.com/world/india/indias-bajaj-finance-launches-over-1-billion-share-sale-institutional-investors-2026-11-11/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c943d51be05d",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.279Z",
+  "sheet": {
+    "id": "IB-20261112-03",
+    "row": 180,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 32 words"
+    ]
+  }
+}

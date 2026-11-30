@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261105-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-05",
+    "story": "India subsidises lithium and nickel processing, not just mineral mining",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Strategic Bet / Battery Supply Chain",
+    "hook": "Lithium mine milne se battery supply chain secure ho jayegi? India ab ₹2,814 crore ore ko battery-grade chemicals mein process karne par spend karega. Hidden bottleneck mine nahi refinery hai?",
+    "mystery": "Why can owning or importing mineral ore still leave India dependent on China for batteries?",
+    "viral": "EV familiarity + invisible processing chokepoint + geopolitics",
+    "why": "Critical-mineral processing is geographically concentrated and relevant to EVs, storage, defence and electronics.",
+    "angle": "Mineral security requires chemical refining capacity and know-how, not just extraction rights.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Mine → raw ore → refinery → high-purity compound → battery",
+    "source1": "https://www.reuters.com/business/india-approves-297-million-incentive-policy-lithium-nickel-processing-2026-11-04/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d5db0b2ee12b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.244Z",
+  "sheet": {
+    "id": "IB-20261105-02",
+    "row": 153,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  }
+}

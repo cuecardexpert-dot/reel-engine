@@ -1,0 +1,49 @@
+{
+  "id": "nodate-gemini-re-engineered-for-android-go",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Gemini re-engineered for Android Go",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Budget Smartphones / AI",
+    "hook": "AI sirf flagship phone ke liye kyun nahi?",
+    "mystery": "Why bring powerful AI features to low-memory phones?",
+    "viral": "Affordability + India",
+    "why": "Lower-end phones gain access to AI interfaces",
+    "angle": "Software optimization versus cloud reliance",
+    "numbers": "",
+    "companies": "",
+    "visual": "Budget phone → Gemini Live",
+    "source1": "Google official blog",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c87e2a4bc1df",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

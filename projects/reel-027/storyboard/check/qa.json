@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-23T06:03:27.054Z",
+  "theme": "newsprint",
+  "key": "f3c0c21cee8ec373",
+  "startKey": "05fe1e83ed023d7f",
+  "errors": [],
+  "warnings": [
+    "on camera 34%: aim for 35–50% with face \"You on camera\" (A/S scenes at the question after the hook, the turns, the \"for you\" beat and the ending)",
+    "no turn for 21s from 35s: consider a re-hook (\"but…\", a question, a new number)",
+    "script review says REVISE (hook 8, story 7, clarity 6): S12 (ending): It ends by repeating the hook numbers as a question, which is a summary, not a consequence. The best line in the spine is never spoken.",
+    "S04: frame mostly empty (content fills 35% of the frame height)",
+    "S06: frame mostly empty (content fills 12% of the frame height)"
+  ],
+  "story": [
+    "hook 9/10: \"Bottled Scotch: 75%. Your whisky: 150%. Why?\"",
+    "hook options: H1 9 · H2 9 · H3 8",
+    "re-hooks: 6 turns · longest gap 21s"
+  ]
+}

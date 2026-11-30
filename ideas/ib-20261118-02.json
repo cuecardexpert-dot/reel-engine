@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261118-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "Red Bull's energy-drink label faces fresh FSSAI challenge while rivals lost the same marketing claim",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Regulation",
+    "hook": "Red Bull 'energy drink' likh sakta hai… lekin rivals ko wahi label hatana pada. Ab FSSAI ne sugar par naya sawaal uthaya.",
+    "mystery": "How can one energy-drink brand retain a contested label while competitors face restrictions?",
+    "viral": "Uneven enforcement and temporary court relief create competitive advantage",
+    "why": "Consumers, sugar labeling, FMCG competition",
+    "angle": "Legal injunctions can shape shelf positioning and competitive economics while food labeling rules are contested",
+    "numbers": "",
+    "companies": "",
+    "visual": "Red Bull vs rivals packaging; 55g sugar vs 50g benchmark",
+    "source1": "https://www.reuters.com/world/india/india-scrutinises-red-bulls-sugar-levels-energy-drink-dispute-escalates-2026-11-16/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c16cd19a2c34",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.986Z",
+  "sheet": {
+    "id": "IB-20261118-02",
+    "row": 28
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 22 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

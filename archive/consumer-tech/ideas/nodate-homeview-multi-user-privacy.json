@@ -1,0 +1,49 @@
+{
+  "id": "nodate-homeview-multi-user-privacy",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "HomeView multi-user privacy",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smart Home / Privacy",
+    "hook": "Smart home screen sabko pehchane… par privacy ka kya?",
+    "mystery": "Can a shared home screen recognize different people without exposing private information?",
+    "viral": "Privacy + Apple + household tension",
+    "why": "Shared displays can reveal personal information",
+    "angle": "Convenience creates household privacy tradeoffs",
+    "numbers": "",
+    "companies": "",
+    "visual": "Multiple family profiles → screen changes",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e122da781d0b",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

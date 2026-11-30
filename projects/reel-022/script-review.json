@@ -1,0 +1,62 @@
+{
+  "at": "2026-11-22T10:49:01.376Z",
+  "linesHash": "885a26c87352",
+  "words": 131,
+  "verdict": "revise",
+  "scores": {
+    "hook": 7,
+    "story": 6,
+    "clarity": 5
+  },
+  "notes": {
+    "hook": "It opens on a shock number, names a company and asks a question out loud. That puts it above most hooks. It has three weaknesses. First, 'lost a litre' doesn't say who loses, so a viewer can't tell if the loss is theirs or the company's. Second, the line drops 'up to', which story.md promised. ₹28 is the top of a ₹12–28 range, so saying it flat overstates the brief. Third, the viewer's stake never appears ('your diesel'). Also, the question 'why does it sell more?' gets answered at S04–S05 (bulk buyers switched), about 12 s in. The loop closes in the first third, and the real mystery (how do they survive the loss) was never the question asked.",
+    "story": "The escalation is good: frozen price → sales up 25% → bulk buyers flood in → private players cap sales → ₹570 crore a day. The mechanism is good too: the refinery earns what the pump gives away. The ₹30,106 crore profit is a real twist that viewers won't guess. There are three problems. The hook's loop pays off too early, as noted above. The twist is undercut by timing: the profit is from July–September, before the October losses, and 'And yet' makes it sound like the same period. The ending works. 'Them… or you' is a consequence and something to watch, not a summary. 'Why?' is said three times (S01, S04, S13), which flattens the device.",
+    "clarity": "Several claims go beyond the brief. (1) S10's BPCL margin of $10.78 → $32.53 is not in the brief; the brief gives a diesel refining margin of about $71 a barrel. (2) 'Hospitals, data centres' in S05 are not in the brief, which only says bulk or industrial buyers. (3) 'World diesel stayed high' in S13 is flagged in the caveats as unsourced. (4) The ₹95.20 on screen in S02 is unconfirmed per the caveats. Some numbers lack their scope. 'October sales up 25%' needs 'first half of October, state companies, versus last year'. '₹40 more' needs 'than pump diesel'. ₹28 is said three times (S01, S11 graphic, S13). The S06 proof is a ThePrint headline, but that article covers the ₹570 crore losses; the sales caps are in the PSU Watch and Deccan Chronicle pieces."
+  },
+  "fixes": [
+    {
+      "where": "S01",
+      "problem": "It doesn't say who loses, drops 'up to', has no 'your', and asks a question that S04 answers about 12 s in.",
+      "fix": "Caption: 'Up to ₹28 lost on your diesel litre. Who's paying?' · Spoken: 'Indian Oil loses up to twenty eight rupees on your diesel litre. So who's paying?' The loop then pays off at S11 (the refinery) and again at S14 (them or you), and it matches the title."
+    },
+    {
+      "where": "S10",
+      "problem": "The BPCL figures of $10.78 → $32.53 a barrel are not in the research brief.",
+      "fix": "Caption: 'Diesel refining margins hit about $71 a barrel.' · Spoken: 'And diesel refining margins hit about seventy one dollars a barrel.' · shows: 'number: diesel refining margin ~$71/bbl'. Update the S11 graphic to '~$71/bbl margin vs up to −₹28/L pump loss'. If you can source the BPCL figures directly, add them to the brief first."
+    },
+    {
+      "where": "S08",
+      "problem": "'And yet' makes the July–September profit read as if it came during the October losses. That's a different period, and it weakens the twist.",
+      "fix": "Caption: 'Yet last quarter, these three made ₹30,106 crore profit.' · Spoken: 'Yet last quarter, July to September, these three made thirty thousand crore profit.'"
+    },
+    {
+      "where": "S05",
+      "problem": "Hospitals and data centres are not in the brief. The S06 proof headline comes from a source that doesn't report the caps.",
+      "fix": "S05 caption: 'Industrial bulk buyers came straight to the pumps.' · Spoken: 'So industrial bulk buyers came straight to the pumps.' For S06, use the Deccan Chronicle or PSU Watch headline on Jio-bp and Nayara limiting diesel sales, and save the ThePrint ₹570 crore headline for S07."
+    },
+    {
+      "where": "S12+S13",
+      "problem": "'World diesel stayed high' is unsourced per the caveats, and ₹28 is said yet again. It's two scenes for one beat.",
+      "fix": "Merge into one scene. Caption: 'Crude cooled: $120 → $97. Diesel still loses ~₹27 a litre.' · Spoken: 'Crude has cooled, a hundred and twenty dollars to ninety seven. Yet diesel still loses about twenty seven rupees a litre.' Also fix S02's scope: 'Your diesel, frozen since May. Yet in early October, state pumps sold twenty five percent more than last year.' And S04: 'Bulk diesel cost up to forty rupees a litre more than at the pump.' (Drop the second 'Why?'.) Remove ₹95.20 from the S02 graphic unless PPAC confirms it."
+    }
+  ],
+  "hook": "Indian Oil loses up to ₹28 on your diesel litre. So who's paying?",
+  "cut": [
+    "S12+S13 merge",
+    "S04 drop leading 'Why?'"
+  ],
+  "oneLine": "The arc is strong and the profit twist is real. The hook's question gets answered too early, though, and the BPCL margins, hospitals/data centres and 'world diesel' claims go beyond the brief. Fix the hook and sourcing to reach about 7.5.",
+  "costUsd": 0.414208,
+  "rounds": [
+    {
+      "at": "2026-11-22T10:49:01.376Z",
+      "linesHash": "885a26c87352",
+      "scores": {
+        "hook": 7,
+        "story": 6,
+        "clarity": 5
+      },
+      "verdict": "revise"
+    }
+  ]
+}

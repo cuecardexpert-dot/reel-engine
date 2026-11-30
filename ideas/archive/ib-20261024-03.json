@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261024-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-24",
+    "story": "Dr Reddy's changed the factory behind its Ozempic generic after an impurity disrupted the original product",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Pharma Supply Chain",
+    "hook": "India mein Ozempic generic ki race start hui. Dr Reddy's ka Obeda sell bhi kar raha tha. Phir active ingredient mein impurity mili aur supply halt hui. Company ka response? Same semaglutide market ke liye new brands—different manufacturer. Medicine business mein factory itself kitni critical hai?",
+    "mystery": "When one factory problem threatens a blockbuster medicine, how can a drug company keep the same molecule on shelves by changing the manufacturer behind the brand?",
+    "viral": "Ozempic/weight-loss familiarity + medicine-supply fear + hidden contract manufacturer + recall → workaround escalation + 442k-unit stakes",
+    "why": "Dr Reddy's halted Obeda injectable supplies after an impurity was found, while Obeda Pro and Obeda Plus made by Hetero Labs remain available. Reuters says Dr Reddy's sold about 442,000 generic semaglutide units in India through September and expects to relaunch Obeda next month.",
+    "angle": "Pharma resilience can depend on having multiple qualified manufacturing sources. A brand and molecule may be visible to consumers, but the hidden manufacturing network can decide whether a company keeps market share during a quality disruption.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Ozempic/Obeda pen → impurity alert → factory A paused → factory B/Hetero → Obeda Pro/Plus → 442k units / market-share race",
+    "source1": "",
+    "source2": "",
+    "caveats": "Dr Reddy's says new-brand planning predated the disruption and should not be interpreted simply as replacing Obeda. Preserve that nuance. Do not give medical advice.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "843c082eac96",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.153Z",
+  "sheet": {
+    "id": "IB-20261024-03",
+    "row": 90,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 46 words"
+    ]
+  }
+}

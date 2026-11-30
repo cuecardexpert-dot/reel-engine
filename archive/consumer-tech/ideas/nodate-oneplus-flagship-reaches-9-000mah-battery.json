@@ -1,0 +1,49 @@
+{
+  "id": "nodate-oneplus-flagship-reaches-9-000mah-battery",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "OnePlus flagship reaches 9,000mAh battery",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smartphones / Battery",
+    "hook": "Normal flagship ~5,000mAh tha. OnePlus 9,000mAh tak kaise pahunch gaya?",
+    "mystery": "How did flagship phones suddenly reach 9,000mAh without becoming bricks?",
+    "viral": "Huge number + battery pain + tech mystery",
+    "why": "Higher-density battery chemistry is changing the flagship spec war.",
+    "angle": "Battery endurance may become more valuable than another round of camera/AI upgrades.",
+    "numbers": "",
+    "companies": "",
+    "visual": "5,000 → 6,000 → 7,000 → 9,000mAh animation",
+    "source1": "OnePlus launch info",
+    "source2": "Consumer-tech reporting",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "9e07f35f1ac2",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

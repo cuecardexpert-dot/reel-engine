@@ -1,0 +1,49 @@
+{
+  "id": "nodate-apple-support-community-forums-closure",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Apple Support Community forums closure",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Digital Knowledge / Apple",
+    "hook": "28 saal ke Apple support answers ab kahan jayenge?",
+    "mystery": "Why close decades of user-generated troubleshooting knowledge?",
+    "viral": "Nostalgia + loss",
+    "why": "Public troubleshooting archives can disappear",
+    "angle": "Platform-controlled knowledge has preservation risks",
+    "numbers": "",
+    "companies": "",
+    "visual": "Forum archive → closure",
+    "source1": "MacRumors",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "6eccc3956305",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

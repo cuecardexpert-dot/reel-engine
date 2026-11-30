@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261030-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-30",
+    "story": "Equitas Bank posted record profit—then its longtime CEO resigned over a perceived conflict involving his daughter's finance company",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Banking Governance",
+    "hook": "Equitas Bank record quarterly profit report karta hai, business ₹1 lakh crore cross karta hai—and same time longtime CEO resign kar raha hai. Reason poor results nahi: investors ko unki daughter's finance company ke saath perceived conflict ka concern hai. Banking mein perception itself kitna expensive ho sakta hai?",
+    "mystery": "Why can a bank with record profit and more than ₹1 lakh crore of business suddenly lose its longtime CEO because investors are worried about a relationship that the bank says was disclosed?",
+    "viral": "Bank trust + family relationship + record-profit/resignation contradiction + RBI interest + governance stakes",
+    "why": "Equitas Small Finance Bank CEO P N Vasudevan said he would resign after investor concerns about a perceived conflict involving Unico Housing Finance, founded by his daughter. Equitas says the relationship was disclosed to its board and RBI and that it had only one deposit transaction with Unico through August. The bank simultaneously reported record quarterly profit of ₹218 crore.",
+    "angle": "Banking governance is unusually sensitive because a bank manages other people's deposits. Even when a related-party concern is disclosed and no wrongdoing is established, perceived conflicts can damage investor trust enough to become a leadership issue.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Record profit ₹218cr → bank trust vault → family-company link → disclosure/RBI → investor concern → CEO exit",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ef412e2f7423",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.202Z",
+  "sheet": {
+    "id": "IB-20261030-03",
+    "row": 124,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 49 words"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Voice: auto → hm_omega. Regenerate: node scripts/voiceover.mjs reel-012",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Bhai, *50 ke 50* US states! Har state mein *Right to Repair* bill aa chuka hai.",
+      "say": "भाई, पचास के पचास यू एस स्टेट्स! हर स्टेट में... राइट टू रिपेयर बिल आ चुका है!"
+    },
+    "S02": {
+      "line": "*iFixit* ki report: yeh milestone *February 2025* mein poora hua.",
+      "say": "आई फ़िक्स इट की रिपोर्ट... यह माइलस्टोन, फ़रवरी दो हज़ार पच्चीस में पूरा हुआ."
+    },
+    "S03": {
+      "line": "Map pe aakhri blank tha *Wisconsin*. Wahan pehla bill aaya, aur map *full*!",
+      "say": "मैप पे आख़री ब्लैंक था... विस्कॉन्सिन! वहाँ पहला बिल आया, और मैप फ़ुल!"
+    },
+    "S04": {
+      "line": "Problem kya hai? Phone kharab ho, toh *parts, manuals, tools*, sab company ke control mein.",
+      "say": "प्रॉब्लम क्या है? फ़ोन ख़राब हो, तो पार्ट्स, मैनुअल्स, टूल्स... सब कंपनी के कंट्रोल में."
+    },
+    "S05": {
+      "line": "Right to Repair kehta hai: yeh sab *aapko* aur *local repair shop* ko bhi milna chahiye.",
+      "say": "राइट टू रिपेयर कहता है: यह सब आपको, और लोकल रिपेयर शॉप को भी मिलना चाहिए!"
+    },
+    "S06": {
+      "line": "Companies ka jawab tha: *trade secrets* leak honge, aur *safety risk* hai.",
+      "say": "कंपनीज़ का जवाब था: ट्रेड सीक्रेट्स लीक होंगे, और सेफ़्टी रिस्क है."
+    },
+    "S07": {
+      "line": "Lekin bill *introduce* hona aur law *pass* hona, alag baat hai.",
+      "say": "लेकिन... बिल इंट्रोड्यूस होना, और लॉ पास होना, अलग बात है!"
+    },
+    "S08": {
+      "line": "Feb 2025 tak sirf *5 states* ne electronics repair law pass kiya tha.",
+      "say": "फ़रवरी दो हज़ार पच्चीस तक, सिर्फ़ पाँच स्टेट्स ने, इलेक्ट्रॉनिक्स रिपेयर लॉ पास किया था."
+    },
+    "S09": {
+      "line": "Uske baad *Washington* aur *Texas* bhi jud gaye.",
+      "say": "उसके बाद... वॉशिंगटन और टेक्सस भी जुड़ गए!"
+    },
+    "S10": {
+      "line": "2026 mein *har 4 mein se 1* se zyada American aise state mein hai jahan law laagu hai.",
+      "say": "दो हज़ार छब्बीस में, हर चार में से एक से ज़्यादा अमेरिकन, ऐसे स्टेट में है जहाँ लॉ लागू है."
+    },
+    "S11": {
+      "line": "Repair ab *mainstream* demand hai. *India* mein bhi chahiye? *Comment* karo!",
+      "say": "रिपेयर अब मेनस्ट्रीम डिमांड है! इंडिया में भी चाहिए? कमेंट करो!"
+    }
+  }
+}

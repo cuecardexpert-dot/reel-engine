@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261029-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-29",
+    "story": "TVS Motor is separating the business that sells bikes from the business that lends customers money to buy them",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Model / Auto Finance",
+    "hook": "TVS ka obvious business bikes aur scooters banana hai. But uske ecosystem ke andar ek aur huge business hai—customers ko vehicle kharidne ke liye finance dena. Ab TVS us finance business ko separately list karna chahta hai. Agar lending bike sales help karti hai, toh dono ko separate kyun karo?",
+    "mystery": "If financing helps TVS sell more scooters and bikes, why split the lending business away from the vehicle company?",
+    "viral": "TVS familiarity + hidden finance engine + demerger mystery + one-share-for-one-share structure + EV growth",
+    "why": "TVS Motor plans to demerge its consumer-finance business into a separately listed company. The finance operation generated ₹3,921 crore of revenue in the six months to September. TVS shareholders are set to receive one share in the new finance entity for each TVS Motor share held. TVS also reported record quarterly sales of 1.9 million vehicles and EV sales up 133%.",
+    "angle": "Auto companies do not only compete on product; captive finance can expand affordability and distribution. Separating the lender can give it independent capital allocation and valuation while the automaker focuses on mobility—without necessarily eliminating strategic links.",
+    "numbers": "",
+    "companies": "",
+    "visual": "TVS scooter → buyer needs EMI → TVS finance layer appears → ₹3,921cr H1 revenue → scissors/demerger → two listed companies",
+    "source1": "",
+    "source2": "",
+    "caveats": "Demerger is a proposed restructuring subject to approvals/process; do not imply the finance company is already separately listed.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d1b78506969c",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.193Z",
+  "sheet": {
+    "id": "IB-20261029-02",
+    "row": 118,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 50 words"
+    ]
+  }
+}

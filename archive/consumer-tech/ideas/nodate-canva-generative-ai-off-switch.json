@@ -1,0 +1,49 @@
+{
+  "id": "nodate-canva-generative-ai-off-switch",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Canva generative AI off switch",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Creator Apps / Consumer AI",
+    "hook": "Har app AI add kar rahi hai… Canva OFF switch kyun de raha hai?",
+    "mystery": "Why add an off switch after investing heavily in AI features?",
+    "viral": "AI fatigue + contradiction",
+    "why": "Creators want control over AI generation",
+    "angle": "Choice can matter more than feature count",
+    "numbers": "",
+    "companies": "",
+    "visual": "AI features → settings toggle",
+    "source1": "Engadget",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "4ee773c8e1ed",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "id": "ib-20261013-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "Jio vs Airtel: the free-offer trap that changed recharge expectations",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 78,
+    "type": "versus",
+    "category": "Business Wars / Telecom",
+    "hook": "Prices kam karo toh existing customers se kam paisa; kam mat karo toh Jio try karne ka reason.",
+    "mystery": "How could Airtel defend paying customers when Jio kept extending free services?",
+    "viral": "Familiar rivalry, difficult choice, escalating offers; editorial potential, not a virality prediction.",
+    "why": "Explains the 2016-17 shift to unlimited voice and larger data bundles.",
+    "angle": "Different starting positions: Jio needed scale and conversion; Airtel needed retention and sustainable revenue.",
+    "numbers": "",
+    "companies": "",
+    "visual": "September launch → December extension → Airtel ₹345 response → 10 crore user announcement.",
+    "source1": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+    "source2": "https://www.business-standard.com/article/reuters/reliance-jio-racks-up-100-million-subscribers-but-ends-freebies-117022100994_1.html",
+    "caveats": "Evergreen and strong, but not time-sensitive; avoid oversimplifying the battle into price alone.; Evergreen historical case; verify plan details before recording. CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "HISTORICAL"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T13:59:58.453Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T14:01:56.770Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T14:19:30.390Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T14:20:21.756Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-20T14:22:37.642Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "871a6bc42996",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.937Z",
+  "sheet": {
+    "id": "IB-20261013-06",
+    "row": 3
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-20T13:59:58.453Z",
+    "event": "Reliance Jio started commercial 4G service on 5 Sep 2016 with a 'Welcome Offer' of free voice and data until 31 Dec 2016. On 1 Dec 2016 it announced a 'Happy New Year' offer that kept services free until 31 Mar 2017, with the daily data cap cut from 4GB to 1GB. Airtel answered on 8 Dec 2016 with a ₹345 / 28-day prepaid pack (free local and STD calls to any network plus 1GB 4G data). On 21 Feb 2017 Jio said it had 100 million subscribers in 170 days and announced paid tariffs from 1 Apr 2017, plus 'Jio Prime' (₹99 one-time, ₹303/month).",
+    "eventDate": "2016-12",
+    "premise": {
+      "holds": "partly",
+      "note": "The timeline is right: September launch, December extension, Airtel's ₹345 pack a week later, 100 million users on 21 Feb 2017. Two corrections. First, the free offer did not just keep getting extended. TRAI cut off Welcome Offer sign-ups at 3 Dec 2016, and Jio relaunched as a separate 'Happy New Year' offer with a 1GB/day cap; TRAI found it was distinct and compliant, while Airtel and Idea disputed this at TDSAT. Second, Airtel's ₹345 pack did not give up its paying base for free. It was a paid, bundled pack, and pack prices varied by circle (₹345 is the Delhi price). Pinning the shift to unlimited voice and bigger data bundles on this period is fair. Calling it the single cause of today's recharge expectations is too simple, as the caveat warns."
+    },
+    "mechanism": "The two companies started from different places. Jio was a new entrant with a huge sunk 4G investment, so its constraint was scale. Free service was its customer-acquisition cost, and making voice free permanently took away the incumbents' biggest profit pool. Airtel faced an incumbent's dilemma: any price cut reprices its whole existing base (over 260 million mobile customers, per its own Dec 2016 release), while doing nothing gives users a reason to try a Jio SIM, often as a second SIM. Its answer was a targeted, higher-priced bundle (₹345 with all-network calls) to keep heavy users without cutting every plan, plus regulatory challenges at TRAI and TDSAT. The cost shows in its results: Airtel's net profit for Oct–Dec 2016 fell about 55% to ~₹504 crore. Jio's own exit from free service was also a conversion device, not a hard stop: ₹99 Prime plus ₹303/month extended the free-era benefits. The industry then sat on low ARPU for years, until coordinated tariff hikes (July 2024: Jio 12–25%, Airtel 10–21%). The premise still holds today: unlimited voice plus daily data bundles is still the standard recharge format, and both companies keep raising prices on that format.",
+    "claims": [
+      {
+        "claim": "Jio's Welcome Offer gave free voice, data and apps from 5 Sep 2016 to 31 Dec 2016",
+        "kind": "verified",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf",
+        "note": "Seen in search results (Jio media release of 2 Sep 2016) and backed by several outlets. One outlet says 4 Sep; 5 Sep is the better-supported date."
+      },
+      {
+        "claim": "On 1 Dec 2016 Jio announced the 'Happy New Year' offer, free until 31 Mar 2017",
+        "kind": "verified",
+        "note": "Primary source: the RIL chairman's speech (seen in search results), plus Business Today, Digit and Business Insider. It applied to new users from 4 Dec and moved existing users over on 1 Jan without a new SIM."
+      },
+      {
+        "claim": "The Happy New Year offer cut the daily fair-usage data cap from 4GB to 1GB (speed then falls to 128 Kbps)",
+        "kind": "verified",
+        "source": "https://www.digit.in/news/telecom/reliance-jio-happy-new-year-offer-mukesh-ambani-announcement-32725.html",
+        "note": "Several outlets report it. This is why TRAI treated it as a separate offer."
+      },
+      {
+        "claim": "TRAI limited new Welcome Offer sign-ups to 3 Dec 2016 (the 90-day promotion limit)",
+        "kind": "verified",
+        "source": "https://yourstory.com/2016/10/reliance-jio-sim/",
+        "note": "Reported along with a Jio spokesperson's confirmation; the TDSAT order also refers to the 90-day limit."
+      },
+      {
+        "claim": "TRAI found the Happy New Year offer separate from the Welcome Offer and not in breach of its non-predation and non-discrimination rules",
+        "kind": "verified",
+        "source": "https://www.digit.in/?p=54890",
+        "note": "The TDSAT order of Feb 2018 states TRAI's reasoning. The exact date of TRAI's clean chit was not confirmed."
+      },
+      {
+        "claim": "Airtel and Idea challenged TRAI at TDSAT, arguing the free offer was extended past 90 days under a new name",
+        "kind": "allegation",
+        "source": "https://www.thequint.com/technology/2016/12/24/airtel-challenges-trai-decision-to-allow-reliance-jio-to-offer-free-4g-data-plans-even-after-dec-3",
+        "note": "This was the incumbents' position. A later TDSAT order discharged Jio (Bar & Bench). On screen, show it as an allegation with that outcome."
+      },
+      {
+        "claim": "On 8 Dec 2016 Airtel launched a ₹345 / 28-day pack: free local and STD calls to any network plus 1GB 4G data, and a ₹145 pack with free Airtel-to-Airtel calls plus 300MB",
+        "kind": "verified",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+        "note": "Airtel's own press release, opened. Prices are for the Delhi circle and 'will vary circle to circle'. Basic phones got 50MB instead."
+      },
+      {
+        "claim": "Jio reached 100 million (10 crore) subscribers in 170 days, about 7 new subscribers per second",
+        "kind": "company-claim",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf",
+        "note": "Jio media release of 21 Feb 2017, opened. This is a company-announced count, not a TRAI figure. Free users padded it, and many were second SIMs."
+      },
+      {
+        "claim": "Jio's freebies ended on 31 Mar 2017; paid tariffs started 1 Apr 2017, with Prime at ₹99 one-time plus ₹303/month, enrolment 1–31 Mar 2017, benefits until 31 Mar 2018",
+        "kind": "verified",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf",
+        "note": "Primary source. Domestic voice stayed free. Jio later stretched the deadline (Summer Surprise), but that was not verified in this research."
+      },
+      {
+        "claim": "Airtel's Q3 FY17 (Oct–Dec 2016) net profit fell about 55% to ~₹504 crore from ₹1,108 crore; revenue fell ~3% to ₹23,336 crore",
+        "kind": "verified",
+        "source": "https://www.business-standard.com/article/companies/jio-led-price-wars-halve-bharti-airtel-q3-profit-to-rs-504-crore-117012401432_1.html",
+        "note": "Several outlets report it (some say 54% / ₹503.7 crore). Higher spectrum interest costs and demonetisation also contributed, so Jio is not the only cause."
+      },
+      {
+        "claim": "Airtel blamed Jio's 'predatory pricing' for the profit drop",
+        "kind": "allegation",
+        "source": "https://scroll.in/latest/827642/scroll_in",
+        "note": "Gopal Vittal's view. TRAI did not find predation."
+      },
+      {
+        "claim": "This period moved Indian recharge plans to unlimited voice plus bigger data bundles",
+        "kind": "verified",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+        "note": "Directionally supported: Jio's voice was free 'always', and Airtel and Idea answered with all-network free-call bundles within days. That it is the sole cause is an interpretation."
+      },
+      {
+        "claim": "Prime enrolment was ~50 million by late March 2017",
+        "kind": "unverified",
+        "source": "https://www.business-standard.com/article/pti-stories/jio-closes-in-on-50-mln-paid-users-117032901055_1.html",
+        "note": "Seen only as a search snippet. Other reports give much lower figures. Don't use it."
+      },
+      {
+        "claim": "July 2024 tariff hikes: Jio 12–25%, Airtel 10–21%, effective 3 Jul 2024",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/technology/news/story/reliance-jio-airtel-price-hike-prepaid-postpaid-users-face-higher-tariffs-as-new-rates-take-effect-435514-2024-07-03",
+        "note": "Several outlets report it (some give Jio up to 27%). Useful only for the 'what it means now' ending."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "5 Sep 2016 – 31 Dec 2016",
+        "what": "Jio Welcome Offer free period",
+        "period": "2016",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf"
+      },
+      {
+        "value": "31 Mar 2017",
+        "what": "end date of Jio's Happy New Year free offer (announced 1 Dec 2016)",
+        "period": "Dec 2016–Mar 2017"
+      },
+      {
+        "value": "4GB → 1GB per day",
+        "what": "Jio daily fair-usage cap, Welcome Offer vs Happy New Year offer",
+        "period": "Dec 2016",
+        "source": "https://www.digit.in/news/telecom/reliance-jio-happy-new-year-offer-mukesh-ambani-announcement-32725.html"
+      },
+      {
+        "value": "₹345 / 28 days",
+        "what": "Airtel pack: free local and STD calls to any network + 1GB 4G data (Delhi price)",
+        "period": "launched 8 Dec 2016",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india"
+      },
+      {
+        "value": "₹145 / 28 days",
+        "what": "Airtel pack: free Airtel-to-Airtel calls + 300MB (Delhi price)",
+        "period": "launched 8 Dec 2016",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india"
+      },
+      {
+        "value": "over 26 crore (260 million)",
+        "what": "Airtel mobile customers",
+        "period": "end Oct 2016",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india"
+      },
+      {
+        "value": "10 crore (100 million) in 170 days",
+        "what": "Jio subscribers (company claim)",
+        "period": "as of 21 Feb 2017",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf"
+      },
+      {
+        "value": "7 per second",
+        "what": "Jio subscriber additions (company claim)",
+        "period": "Sep 2016–Feb 2017",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf"
+      },
+      {
+        "value": "₹99 one-time + ₹303/month",
+        "what": "Jio Prime membership",
+        "period": "enrol 1–31 Mar 2017; benefits to 31 Mar 2018",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf"
+      },
+      {
+        "value": "~₹504 crore (−55% YoY, from ₹1,108 crore)",
+        "what": "Bharti Airtel consolidated net profit",
+        "period": "Q3 FY17 (Oct–Dec 2016)",
+        "source": "https://www.business-standard.com/article/companies/jio-led-price-wars-halve-bharti-airtel-q3-profit-to-rs-504-crore-117012401432_1.html"
+      },
+      {
+        "value": "₹23,336 crore (−3% YoY)",
+        "what": "Bharti Airtel revenue",
+        "period": "Q3 FY17 (Oct–Dec 2016)",
+        "source": "https://www.business-standard.com/article/companies/jio-led-price-wars-halve-bharti-airtel-q3-profit-to-rs-504-crore-117012401432_1.html"
+      },
+      {
+        "value": "12–25% (Jio), 10–21% (Airtel)",
+        "what": "mobile tariff hikes",
+        "period": "effective 3 Jul 2024",
+        "source": "https://www.businesstoday.in/technology/news/story/reliance-jio-airtel-price-hike-prepaid-postpaid-users-face-higher-tariffs-as-new-rates-take-effect-435514-2024-07-03"
+      }
+    ],
+    "companies": [
+      "Reliance Jio Infocomm",
+      "Reliance Industries",
+      "Bharti Airtel",
+      "Idea Cellular",
+      "Vodafone India",
+      "TRAI",
+      "TDSAT"
+    ],
+    "sources": [
+      {
+        "url": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+        "title": "Airtel offers free voice calls to anywhere in India (8 Dec 2016)",
+        "primary": true
+      },
+      {
+        "url": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf",
+        "title": "Jio media release: Jio family 100 million strong in 170 days; Jio Prime (21 Feb 2017)",
+        "primary": true
+      },
+      {
+        "url": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf",
+        "title": "Jio media release: commencement of services from 5 September (2 Sep 2016) — seen in search, not opened",
+        "primary": true
+      },
+      {
+        "url": "https://tdsat.gov.in/order_files/oral/2018/February/070110000722017_61.pdf",
+        "title": "TDSAT order on Jio promotional offers (Feb 2018) — seen in search",
+        "primary": true
+      },
+      {
+        "url": "https://www.business-standard.com/article/reuters/reliance-jio-racks-up-100-million-subscribers-but-ends-freebies-117022100994_1.html",
+        "title": "Reuters/Business Standard: Reliance Jio racks up 100 million subscribers but ends freebies (sheet source; returned 403, not read)",
+        "primary": false
+      },
+      {
+        "url": "https://www.business-standard.com/article/companies/jio-led-price-wars-halve-bharti-airtel-q3-profit-to-rs-504-crore-117012401432_1.html",
+        "title": "Business Standard: Jio-led price wars halve Bharti Airtel Q3 profit to Rs 504 crore",
+        "primary": false
+      },
+      {
+        "url": "https://scroll.in/latest/827642/scroll_in",
+        "title": "Scroll: Airtel reports 55% drop in Q3 net profit, blames Jio's 'predatory pricing'",
+        "primary": false
+      },
+      {
+        "url": "https://www.digit.in/news/telecom/reliance-jio-happy-new-year-offer-mukesh-ambani-announcement-32725.html",
+        "title": "Digit: Jio Happy New Year Offer vs Welcome Offer — what's changed",
+        "primary": false
+      },
+      {
+        "url": "https://www.digit.in/?p=54890",
+        "title": "Digit: TRAI gives clean chit to Jio's Happy New Year Offer",
+        "primary": false
+      },
+      {
+        "url": "https://yourstory.com/2016/10/reliance-jio-sim/",
+        "title": "YourStory: Jio to pull plug sooner than expected (TRAI 3 Dec cutoff)",
+        "primary": false
+      },
+      {
+        "url": "https://www.thequint.com/technology/2016/12/24/airtel-challenges-trai-decision-to-allow-reliance-jio-to-offer-free-4g-data-plans-even-after-dec-3",
+        "title": "The Quint: Airtel challenges TRAI decision on Jio free offers",
+        "primary": false
+      },
+      {
+        "url": "https://www.barandbench.com/news/trai-settles-rjio-dispute",
+        "title": "Bar & Bench: TRAI settles RJio dispute",
+        "primary": false
+      },
+      {
+        "url": "https://www.business-standard.com/amp/article/pti-stories/airtel-unveils-fresh-packs-to-counter-jio-heat-116120800413_1.html",
+        "title": "Business Standard/PTI: Airtel unveils fresh packs to counter Jio heat",
+        "primary": false
+      },
+      {
+        "url": "https://www.businesstoday.in/technology/news/story/reliance-jio-airtel-price-hike-prepaid-postpaid-users-face-higher-tariffs-as-new-rates-take-effect-435514-2024-07-03",
+        "title": "Business Today: Jio, Airtel price hike take effect (Jul 2024)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "Jio's 100 million is a company count that includes free and dual-SIM users. TRAI's subscriber data for Feb 2017 was not checked.",
+      "Airtel's ₹345 price is the Delhi-circle price and varied by circle. Airtel also revised its packs later (e.g. data increases in early 2017); those were not verified.",
+      "Exact date of TRAI's clean chit for the Happy New Year offer was not confirmed. The final TDSAT outcome comes only from secondary reporting (Bar & Bench).",
+      "Jio's later 'Summer Surprise' extension and TRAI's order to withdraw it (Apr 2017) came up in this research only as background and were not verified.",
+      "Prime uptake numbers conflict (~50 million vs much lower). Don't use them.",
+      "How much of Airtel's Q3 FY17 profit fall was Jio, versus spectrum interest and demonetisation, can't be separated from the sources.",
+      "Jio's subscriber count at the 1 Dec 2016 announcement was not verified.",
+      "The Reuters/Business Standard source in the sheet returned 403 and was not read. Its facts were checked against Jio's own release instead."
+    ],
+    "verdict": "go",
+    "verdictNote": "The full timeline is verified from primary sources: Jio's launch, the December relaunch, Airtel's ₹345 answer a week later and the 100-million/Prime announcement. The incumbent's dilemma (cutting prices for everyone vs giving users a reason to try Jio) is a strong, evergreen mechanism. Frame the December move as a new TRAI-cleared offer rather than a simple extension, show 100 million as Jio's claim, label ₹345 as the Delhi price, and keep Airtel's 'predatory' charge as an allegation.",
+    "model": "default",
+    "doneAt": "2026-11-20T14:01:56.769Z",
+    "basedOn": "c4da8546f29f"
+  },
+  "draft": {
+    "title": "Jio vs Airtel: The Free-Offer Trap Behind Your Recharge Plan",
+    "hooks": [
+      "Cut prices, and Airtel earns less from 26 crore customers. Don't cut, and each one has a reason to try Jio.",
+      "Jio made calls and data free. Airtel didn't go free. It answered with a paid ₹345 pack. Why?",
+      "Jio's free offer was meant to end on December 31. On December 1, Jio made it free till March."
+    ],
+    "hook": 0,
+    "script": "Cut prices, and Airtel earns less from 26 crore customers. Don't cut, and each one has a reason to try a Jio SIM. September 2016. Jio launches 4G with free calls and data until December 31. Then, on December 1, it goes further. Free until March 31, but capped at 1GB a day, down from 4. TRAI had already stopped Welcome Offer sign-ups at the 90-day limit. So how? TRAI found this was a new, separate offer. Airtel and Idea challenged that. A week later, Airtel moves. Not with free. With a paid pack. In Delhi, ₹345 for 28 days: free local and STD calls to any network, plus 1GB of 4G data. Why paid? Jio was new and needed scale, so free was its cost of winning customers. Airtel needed to keep heavy users without cutting every plan. That quarter, Airtel's profit fell about 55%. Airtel blamed Jio's pricing. By February, Jio said it had 10 crore users. That fight made unlimited calls plus data bundles your normal recharge. And since July 2024, Jio has charged up to 25% more for it, and Airtel up to 21%.",
+    "format": "versus",
+    "factChecks": [
+      {
+        "claim": "Airtel had 26 crore customers",
+        "status": "verified",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+        "note": "Over 26 crore mobile customers at end of Oct 2016, from Airtel's Dec 2016 release (Numbers). This is the dossier's incumbent's dilemma, used as framing."
+      },
+      {
+        "claim": "September 2016, Jio launches 4G with free calls and data until December 31",
+        "status": "verified",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf",
+        "note": "Rests on C1 (Welcome Offer, 5 Sep to 31 Dec 2016)"
+      },
+      {
+        "claim": "On December 1, free until March 31",
+        "status": "verified",
+        "source": "https://www.digit.in/news/telecom/reliance-jio-happy-new-year-offer-mukesh-ambani-announcement-32725.html",
+        "note": "Rests on C2"
+      },
+      {
+        "claim": "Capped at 1GB a day, down from 4",
+        "status": "verified",
+        "source": "https://www.digit.in/news/telecom/reliance-jio-happy-new-year-offer-mukesh-ambani-announcement-32725.html",
+        "note": "Rests on C3 (daily fair-usage cap cut from 4GB to 1GB)"
+      },
+      {
+        "claim": "TRAI had stopped Welcome Offer sign-ups at the 90-day limit",
+        "status": "verified",
+        "source": "https://yourstory.com/2016/10/reliance-jio-sim/",
+        "note": "Rests on C4 (sign-ups limited to 3 Dec 2016)"
+      },
+      {
+        "claim": "TRAI found this was a new, separate offer",
+        "status": "verified",
+        "source": "https://www.digit.in/?p=54890",
+        "note": "Rests on C5. The date of the ruling isn't confirmed, so the script gives none."
+      },
+      {
+        "claim": "Airtel and Idea challenged that",
+        "status": "verified",
+        "source": "https://www.thequint.com/technology/2016/12/24/airtel-challenges-trai-decision-to-allow-reliance-jio-to-offer-free-4g-data-plans-even-after-dec-3",
+        "note": "C6 is an allegation. The script only says that they challenged it, not that their argument was right. The TDSAT outcome is not mentioned."
+      },
+      {
+        "claim": "A week later, Airtel: in Delhi, ₹345 for 28 days, free local and STD calls to any network, plus 1GB of 4G data",
+        "status": "verified",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+        "note": "Rests on C7 (8 Dec 2016). Called the Delhi price because prices varied by circle."
+      },
+      {
+        "claim": "Jio needed scale, free was its cost of winning customers; Airtel needed to keep heavy users without cutting every plan",
+        "status": "verified",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+        "note": "This is the dossier's Mechanism analysis (the hidden angle), not a single numbered claim"
+      },
+      {
+        "claim": "That quarter, Airtel's profit fell about 55%",
+        "status": "verified",
+        "source": "https://www.business-standard.com/article/companies/jio-led-price-wars-halve-bharti-airtel-q3-profit-to-rs-504-crore-117012401432_1.html",
+        "note": "Rests on C10 (Q3 FY17, Oct to Dec 2016). The script doesn't say how much of the fall Jio caused, because that can't be separated."
+      },
+      {
+        "claim": "Airtel blamed Jio's pricing",
+        "status": "verified",
+        "source": "https://scroll.in/latest/827642/scroll_in",
+        "note": "C11 is an allegation, so it is said as Airtel's own view. The word 'predatory' is not used as fact."
+      },
+      {
+        "claim": "By February, Jio said it had 10 crore users",
+        "status": "verified",
+        "source": "https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-21022017.pdf",
+        "note": "C8 is a company claim, so it is attributed ('Jio said'). The count includes free and dual-SIM users."
+      },
+      {
+        "claim": "That fight made unlimited calls plus data bundles your normal recharge",
+        "status": "verified",
+        "source": "https://www.airtel.in/press-release/12-2016/airtel-offers-free-voice-calls-to-anywhere-in-india",
+        "note": "Rests on C12. Credited to 'that fight' (both companies, not price alone), and not called the only cause, as the caveat asks."
+      },
+      {
+        "claim": "Since July 2024, Jio up to 25% more, Airtel up to 21%",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/technology/news/story/reliance-jio-airtel-price-hike-prepaid-postpaid-users-face-higher-tariffs-as-new-rates-take-effect-435514-2024-07-03",
+        "note": "Rests on C14 (Jio 12 to 25%, Airtel 10 to 21%, effective 3 Jul 2024)"
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T14:19:30.390Z",
+    "writtenAt": "2026-11-20T14:20:21.756Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-20T14:22:30.999Z",
+    "scriptHash": "2b2a19075efd",
+    "researchVersion": 1
+  },
+  "jobId": "j20261120-195237",
+  "recheck": {
+    "fields": [
+      "caveats"
+    ],
+    "at": "2026-11-22T11:43:19.933Z"
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

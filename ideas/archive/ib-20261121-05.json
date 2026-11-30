@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261121-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "SatSure raises ₹60 crore space funding at ₹870 crore valuation for satellite analytics",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "story",
+    "category": "Strategic Bet / Space",
+    "hook": "SatSure ko ₹60 crore mile; satellite photos se banks aur insurance companies paise kaise bachate hain?",
+    "mystery": "Why would banks pay for satellite imagery rather than traditional inspections?",
+    "viral": "Space-tech meets everyday finance",
+    "why": "Satellite intelligence may change lending and insurance decisions.",
+    "angle": "Space hardware captures data; repeatable analytics may capture business value.",
+    "numbers": "Nov 2026: ₹600 million investment; Nov 2026: ₹8.7 billion valuation; 2027: planned payload launches",
+    "companies": "SatSure, KaleidEO, Antariksh Venture Capital Fund",
+    "visual": "Satellite crop image turns into loan risk score",
+    "source1": "https://www.reuters.com/science/indian-space-startup-satsure-raises-7-million-sovereign-space-fund-2026-11-20/",
+    "source2": "",
+    "caveats": "Launches are plans; customer economics not independently disclosed.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-05",
+    "row": 233,
+    "missing": true
+  },
+  "hash": "e7ffc1570bea",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.343Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

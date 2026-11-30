@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-08",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "SBI says 3,897 customer records were exposed in a cyberattack and appeared on the dark web",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "story",
+    "category": "Business Mystery / Banking Cybersecurity",
+    "hook": "India ke biggest bank SBI ne cyberattack report kiya—3,897 customer records unauthorized disclosure ke baad dark web par mile. Bank ka paisa vault mein safe ho sakta hai, but aapka data kitna safe hai?",
+    "mystery": "If India's biggest bank can have customer data exposed on the dark web, what does a bank account holder actually need to worry about after the breach?",
+    "viral": "SBI universality + dark-web fear + precise 3,897 number + personal-data stakes + bank-trust contradiction",
+    "why": "State Bank of India reported a cyberattack involving unauthorized disclosure of 3,897 customer records containing personally identifiable information, with the exposed data found on the dark web.",
+    "angle": "Banking security is no longer only about protecting money. Identity and customer data can become valuable attack surfaces, creating downstream fraud, impersonation and social-engineering risks even when account balances are not directly stolen.",
+    "numbers": "",
+    "companies": "",
+    "visual": "SBI app/passbook → 3,897 records → data leak → dark web → phishing/scam call → customer security checklist",
+    "source1": "",
+    "source2": "",
+    "caveats": "Do not imply 3,897 customers lost money or that all banking credentials were exposed; disclosure establishes customer-record exposure, not account theft.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ab50bb8b775d",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.140Z",
+  "sheet": {
+    "id": "IB-20261021-08",
+    "row": 79,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  }
+}

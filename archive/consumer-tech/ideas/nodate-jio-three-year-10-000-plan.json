@@ -1,0 +1,49 @@
+{
+  "id": "nodate-jio-three-year-10-000-plan",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Jio three-year ₹10,000 plan",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Connectivity / India",
+    "hook": "Jio teen saal ka paisa advance kyun maang raha hai?",
+    "mystery": "Why would a telecom company ask for years of payment upfront?",
+    "viral": "Money + lock-in",
+    "why": "Prepaid commitment changes flexibility",
+    "angle": "Discount versus switching cost",
+    "numbers": "",
+    "companies": "",
+    "visual": "Plan price → 3-year timeline",
+    "source1": "Gadgets 360",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a15f433d5c49",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

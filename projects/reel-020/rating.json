@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 2,
+      "at": "2026-11-20T15:31:36.444Z",
+      "file": "projects/reel-020/renders/v2-bharat.mp4",
+      "overall": 5.5,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 6,
+        "story": 6,
+        "visuals": 5,
+        "pacing": 5,
+        "clarity": 5,
+        "polish": 5
+      },
+      "notes": {
+        "hook": "Frame 1 is a faded half-chart showing only ₹1.08. The doubling lands at about 1 s. The voice never uses 'bullet train' or a viewer stake until S03, and 'no end date' only arrives at 0:07.",
+        "story": "The 'why no date' loop gets answered at 0:28 (S05). S12 then gives December 2029, which undercuts the premise. The ending 'still an estimate' is a soft recap, not a consequence.",
+        "visuals": "There's no A-roll or face at all. 0:34 and 0:40 are nearly blank cream frames. S09 and S11 use tiny text across a third of the screen. The gauge repeats for 9 s.",
+        "pacing": "Gauge 0:16–0:25 and RTI 0:28–0:31 sit almost static. S09 runs about 15 s as one slowly growing table. 88 s feels long for the info delivered.",
+        "clarity": "'None' finish date vs 'December 2029' is contradictory. The gauge jumps from 34% to 86% without explanation. S09 crore figures can't be read at phone size.",
+        "polish": "Sources are shown, but at microscopic size. Partial caption fragments ('the money go?', 'was never the') read awkwardly. Small italic labels in S10 and S11 are unreadable. The style is consistent and inside safe zones."
+      },
+      "best": [
+        "The S01 ₹1.08 → ₹2.03 bar compare with the ~1.9× badge is instantly clear and the right opening number.",
+        "The S05 RTI reply card is a real proof artefact quoting the actual wording with its source."
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:02",
+          "problem": "Frame 1 shows a faded ₹1.08 bar only. 'Bullet train' and 'no end date' aren't on screen together until 0:07.",
+          "fix": "Start with both bars and the ~1.9× badge already in motion at frame 1. Put a 'NO FINISH DATE' stamp on the same screen. Open the voice with 'India's bullet train now costs ₹2 lakh crore, and has no finish date.'"
+        },
+        {
+          "where": "S06–S08 / 0:34–0:49",
+          "problem": "0:34 and 0:40 are almost empty frames. S08's 'First estimate ≠ Full price' floats in white space. These are dead stretches mid-reel.",
+          "fix": "Have S06's India vs Japan cards appear on the first word and S07's REFUSED stamp land at the cut. Swap S08 for a real ministry quote card. Add pip or A-roll punch-ins to fill the frame."
+        },
+        {
+          "where": "S09 + S11–S12 / 0:52–1:25",
+          "problem": "The 15 s table has tiny rows. 'December 2029' contradicts the 'no end date' hook, and the ending is a recap.",
+          "fix": "Show S09 as 4 big stacked bars, one per beat, each figure ≥80 px. Frame 2029 as 'a minister's target, not an official date'. End on what to watch in 2027 and what's at stake for taxpayers if it slips again."
+        }
+      ],
+      "oneLine": "Great number and a real RTI receipt, but the reel has no face and blank frames, and it contradicts its own 'no end date' hook.",
+      "costUsd": 0.24103200000000002,
+      "frames": "projects/reel-020/review/v2/frames.jpg"
+    }
+  ]
+}

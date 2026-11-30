@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261116-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "Coal India sells 10% of Mahanadi Coalfields in $9.6bn-valued IPO but the coal miner receives no new capital",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Business Mystery / Energy",
+    "hook": "Coal India ki subsidiary ka nearly $9.6 billion valuation par IPO aa raha hai. Lekin company ko IPO se ek bhi naya rupee nahi milega. Toh paisa kiske paas jayega?",
+    "mystery": "Why float a coal mining company at nearly $9.6bn if not a rupee of IPO proceeds goes to the company?",
+    "viral": "IPO mechanics reveal + familiar coal-to-electricity dependency + government divestment",
+    "why": "Coal powers much of India's grid, and the IPO illustrates how state-owned asset sales differ from funding new mines.",
+    "angle": "Offer for sale transfers existing ownership and proceeds to Coal India, not Mahanadi; listing may widen ownership and market scrutiny.",
+    "numbers": "",
+    "companies": "",
+    "visual": "IPO price band ₹129–136 → 10% share slice → cash arrow to Coal India not mines → power grid",
+    "source1": "https://www.reuters.com/business/energy/coal-indias-mahanadi-coalfields-seeks-96-billion-valuation-ipo-2026-11-16/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ffe67813b75e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.973Z",
+  "sheet": {
+    "id": "IB-20261116-02",
+    "row": 22
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

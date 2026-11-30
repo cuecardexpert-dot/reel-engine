@@ -1,0 +1,94 @@
+{
+  "at": "2026-11-22T19:44:05.335Z",
+  "reels": {
+    "reel-020": {
+      "errors": [
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"#\" under a drawing",
+        "S#: text cut off by its box — \"?\"",
+        "S#: text cut off by its box — \"E\"",
+        "S#: text too small to read on a phone (under ~# px type: make it #+ px, sources # px bold) — \"Nov # (as reported)\"",
+        "S#: text too small to read on a phone (under ~# px type: make it #+ px, sources # px bold) — \"RTI reply · completion date\"",
+        "S#: text too small to read on a phone (under ~# px type: make it #+ px, sources # px bold) — \"SOURCE\"",
+        "S#: text too small to read on a phone (under ~# px type: make it #+ px, sources # px bold) — \"SOURCEWording as reported by Deccan Herald / The W\"",
+        "length #s: \"auto\" means ~# s (#–# s, max #). Cut the weakest supporting facts and side trips, not the story beats"
+      ],
+      "warnings": [
+        "S#: frame mostly empty (content fills #% of the frame height)",
+        "S#: frame mostly empty (content fills #% of the frame height)",
+        "S#: small text (under ~# px type: sources and labels read best at #+ px) — \"Ministry's break-up as reported (Business Today, T\"",
+        "S#: small text (under ~# px type: sources and labels read best at #+ px) — \"Now planned at launch\"",
+        "S#: small text (under ~# px type: sources and labels read best at #+ px) — \"The plan\"",
+        "S#: the hook scene holds # s; keep S# to #–# s and change the picture in S#",
+        "S#: the voice doesn't say the line clearly. Heard \"Finish date non-Y.\" for \"Finish date? None! Why?\". Respell it in \"say\" the way it should sound (e.g. \"Jio B P",
+        "S#: the voice doesn't say the line clearly. Heard \"The full line December #, #.\" for \"The full line? December #.\". Respell it in \"say\" the way it should sound (",
+        "S#: the voice doesn't say the line clearly. Heard \"Those records, NHSRCL refused to share them, citing a secrecy pact.\" for \"Those records? N H S R C L refused ",
+        "S#: the voice doesn't say the line clearly. Heard \"and the trains, NHSRC else says made in India BEML trains will run at launch, not Japanese ones.\" for \"And th",
+        "hook scores #/#: ask the question out loud (why? / who pays? / how?)",
+        "no turn for #s from #s: consider a re-hook (\"but…\", a question, a new number)",
+        "scenes enter nearly empty, filled at # s vs #% in: S# (#% → #%), S# (#% → #%), S# (#% → #%), S# (#% → #%). Have the main element on screen from the cut (bars at",
+        "scenes open on a blank frame, filled at # s vs #% in: S# (#% → #%), S# (#% → #%). Have the main element on screen from the cut (bars at full height, cards compl",
+        "story.md: add \"Open loop\": the question planted early and answered late, e.g. `\"But that's not the strange part\" · asked S# → answered S#`",
+        "story.md: write # hook options under \"## Hook options\" (H#–H#), score them with node scripts/story-check.mjs --hook \"…\", open with the best (found #)"
+      ]
+    },
+    "reel-022": {
+      "errors": [
+        "S#: no visual change for #s (keep a beat every #–# s: build, swap, zoom, counter)",
+        "S#: text touches the frame edge (keep #+ px from both sides) — \"State pumps' diesel sales · #–# Oct vs last year\"",
+        "add \"shows\" in lines.json for S#: what each graphic shows, as \"<kind>: <what>\" with kind = number / name / compare / proof / place / timeline / process / punch "
+      ],
+      "warnings": [
+        "S#: frame mostly empty (content fills #% of the frame height)",
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"Oct\" under a drawing (mid-scene, #% in)",
+        "S#: text under Instagram's right-side buttons — \"Price frozen since # May\"",
+        "S#: text under Instagram's right-side buttons — \"WORLD DIESEL STAYED HIGH\"",
+        "S#: the hook scene holds # s; keep S# to #–# s and change the picture in S#",
+        "scenes enter nearly empty, filled at # s vs #% in: S# (#% → #%). Have the main element on screen from the cut (bars at full height, cards complete, counters at "
+      ]
+    },
+    "reel-024": {
+      "errors": [
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"IS YOURS REAL?\" under a photo/image",
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"NormalMRP\" under \"BORROWED BRAND\"",
+        "S#: overlap: text runs across the edge of a card/photo that is not its own — \"BORROWED BRAND\" half on \"TABLETS · # × #B.No ···· EXP \"",
+        "S#: says it shows a place, but there is no map or image (shows \"place: a licensed pharma plant in Nalagarh's belt, licensed factories all around, easy cover\")",
+        "frames mostly empty for #% of the graphics (S#, S#, S#): fill the frame with a bigger hero visual or a fuller layout"
+      ],
+      "warnings": [
+        "S#: frame mostly empty (content fills #% of the frame height)",
+        "S#: frame mostly empty (content fills #% of the frame height)",
+        "S#: frame mostly empty (content fills #% of the frame height)",
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"Nalagarh · Himachal's pharma belt\" under a drawing (mid-scene, #% in)",
+        "S#: the hook scene holds # s; keep S# to #–# s and change the picture in S#",
+        "on camera #%: aim for #–#% with face \"You on camera\" (A/S scenes at the question after the hook, the turns, the \"for you\" beat and the ending)"
+      ]
+    },
+    "reel-025": {
+      "errors": [
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"#%\" under a photo/image",
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"IndiGo A#neo\" under \"₹#,# Cr LOSS?\"",
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"the rupee's cost\" under \"IT'S THE RUPEE\"",
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"~₹#,# Cr\" under \"+#%\"",
+        "S#: overlap: text covered by another element (move it to empty space, never on top) — \"₹#\" under a box",
+        "S#: overlap: text runs across the edge of a card/photo that is not its own — \"IT'S THE RUPEE\" half on a box",
+        "S#: overlap: text runs across the edge of a card/photo that is not its own — \"IndiGo A#neo\" half on \"₹#,# Cr LOSS?\"",
+        "S#: overlap: text runs across the edge of a card/photo that is not its own — \"~₹#,# Cr\" half on \"+#%\"",
+        "S#: text touches the frame edge (keep #+ px from both sides) — \"# Oct #\"",
+        "S#: text touches the frame edge (keep #+ px from both sides) — \"CEO Willie Walsh, at the Q# FY# results briefing\"",
+        "logo missing for \"IndiGo\" (run: node scripts/logo-fetch.mjs \"IndiGo\")"
+      ],
+      "warnings": [
+        "S#: content fills #% of the band above the captions; #%+ reads as full frame",
+        "S#: content fills #% of the band above the captions; #%+ reads as full frame",
+        "S#: content fills #% of the band above the captions; #%+ reads as full frame",
+        "S#: content fills #% of the band above the captions; #%+ reads as full frame",
+        "S#: overlap: a label/stamp sits on a photo (place it in empty space beside it) — \"₹#,# Cr LOSS?\" on a photo",
+        "S#: overlap: text runs across the edge of a card/photo that is not its own — \"IndiGo quarterly results (PTI, # Oct #\" half on \"Net loss₹#,# Crone quarter\" (mid-",
+        "S#: the hook scene holds # s; keep S# to #–# s and change the picture in S#",
+        "no turn for #s from #s: consider a re-hook (\"but…\", a question, a new number)",
+        "on camera #%: aim for #–#% with face \"You on camera\" (A/S scenes at the question after the hook, the turns, the \"for you\" beat and the ending)",
+        "script review says REVISE (hook #, story #, clarity #): S#: ₹#,# crore forex cost and a ₹# crore ex-forex loss don't subtract from ₹#,# crore (that would leave "
+      ]
+    }
+  }
+}

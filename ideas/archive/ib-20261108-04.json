@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261108-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-08",
+    "story": "Sleepy Owl coffee grows 86% toward breakeven while premium beverage brands chase scale",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 90,
+    "type": "versus",
+    "category": "Business Model / Consumer Coffee",
+    "hook": "Starbucks stores khol raha hai, but Sleepy Owl packaged coffee se revenue 86% grow kar raha hai. Coffee business ka better model kaunsa hai?",
+    "mystery": "Can an Indian packaged coffee brand build a profitable repeat-purchase habit without a café network?",
+    "viral": "Familiar coffee habit + café vs packaged contrast + scale economics",
+    "why": "FY26 Sleepy Owl revenue reportedly rose 86% to ₹82cr, approaching breakeven; coffee category expansion.",
+    "angle": "Packaged distribution avoids café rents but competes for shelf space and must build repeat purchases; need detailed channel margins before MAKE.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Café rent meter → packaged coffee → supermarket and app → repeat order loop",
+    "source1": "https://entrackr.com/fintrackr",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1d2d270a1d15",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.267Z",
+  "sheet": {
+    "id": "IB-20261108-04",
+    "row": 170,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 24 words"
+    ]
+  }
+}

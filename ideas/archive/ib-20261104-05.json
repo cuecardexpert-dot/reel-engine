@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261104-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-04",
+    "story": "Indian investors buy overseas AI stocks even as domestic SIPs hit records",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 93,
+    "type": "explainer",
+    "category": "Industry Shift / Investing",
+    "hook": "September SIP ₹32,400 crore record, but Indians US aur Korea AI stocks bhi buy kar rahe hain. India ke investors simultaneously global kyun ho rahe hain?",
+    "mystery": "Why are Indians investing record SIP amounts at home while expanding overseas?",
+    "viral": "Record SIP plus global diversification tension",
+    "why": "Reuters Nov 3: 100.6m active SIP accounts and ₹324bn September contributions; international investment interest expanding.",
+    "angle": "Domestic saving habit and global diversification can grow together.",
+    "numbers": "",
+    "companies": "",
+    "visual": "SIP counter; India-US-Korea allocation map",
+    "source1": "https://www.reuters.com/world/india/retail-investors-widen-hunt-returns-2026-11-03/",
+    "source2": "https://ca.marketscreener.com/news/indian-shares-extend-gains-on-softer-oil-strong-earnings-ce785fd9dc8df527",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ca32e7e9f9b8",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.242Z",
+  "sheet": {
+    "id": "IB-20261104-05",
+    "row": 151,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  }
+}

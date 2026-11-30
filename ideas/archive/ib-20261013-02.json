@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261013-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "Zoho freezes pay hikes as AI costs explode",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / AI Economics",
+    "hook": "AI companies ka cost kam karega—yeh story sabne suni hai. Zoho ke case mein AI ne cost itni badha di ki company salary hikes freeze kar rahi hai.",
+    "mystery": "If AI is supposed to make software companies more productive, why is Zoho saying AI is also making the business dramatically more expensive?",
+    "viral": "AI contradiction + jobs relatability + Indian tech brand + 4X server-cost shock",
+    "why": "Zoho says it will skip its usual 2026 salary hikes, has kept headcount flat for 18 months and cut marketing while trying to avoid mass layoffs; Sridhar Vembu cited a four-fold rise in server prices and higher AI usage costs.",
+    "angle": "The AI transition can squeeze software firms from both sides: customers expect AI-enabled productivity and lower prices while vendors must spend heavily on compute, servers and model usage.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Zoho office → salary hike crossed out → server racks → AI usage meter → rising cost chart",
+    "source1": "",
+    "source2": "",
+    "caveats": "Be careful not to imply AI cost alone caused the pay decision unless the source explicitly establishes causation.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c820bd6bfd43",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.049Z",
+  "sheet": {
+    "id": "IB-20261013-02",
+    "row": 8,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

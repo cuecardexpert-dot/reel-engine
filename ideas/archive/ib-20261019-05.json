@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261019-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-19",
+    "story": "FMCG companies held back some price hikes for the festive season—but rising costs may hit shoppers after Diwali",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Inflation",
+    "hook": "Soap, biscuits, shampoo ka price abhi stable lag sakta hai. Lekin FMCG companies ke input costs already rise kar rahe hain—and reports say some firms absorbed part of it during festive season. Diwali ke baad bill badhega?",
+    "mystery": "If palm oil, sugar and packaging costs are already rising, why haven't all everyday-product prices risen immediately—and what happens after festive demand passes?",
+    "viral": "Everyday products + delayed inflation + Diwali timing + shrinkflation + household budget",
+    "why": "FMCG companies face higher palm-oil, sugar, packaging and crude-linked costs; industry reporting says firms absorbed some inflation during the festive period and are weighing calibrated post-Diwali price hikes.",
+    "angle": "Consumer inflation can arrive with a lag: companies first absorb costs through margins, shrink pack sizes or selective hikes, then reprice once competitive/festive constraints ease.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹10 biscuit/soap pack → input-cost arrows ↑ → company margin squeezed → Diwali shield → post-Diwali price/grammage change",
+    "source1": "",
+    "source2": "",
+    "caveats": "This is an industry-level outlook, not a confirmed across-the-board price increase; individual brands/categories will differ.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e1658d10dccf",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.120Z",
+  "sheet": {
+    "id": "IB-20261019-05",
+    "row": 63,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

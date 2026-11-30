@@ -1,0 +1,51 @@
+{
+  "id": "ib-20261106-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-06",
+    "story": "LIC profit rises 20% while individual insurance sales fall",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Insurance",
+    "hook": "LIC profit 20% up, individual insurance sales down 4.1%. Kaise?",
+    "mystery": "Why do profits rise when retail new-business sales fall?",
+    "viral": "Profit vs sales",
+    "why": "Insurance affects Indian households",
+    "angle": "Group insurance APE +16.5%; individual -4.1%; margins matter",
+    "numbers": "",
+    "companies": "",
+    "visual": "Group versus retail bars",
+    "source1": "https://www.reuters.com/legal/litigation/life-insurance-corp-indias-quarterly-profit-rises-higher-premium-income-2026-11-05/",
+    "source2": "https://licindia.in/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "dd623a2d3367",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.249Z",
+  "sheet": {
+    "id": "IB-20261106-01",
+    "row": 157,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

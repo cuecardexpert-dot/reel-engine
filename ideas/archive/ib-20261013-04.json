@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261013-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "India's emergency oil reserve is delayed by the deal needed to fill it",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "explainer",
+    "category": "Strategic Bet / Energy Security",
+    "hook": "India emergency ke liye underground oil reserve banana chahta hai. Project 2018 mein approve hua tha. 2026 mein bhi delay kyun?",
+    "mystery": "Why can India approve an emergency oil reserve years ago and still struggle to get it built and commercially filled?",
+    "viral": "Geopolitics + petrol relatability + hidden infrastructure + surprising commercial-contract bottleneck",
+    "why": "The proposed Chandikhol strategic petroleum reserve in Odisha, approved in 2018, faces further delay as India and the UAE have yet to finalize the commercial structure; estimated cost has also risen above the earlier ₹8,743 crore estimate.",
+    "angle": "Energy security is not just about digging caverns; someone must finance, own, fill, rotate and sell the crude under commercially acceptable rules.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Oil tanker → underground cavern animation → 2018 approval stamp → UAE/India handshake → delay clock",
+    "source1": "",
+    "source2": "",
+    "caveats": "Interesting but operationally complex; needs a simple explanation of ownership and crude rotation to earn the payoff.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e176276aa590",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.052Z",
+  "sheet": {
+    "id": "IB-20261013-04",
+    "row": 10,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 21 words"
+    ]
+  }
+}

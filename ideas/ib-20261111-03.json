@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261111-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-11",
+    "story": "Tata Electronics worker deaths expose hidden safety risks in India's iPhone manufacturing expansion",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "story",
+    "category": "Industry Shift / Manufacturing Risk",
+    "hook": "India iPhone manufacturing ka global hub ban raha hai. But Tata Electronics factory mein teen contract workers ki death ne uncomfortable question raise kiya: factory output grow karna aur safe factory banana—dono ek saath kaise ensure honge?",
+    "mystery": "Can India scale global electronics manufacturing without fixing recurring workplace safety and supplier resilience risks?",
+    "viral": "India pride meets difficult contradiction + human stakes + supply-chain accountability",
+    "why": "Workers, communities and India's export reputation are affected by factory safety and environmental controls.",
+    "angle": "Repeated fires, labour issues and cyber incidents reveal that supply-chain resilience includes worker safety, governance and security—not just production capacity.",
+    "numbers": "",
+    "companies": "",
+    "visual": "iPhone → Hosur factory → 3 workers → incident timeline → safety and supplier audit checklist",
+    "source1": "https://www.reuters.com/business/retail-consumer/fires-protests-pollution-apples-supply-chain-woes-india-2026-11-10/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "0625e69ed963",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.964Z",
+  "sheet": {
+    "id": "IB-20261111-03",
+    "row": 15
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

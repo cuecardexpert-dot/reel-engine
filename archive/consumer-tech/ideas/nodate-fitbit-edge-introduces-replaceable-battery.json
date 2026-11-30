@@ -1,0 +1,49 @@
+{
+  "id": "nodate-fitbit-edge-introduces-replaceable-battery",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Fitbit Edge introduces replaceable battery",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Wearables / Repairability",
+    "hook": "Smartwatch 3–4 saal chal sakti hai… but battery nahi. Toh poora device replace kyun?",
+    "mystery": "Why replace a whole smartwatch when only the battery has aged?",
+    "viral": "Money + planned-obsolescence feeling + sustainability",
+    "why": "Wearables have a natural weak point: battery aging often outpaces the rest of the hardware.",
+    "angle": "Replaceable batteries could extend upgrade cycles and change device economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Aging battery → sealed watch → replacement → swappable battery",
+    "source1": "Android Authority",
+    "source2": "Google/Fitbit product info",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "9c75e4ac5db0",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

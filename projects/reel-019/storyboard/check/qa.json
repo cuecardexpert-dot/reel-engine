@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-20T12:35:50.823Z",
+  "theme": "cloud",
+  "errors": [
+    "story.md: fill in \"Central question / tension\", \"Payoff / ending\"",
+    "frames mostly empty for 48% of the graphics (S02, S04, S07, S10, S11): fill the frame with a bigger hero visual or a fuller layout",
+    "S03: no visual change for 5.1s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "S02: frame mostly empty (content fills 34% of the frame height)",
+    "S04: frame mostly empty (content fills 35% of the frame height)",
+    "S07: frame mostly empty (content fills 37% of the frame height)",
+    "S10: frame mostly empty (content fills 35% of the frame height)",
+    "S11: frame mostly empty (content fills 31% of the frame height)"
+  ]
+}

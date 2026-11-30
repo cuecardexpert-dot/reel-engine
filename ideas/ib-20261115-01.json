@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261115-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-15",
+    "story": "FOLLOW-UP: PMO summons telecom secretary after forged court orders blocked 129 websites",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Regulation / Digital Infrastructure",
+    "hook": "129 websites block ho gayi… court orders ke basis par. Problem? Orders fake the. Ab PMO ne telecom secretary ko bulaya. System mein verification tha kahan?",
+    "mystery": "How could fake court orders trigger nationwide website blocks—and reach the PMO before safeguards caught them?",
+    "viral": "Internet access + fake legal authority + escalation to PMO + trust in digital infrastructure",
+    "why": "Reuters Nov 14 reports the PMO summoned telecom secretary Amit Agrawal over blocking orders based on forged court documents.",
+    "angle": "New development beyond Nov 12: direct PMO-level accountability; digital infrastructure may be vulnerable when document authenticity is not independently checked.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Fake court order → ISP block → 129 sites → PMO summons → verification workflow",
+    "source1": "https://www.reuters.com/world/modi-summons-telecom-secretary-over-website-takedowns-sources-say-2026-11-14/",
+    "source2": "https://www.reuters.com/world/india/",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a1581a0bdb85",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.971Z",
+  "sheet": {
+    "id": "IB-20261115-01",
+    "row": 20
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

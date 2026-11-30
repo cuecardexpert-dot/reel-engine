@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261117-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "Ola Electric abandons company-run direct scooter sales and shifts to dealers while claiming every scooter it makes can sell",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Strategic Bet / Business Model",
+    "hook": "Ola ne direct selling se EV market disrupt kiya tha. Ab wahi company apne stores band karke dealers ko scooters kyun bech rahi hai?",
+    "mystery": "Why close direct stores if customer demand is allegedly ahead of scooter supply?",
+    "viral": "Founder strategy reversal; demand-versus-distribution paradox; cash-flow payoff",
+    "why": "EV buyers care about availability, local service and dealer accountability",
+    "angle": "Dealer-funded inventory and lower fixed retail costs can improve working capital, but retail sell-through remains to be proven",
+    "numbers": "",
+    "companies": "",
+    "visual": "Company stores shutting, 319 dealer stores, inventory and cash cycle diagram",
+    "source1": "https://bazaarwatch.com/announcement/304345/ola-electric-mobility-ltd-shareholder-letter-for-q2-fy-27",
+    "source2": "https://www.business-standard.com/companies/news/why-ola-electric-is-closing-stores-and-turning-to-dealer-led-retail-network-126111300612_1.html",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "b0243c12aed5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.979Z",
+  "sheet": {
+    "id": "IB-20261117-02",
+    "row": 25
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 24 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261023-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-23",
+    "story": "Indians research insurance online—but fewer than 30% are comfortable buying a high-value policy without a human",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Insurance Distribution",
+    "hook": "Insurance ka almost 80% buying journey ab online research se shape hota hai. But high-value policy completely online buy karne mein 30% se bhi kam consumers comfortable hain. Google search jeet gaya—but agent kyun nahi mara?",
+    "mystery": "If nearly 80% of the insurance-buying journey now happens online, why do most Indians still want a human before actually buying an expensive policy?",
+    "viral": "Insurance anxiety + online-vs-human contradiction + AI/search behaviour + agent business model + non-metro relevance",
+    "why": "A Google study with McKinsey as knowledge partner says nearly 80% of India's insurance-buying journey unfolds online and digital research influences about 40% of health and life sales, yet fewer than 30% of consumers are comfortable buying high-value policies fully digitally.",
+    "angle": "Digital may capture discovery without capturing trust. Insurance distribution can become hybrid: search/AI shortlists products, while human advisors monetise reassurance, complexity and claims confidence at the final conversion stage.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Google/YouTube/AI research → 2-3 policy shortlist → agent conversation → purchase → claim-support question",
+    "source1": "",
+    "source2": "",
+    "caveats": "Study-based behavioural finding, not regulator data. Distinct from Oct 17 commission-cap story: this is channel behaviour and why agents persist despite digital discovery.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1186bbebb740",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.145Z",
+  "sheet": {
+    "id": "IB-20261023-04",
+    "row": 84,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

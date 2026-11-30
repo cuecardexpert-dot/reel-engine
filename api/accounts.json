@@ -1,0 +1,54 @@
+{
+  "accounts": {
+    "consumer-tech": {
+      "language": "hinglish",
+      "theme": "auto",
+      "format": "auto",
+      "length": "auto",
+      "voice": "auto",
+      "music": "auto",
+      "face": "none",
+      "variants": [],
+      "notes": "",
+      "applyToIncoming": false,
+      "profile": {
+        "name": "Consumer Tech",
+        "handle": "consumertech",
+        "tagline": "Gadgets, apps and EVs through a business lens, for India.",
+        "accent": "amber"
+      },
+      "voiceId": "",
+      "avatarId": "",
+      "autobuild": {
+        "enabled": false,
+        "model": null
+      },
+      "ideasSheet": "https://docs.google.com/spreadsheets/d/1D3rH2INkw2U-Soj3Eawir3rF02kIwOe8SO_nSN9BKnw/edit?gid=1979757933#gid=1979757933"
+    },
+    "indian-business": {
+      "language": "english",
+      "theme": "newsprint",
+      "format": "auto",
+      "length": "auto",
+      "voice": "ai-female",
+      "music": "auto",
+      "face": "me",
+      "variants": [],
+      "notes": "",
+      "applyToIncoming": false,
+      "profile": {
+        "name": "Indian Business",
+        "handle": "indianbusiness",
+        "tagline": "Business stories, startups, markets and the economy — told as stories.",
+        "accent": "emerald"
+      },
+      "voiceId": "",
+      "avatarId": "",
+      "autobuild": {
+        "enabled": true,
+        "model": null
+      },
+      "ideasSheet": "https://docs.google.com/spreadsheets/d/1Z3gLzvEhZyL-npTVLl3M6UIWWi77YVgVMv8-SFf2lwg/edit?gid=1959315475#gid=1959315475"
+    }
+  }
+}

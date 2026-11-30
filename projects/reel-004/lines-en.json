@@ -1,0 +1,63 @@
+{
+  "_comment": "English version (v1). Regenerate: node scripts/voiceover.mjs reel-004 --lines=lines-en.json",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lines": {
+    "S01": {
+      "line": "Reliance wants to turn *coal into gas*, without ever digging it up."
+    },
+    "S02": {
+      "line": "And it's planning a *₹43,000 crore* project to try it.",
+      "say": "And it's planning a forty-three thousand crore rupee project to try it."
+    },
+    "S03": {
+      "line": "Reuters reports a *draft deal* with the *Andhra Pradesh* government."
+    },
+    "S04": {
+      "line": "But here's the *twist*."
+    },
+    "S05": {
+      "line": "Normally, coal is *mined and burned*. Reliance wants to turn it into gas, *deep underground*, right where it lies."
+    },
+    "S06": {
+      "line": "Wells reach the coal seam. *Oxygen and steam* go in, and a controlled reaction turns the coal into gas that *flows back up*."
+    },
+    "S07": {
+      "line": "Now, look closely at that *₹43,000 crore*.",
+      "say": "Now, look closely at that forty-three thousand crore."
+    },
+    "S08": {
+      "line": "Only about *₹3,000 crore* is phase one: exploration and pilots.",
+      "say": "Only about three thousand crore is phase one: exploration and pilots."
+    },
+    "S09": {
+      "line": "The other *₹40,000 crore* comes only if the trials work and *regulators approve*.",
+      "say": "The other forty thousand crore comes only if the trials work and regulators approve."
+    },
+    "S10": {
+      "line": "So most of this money is still a *big if*."
+    },
+    "S11": {
+      "line": "So why bet on *coal* at all?"
+    },
+    "S12": {
+      "line": "India imports a lot of gas and feedstock for *fertiliser and chemicals*. Gas from domestic coal could *replace some of that*."
+    },
+    "S13": {
+      "line": "That's the *energy security* argument."
+    },
+    "S14": {
+      "line": "But there are hard questions: *carbon emissions*, *groundwater*, and whether the *economics* work."
+    },
+    "S15": {
+      "line": "Energy security and decarbonisation *aren't always the same goal*."
+    },
+    "S16": {
+      "line": "So the real question isn't the technology. It's whether this is *commercially and environmentally sustainable*."
+    },
+    "S17": {
+      "line": "What do you think? *Follow* for more business breakdowns."
+    }
+  },
+  "voDir": "reel-004"
+}

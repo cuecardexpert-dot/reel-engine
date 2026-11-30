@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261107-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-07",
+    "story": "Hindalco's profit surges 59% as metal prices rise—but coal costs threaten the next quarter",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Metals",
+    "hook": "Aluminium aur copper prices badhe, Hindalco profit 59% up. But company ko next quarter coal aur mehenga hone ka risk hai. Metal banane wale ko metal price ke saath coal price kyun dekhna padta hai?",
+    "mystery": "How can higher aluminium prices boost a metal producer while energy costs threaten to eat the gain?",
+    "viral": "Profit vs input-cost tension + hidden energy dependency",
+    "why": "Metal costs ripple into cars, wires, construction and packaging.",
+    "angle": "Commodity producers are exposed to the spread between selling price and energy/input costs, not metal price alone.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Aluminium price chart → smelter electricity → coal cost → margin",
+    "source1": "https://www.reuters.com/world/india/indias-hindalco-posts-higher-profit-firmer-metal-prices-2026-11-06/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d606b11a3c58",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.260Z",
+  "sheet": {
+    "id": "IB-20261107-04",
+    "row": 165,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

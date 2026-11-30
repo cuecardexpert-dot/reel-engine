@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-15",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "Bla Bli Blu uses a ₹399 redeemable trial pack to turn perfume sampling into a customer-acquisition funnel",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Model / D2C Fragrance",
+    "hook": "Perfume online sell karne ki sabse badi problem simple hai: customer smell hi nahi kar sakta. Bla Bli Blu ka ₹399 trial pack isi friction ko business funnel mein convert karta hai.",
+    "mystery": "How do you sell perfume online when the one thing customers need before buying—smelling it—cannot happen through a screen?",
+    "viral": "Universal product problem + clever trial mechanic + redeemable ₹399 + quick-commerce distribution + repeat-purchase proof point",
+    "why": "The fragrance startup says it reached a ₹250 crore annualised revenue run-rate and EBITDA positivity about a year after launch; its ₹399 trial pack is redeemable against a full-size bottle and repeat purchase reportedly rose above 35% by month three.",
+    "angle": "The sample pack can reduce the risk of buying fragrance online while making sampling itself part of the conversion funnel; quick commerce then compresses discovery-to-delivery time.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Phone screen cannot smell → ₹399 discovery kit → voucher/redeem arrow → full bottle → Blinkit/Amazon → repeat order loop",
+    "source1": "",
+    "source2": "",
+    "caveats": "Company-claimed run-rate and repeat metrics need independent verification for a 10/10 evidence grade.; ₹250 crore is an annualised run-rate and profitability/repeat-rate figures are company claims; label them clearly.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "035efc49449c",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.103Z",
+  "sheet": {
+    "id": "IB-20261017-15",
+    "row": 51,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 32 words"
+    ]
+  }
+}

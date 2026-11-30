@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261012-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-12",
+    "story": "Honda turns India into a global two-wheeler supply hub",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Strategic Bet / Manufacturing",
+    "hook": "Honda India mein bikes sirf Indians ke liye nahi banana chahta. Honda ka plan hai India ko duniya ke liye motorcycle factory banana. But why India?",
+    "mystery": "Why would Honda choose India—not Japan, China, Thailand or Vietnam—as a key global motorcycle supply hub?",
+    "viral": "Famous brand + India pride + global manufacturing shift + China diversification",
+    "why": "Shows India moving from being only a huge consumer market to becoming a production base for global two-wheeler demand.",
+    "angle": "India's huge domestic volumes can deepen the supplier ecosystem and cost base, which then makes exports more competitive.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Honda bike on Indian road → factory line → India map → export arrows to global markets",
+    "source1": "",
+    "source2": "",
+    "caveats": "Strong India-pride angle, but the reveal can become predictable unless supplier-cost and export economics are made concrete.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "eb64f5e67aeb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.042Z",
+  "sheet": {
+    "id": "IB-20261012-01",
+    "row": 2,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  }
+}

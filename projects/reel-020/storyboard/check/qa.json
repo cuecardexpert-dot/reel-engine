@@ -1,0 +1,35 @@
+{
+  "at": "2026-11-23T02:23:36.120Z",
+  "theme": "bharat",
+  "key": "fc7e60800ee0c554",
+  "startKey": "fc7e60800ee0c554",
+  "errors": [
+    "length 88.4s: \"auto\" means ~55 s (45–62 s, max 65). Cut the weakest supporting facts and side trips, not the story beats",
+    "S02: text cut off by its box — \"E\" at [722,419,892,697]",
+    "S02: text cut off by its box — \"?\" at [809,822,956,1133]",
+    "S04: overlap: text covered by another element (move it to empty space, never on top) — \"100\" under a drawing at [846,896,887,927]",
+    "S10: text too small on a phone (under ~26 px type: sources and labels 28+ px) — \"The plan\" at [121,254,242,284]",
+    "S01: no visual change for 5.2s (keep a beat every 2–5 s: build, swap, zoom, counter)",
+    "S05: no visual change for 7.1s (keep a beat every 2–5 s: build, swap, zoom, counter)",
+    "S10: no visual change for 7.9s (keep a beat every 2–5 s: build, swap, zoom, counter)",
+    "S11: no visual change for 6.5s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "S02: the voice doesn't say the line clearly. Heard \"Finish date non-Y.\" for \"Finish date? None! Why?\". Respell it in \"say\" the way it should sound (e.g. \"Jio B P\", \"B P C L\" → \"BPCL\") and re-run",
+    "S07: the voice doesn't say the line clearly. Heard \"Those records, NHSRCL refused to share them, citing a secrecy pact.\" for \"Those records? N H S R C L refused to share them, citing a secrecy pact.\". Respell it in \"say\" the way it should sound (e.g. \"Jio B P\", \"B P C L\" → \"BPCL\") and re-run",
+    "S10: the voice doesn't say the line clearly. Heard \"and the trains, NHSRC else says made in India BEML trains will run at launch, not Japanese ones.\" for \"And the trains? N H S R C L says made in India B E M L trains will run at launch, not Japanese ones.\". Respell it in \"say\" the way it should sound (e.g. \"Jio B P\", \"B P C L\" → \"BPCL\") and re-run",
+    "S12: the voice doesn't say the line clearly. Heard \"The full line December 20, 29.\" for \"The full line? December 2029.\". Respell it in \"say\" the way it should sound (e.g. \"Jio B P\", \"B P C L\" → \"BPCL\") and re-run",
+    "story.md: add \"Open loop\": the question planted early and answered late, e.g. `\"But that's not the strange part\" · asked S02 → answered S11`",
+    "hook scores 7/10: ask the question out loud (why? / who pays? / how?)",
+    "story.md: write 3 hook options under \"## Hook options\" (H1–H3), score them with node scripts/story-check.mjs --hook \"…\", open with the best (found 0)",
+    "no turn for 21s from 6s: consider a re-hook (\"but…\", a question, a new number)",
+    "S08: frame mostly empty (content fills 28% of the frame height)",
+    "S01: the hook scene holds 5.6 s; keep S01 to 2–4 s and change the picture in S02",
+    "scenes open on a blank frame, filled at 0.15 s vs 70% in: S05 (0% → 63%), S07 (6% → 46%), S13 (12% → 44%). Have the main element on screen from the cut (bars at full height, cards complete, counters at their value) and animate from there",
+    "scenes enter nearly empty, filled at 0.15 s vs 70% in: S03 (16% → 94%), S06 (15% → 60%), S10 (29% → 68%), S11 (21% → 43%). Have the main element on screen from the cut (bars at full height, cards complete, counters at their value) and animate from there"
+  ],
+  "story": [
+    "hook 7/10: \"₹1.08 → ₹2.03 lakh crore. India's bullet train bill nearly doubled.\" (ask the question out loud (why? / who pays? / how?))",
+    "re-hooks: 9 turns · longest gap 21s"
+  ]
+}

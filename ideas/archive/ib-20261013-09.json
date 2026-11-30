@@ -1,0 +1,51 @@
+{
+  "id": "ib-20261013-09",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "Amazon Now: can expansion turn daily shopping into profitable repeat orders?",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 78,
+    "type": "story",
+    "category": "Strategic Bet / Retail",
+    "hook": "Amazon ka quick-commerce share sirf 6.2% hai. Phir bhi itna bada investment plan kyun?",
+    "mystery": "Can Amazon's reported expansion overcome the quick-commerce leaders' local head start?",
+    "viral": "Late entrant versus established leaders; weak move-countermove in current draft.",
+    "why": "Examines Amazon's reach, assortment and repeat-order opportunity.",
+    "angle": "Repeat-shopping habit is an interpretation; needs stronger unit economics evidence.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Reported store expansion, broader assortment and neighbourhood economics.",
+    "source1": "https://press.aboutamazon.com/in/2026/6/amazon-doubles-down-on-expansion-of-amazon-now-plans-to-launch-over-100-urban-fulfillment-centers-offering-4x-more-selection-delivered-in-minutes",
+    "source2": "https://www.reuters.com/business/retail-consumer/amazon-bets-3-billion-indias-fast-delivery-boom-sources-say-2026-09-24/",
+    "caveats": "Current thesis lacks a strong reveal and hard economics; do not script until stronger evidence emerges.; Needs stronger unit-economics evidence before recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c38a8b266c67",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.054Z",
+  "sheet": {
+    "id": "IB-20261013-09",
+    "row": 15,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

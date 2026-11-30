@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261103-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-03",
+    "story": "DeHaat is sacrificing marketplace growth to build its own farm brands—and the transition is making losses worse",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Strategic Bet / Agritech Business Model",
+    "hook": "DeHaat ka FY26 operating revenue nearly 10% girkar ₹2,715 crore ho gaya, losses bhi widen hue. But company intentionally apne in-house farm brands build kar rahi hai. Marketplace ko slow karke own-brand business kyun banana?",
+    "mystery": "Why would a ₹2,700+ crore agritech platform accept lower revenue and wider losses to sell more products under its own brands?",
+    "viral": "Agriculture + ₹2,715cr scale + revenue-down strategic bet + marketplace-to-private-label reveal + margin/control tension",
+    "why": "DeHaat's FY26 operating revenue fell 9.8% to ₹2,715 crore from ₹3,010 crore as it continued shifting from a marketplace-heavy model toward in-house brands; its net loss widened during the transition.",
+    "angle": "Marketplaces can scale quickly but capture only a slice of product economics. Own brands can improve gross margin, pricing power and customer control—but require inventory, working capital, manufacturing/sourcing and brand-building risk.",
+    "numbers": "",
+    "companies": "",
+    "visual": "DeHaat app marketplace → third-party seed/fertiliser bag → margin slice → DeHaat-branded product → bigger margin/control → revenue -9.8% → near-term loss ↑",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a6c567272ca0",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.234Z",
+  "sheet": {
+    "id": "IB-20261103-03",
+    "row": 144,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

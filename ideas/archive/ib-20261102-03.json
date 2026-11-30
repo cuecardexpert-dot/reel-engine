@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261102-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-02",
+    "story": "Tata Motors' EV sales jumped 75% in October—and EVs now make up roughly one in five of its passenger vehicles",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Industry Shift / EV Adoption",
+    "hook": "Tata Motors ne October mein 75,426 passenger vehicles sell kiye. Usme EV sales 16,244—75% YoY jump. Roughly har 5 Tata passenger vehicles mein 1 electric. EV adoption ka bottleneck demand tha—but kya mix ab mainstream threshold cross kar raha hai?",
+    "mystery": "Is India's EV transition finally moving from a niche story to a meaningful share of a mainstream carmaker's monthly sales?",
+    "viral": "Tata familiarity + 75% EV growth + one-in-five visual + festive auto boom + EV-mainstream threshold",
+    "why": "Tata Motors Passenger Vehicles reported October total sales of 75,426, up 23% YoY. EV sales rose 75% to 16,244, implying EVs were about 21.5% of Tata's total passenger-vehicle sales for the month.",
+    "angle": "EV adoption can look very different at company level from the national average. A manufacturer with a broad EV portfolio can reach a meaningful electric mix earlier, shifting its challenges toward capacity, batteries, charging and margin rather than simply consumer awareness.",
+    "numbers": "",
+    "companies": "",
+    "visual": "75,426 Tata cars → 16,244 turn electric → pie chart ~21.5% EV → battery/charging/factory bottlenecks",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e69e9eb51c1e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.222Z",
+  "sheet": {
+    "id": "IB-20261102-03",
+    "row": 139,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 40 words"
+    ]
+  }
+}

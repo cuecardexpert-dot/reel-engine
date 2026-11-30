@@ -1,0 +1,61 @@
+{
+  "id": "ib-20261104-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-04",
+    "story": "Dr Reddy's $40 HIV-prevention generic reaches FDA milestone versus $28,000 US branded price",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "versus",
+    "category": "Strategic Bet / Healthcare",
+    "hook": "US mein HIV prevention shot ka annual branded price $28,000. Indian generic ka target $40. Same molecule, itna difference kaise?",
+    "mystery": "How can the same HIV-prevention molecule have vastly different target prices across markets?",
+    "viral": "Price shock; twice-yearly injection; global access",
+    "why": "Reuters Nov 2: tentative FDA approval for Dr Reddy's generic twice-yearly lenacapavir; licensed 120-country access, not yet general market approval.",
+    "angle": "Voluntary licensing and global health procurement can enable radically different prices; national approvals remain necessary.",
+    "numbers": "",
+    "companies": "",
+    "visual": "$28000 vs $40; injection; licence; 120 countries",
+    "source1": "https://www.reuters.com/legal/litigation/dr-reddys-gets-tentative-us-fda-nod-generic-hiv-prevention-2026-11-02/",
+    "source2": "https://www.drreddys.com/cms/cms/sites/default/files/2024-10/DRL%20Press%20release-%20VL%20with%20Gilead-%20%20final-%20Oct%202nd%2C%202024.pdf",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "4a37640322cf",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.960Z",
+  "sheet": {
+    "id": "IB-20261104-03",
+    "row": 12
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

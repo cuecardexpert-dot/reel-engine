@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261012-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-12",
+    "story": "Supreme Court asks how pharma marketing influences prescriptions",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 91,
+    "type": "explainer",
+    "category": "Regulation / Business Mystery",
+    "hook": "Doctor prescription par ek particular medicine ka naam kyun likhta hai? Supreme Court ek uncomfortable question investigate karwa raha hai—medicine choose karne mein pharma marketing ka kitna influence hai?",
+    "mystery": "How much can pharma marketing influence which medicine appears on a doctor's prescription?",
+    "viral": "Universal healthcare relevance + uncomfortable question + hidden business influence + regulation",
+    "why": "The Supreme Court has asked for a committee to examine pharma-marketing practices and whether stronger regulation is needed.",
+    "angle": "Pharma competition happens not only through molecules and price, but also through distribution and influence over prescribing behaviour.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Prescription pad → branded medicines → pharma sales rep → court gavel",
+    "source1": "",
+    "source2": "",
+    "caveats": "Sensitive topic: must avoid implying improper influence by specific doctors or companies unless directly evidenced.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "40b678299f01",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.048Z",
+  "sheet": {
+    "id": "IB-20261012-05",
+    "row": 6,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 29 words"
+    ]
+  }
+}

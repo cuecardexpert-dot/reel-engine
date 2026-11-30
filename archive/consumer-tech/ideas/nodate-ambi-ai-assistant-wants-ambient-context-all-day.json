@@ -1,0 +1,49 @@
+{
+  "id": "nodate-ambi-ai-assistant-wants-ambient-context-all-day",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Ambi AI assistant wants ambient context all day",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Consumer AI / Privacy",
+    "hook": "AI ko genuinely personal banana hai… toh kya usse aapko poora din sunna padega?",
+    "mystery": "Does a truly useful personal AI need to listen to your life?",
+    "viral": "Privacy fear + future tech + trade-off debate",
+    "why": "Better assistants need more context, but context collection raises privacy and social-consent problems.",
+    "angle": "The next privacy trade-off may be usefulness versus ambient surveillance.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Phone/watch listening → contextual memory → privacy warning",
+    "source1": "TechCrunch",
+    "source2": "Company claims",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "7f1c604de7ca",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

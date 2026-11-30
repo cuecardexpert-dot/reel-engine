@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "India wants cheaper, less mis-sold insurance—and that could mean cutting what distributors earn",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Regulation / Insurance Distribution",
+    "hook": "Aap insurance premium pay karte ho. Lekin us premium ka kitna hissa actually protection ke liye hai—and kitna policy sell karne ki cost? IRDAI ab commissions aur expenses ko tighten karna chahta hai.",
+    "mystery": "Can insurance become cheaper and less aggressively sold without breaking the commission-driven distribution system that sells much of it?",
+    "viral": "Personal finance + hidden commissions + mis-selling fear + cheaper-policy promise + jobs/business-model conflict",
+    "why": "IRDAI is consulting on proposed commission caps and tighter expense limits intended to lower policy costs and curb mis-selling; implementation could be January or April 2027, while distributors warn about business-model and job effects.",
+    "angle": "The regulator is attacking a structural incentive: high distribution economics can expand insurance reach but can also reward selling products customers may not fully understand.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹100 premium → commission slice → agent/bank → customer → mis-selling warning → proposed cap",
+    "source1": "",
+    "source2": "",
+    "caveats": "Proposed rules, not implemented; comments due Oct 25 per Reuters.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d0bd6a4d1ce0",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.087Z",
+  "sheet": {
+    "id": "IB-20261017-03",
+    "row": 39,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261103-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-03",
+    "story": "FOLLOW-UP: India can localise rare-earth magnets—or redesign the motor so it needs no permanent magnet at all",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "story",
+    "category": "Strategic Bet / Critical Materials",
+    "hook": "India rare-earth magnets ko localise karne ke liye factories build kar raha hai. Ek Haryana startup Vimag Labs opposite bet laga raha hai: motor hi aisa banao jisme permanent rare-earth magnet ki zaroorat na ho. Supply-chain problem ko manufacture karna better hai—or design se eliminate karna?",
+    "mystery": "If rare-earth magnets are a strategic bottleneck for EVs and defence, is the better solution to manufacture the magnet in India—or engineer the magnet out of the motor?",
+    "viral": "EV + China/rare-earth dependence + engineering workaround + magnet-free motor + Make-in-India follow-up",
+    "why": "Vimag Labs is scaling commercial production of its patented rare-earth-free Virtual Magnet Synchronous Motor from its Haryana facility, targeting EV, industrial, commercial-vehicle, defence and aerospace applications and ₹100 crore FY28 revenue.",
+    "angle": "Supply-chain resilience can come from two directions: localise a scarce component or redesign the product so the scarce component disappears. Engineering substitution can sometimes be more powerful than import substitution.",
+    "numbers": "",
+    "companies": "",
+    "visual": "EV motor → rare-earth magnet highlighted → China/import arrow → magnet crossed out → Vimag motor → Haryana factory → EV/defence/aerospace",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "72f3d2d1d997",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.236Z",
+  "sheet": {
+    "id": "IB-20261103-04",
+    "row": 145,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 46 words"
+    ]
+  }
+}

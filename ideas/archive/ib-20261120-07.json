@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261120-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "Moglix records ₹6,129 crore FY26 revenue but ₹160 crore loss as industrial procurement costs absorb sales",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 90,
+    "type": "explainer",
+    "category": "Business Model / B2B Commerce",
+    "hook": "Moglix ne FY26 mein ₹6,129 crore sales ki, phir bhi ₹160 crore loss; factories ko supply karna itna tough kyun?",
+    "mystery": "Why does a large industrial-supply marketplace struggle to turn huge sales into profits?",
+    "viral": "Huge revenue versus loss + invisible B2B economy",
+    "why": "Manufacturers rely on efficient procurement and supply chains even when end customers never see the intermediary.",
+    "angle": "Product procurement consumes most revenue and high sales volume alone cannot create healthy margins.",
+    "numbers": "₹6,129 crore operating revenue (FY26); ₹160 crore net loss (FY26); ₹5,643 crore procurement cost (FY26); ₹1.03 spending per ₹1 operating revenue (FY26)",
+    "companies": "Moglix",
+    "visual": "₹100 revenue waterfall showing procurement and operating costs",
+    "source1": "https://entrackr.com/fintrackr/moglix-posts-rs-6129-cr-revenue-and-rs-160-cr-loss-in-fy26-12818948",
+    "source2": "",
+    "caveats": "FY26 filings reviewed by Entrackr; reported IPO plans remain prospective.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T02:55:07.752Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261120-07",
+    "row": 227,
+    "missing": true
+  },
+  "hash": "5798766db05b",
+  "importedAt": "2026-11-20T02:55:07.752Z",
+  "updatedAt": "2026-11-22T11:43:20.330Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

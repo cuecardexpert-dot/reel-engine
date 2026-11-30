@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261018-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-18",
+    "story": "India is putting onions on special trains because one vegetable can become an inflation problem",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Inflation",
+    "hook": "Onion price badhta hai toh government sirf statement nahi deti—onions ko special train se move karti hai. Tripura mein Kanda Express around 440 tonnes buffer onions le kar pahunchi. Ek vegetable ke liye dedicated train kyun?",
+    "mystery": "Why does the government need a dedicated rail supply chain to move onions—and why can one vegetable become politically and economically important enough to justify it?",
+    "viral": "Kitchen-budget relatability + special train visual + onion politics + inflation + hidden buffer-stock logistics",
+    "why": "The Department of Consumer Affairs moved about 440 tonnes of buffer-stock onions by rail to Tripura ahead of the festive season to improve availability and moderate prices; September onion inflation was above 100% YoY under CPI data.",
+    "angle": "Food inflation is partly a logistics problem: buffer stocks only stabilise prices if government can move perishable supply quickly from producing regions to shortage markets before local prices spike.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹ onion price chart → government buffer warehouse → Kanda Express train → 440 tonnes → Agartala market → price tag",
+    "source1": "",
+    "source2": "",
+    "caveats": "The 440-tonne shipment is Tripura-specific; do not imply one train can materially reset national onion inflation.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "218fea6184d1",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.112Z",
+  "sheet": {
+    "id": "IB-20261018-05",
+    "row": 57,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

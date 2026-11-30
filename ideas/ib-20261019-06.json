@@ -1,0 +1,61 @@
+{
+  "id": "ib-20261019-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-19",
+    "story": "Punjab consumer panel finds PIN alone insufficient proof of authorisation after 11 disputed UPI transfers",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 91,
+    "type": "story",
+    "category": "Regulation / Consumer Payments",
+    "hook": "11 UPI transactions mein correct PIN tha. Phir bank ko customer ko refund kyun dena pada?",
+    "mystery": "If a fraudulent UPI payment used the correct MPIN, does that automatically mean the customer was negligent and must bear the loss?",
+    "viral": "UPI universality + fraud fear + ₹82,495 refund + bank-vs-customer tension + practical reporting lesson",
+    "why": "Punjab State Consumer Commission upheld a refund/compensation order totalling ₹82,495 after 11 unauthorised UPI transactions; it held that MPIN authentication alone did not establish customer negligence where the bank lacked concrete evidence and the customer reported promptly.",
+    "angle": "Digital-payment security is not only an authentication question; liability also depends on evidence, reporting speed and RBI's zero/limited-liability framework for unauthorised electronic transactions.",
+    "numbers": "11 disputed UPI transactions (2019); ₹72,495 disputed debit (Jun 2019); ₹82,495 refund and compensation reported (Oct 2026)",
+    "companies": "Punjab State Consumer Disputes Redressal Commission, Bank of India",
+    "visual": "UPI PIN screen → 11 transactions → ₹72,495 disappears → complaint clock → bank argument → consumer commission refund order",
+    "source1": "https://indianexpress.com/article/legal-news/11-unauthorised-upi-transactions-bank-punjab-man-wins-rs-82000-10925605/",
+    "source2": "",
+    "caveats": "Case-specific consumer ruling: PIN authentication alone did not establish customer negligence; prompt reporting and factual evidence matter. Do not claim every disputed UPI transaction must be refunded.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c680b2a12e25",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.952Z",
+  "sheet": {
+    "id": "IB-20261019-06",
+    "row": 8
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "story",
+        "score",
+        "hook",
+        "numbers",
+        "companies",
+        "source1",
+        "caveats"
+      ]
+    }
+  ]
+}

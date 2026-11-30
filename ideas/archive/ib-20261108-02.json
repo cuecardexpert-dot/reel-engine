@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261108-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-08",
+    "story": "Angel One overtakes Zerodha in active clients while Groww pulls further ahead",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Wars / Retail Broking",
+    "hook": "Zerodha ne discount broking popular ki. Ab Angel One ne active clients mein usse overtake kar diya—and Groww dono se almost double hai. Brokerage war mein actual winner kaun?",
+    "mystery": "How did Angel One overtake Zerodha when Zerodha built the discount-broking category—and does active client count mean it is winning?",
+    "viral": "Iconic founder rivalry + leaderboard reversal + deceptive metric",
+    "why": "October NSE active clients: Groww ~1.37cr, Angel One 69.98 lakh, Zerodha 67.59 lakh; rankings relevant to retail investors.",
+    "angle": "Active users are not the same as client assets, revenue or profitability; acquisition vs monetisation is the real battle.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Three app logos → rank flip → client counts → AUM and revenue question marks",
+    "source1": "https://entrackr.com/news/angel-one-overtakes-zerodha-to-become-second-largest-broker-groww-adds-over-3-lakh-clients-in-october-12788879",
+    "source2": "https://www.business-standard.com/amp/companies/news/angel-one-overtakes-zerodha-to-become-2nd-largest-broker-by-active-clients-126110601754_1.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "297a0a1d9ea0",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.264Z",
+  "sheet": {
+    "id": "IB-20261108-02",
+    "row": 168,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 29 words"
+    ]
+  }
+}

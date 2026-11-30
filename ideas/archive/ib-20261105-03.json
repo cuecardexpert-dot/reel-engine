@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261105-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-05",
+    "story": "IDBI Bank sale faces protests after years of public recapitalisation",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Business Mystery / Banking Privatisation",
+    "hook": "IDBI Bank ko rescue karne mein public money laga. Ab 60.72% stake Fairfax ko $5.5 billion deal mein ja sakta hai—and employees oppose kar rahe hain. Bank recover hone ke baad sell kyun?",
+    "mystery": "When taxpayers helped repair a troubled bank, who should benefit when control is sold?",
+    "viral": "Public money + valuation debate + conflict + ownership stakes",
+    "why": "Sale could be a major foreign investment in Indian banking; employee groups dispute valuation and privatisation.",
+    "angle": "Bank turnaround can make an exit possible, but valuation and governance remain contested; undervaluation allegations are unproven.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Bank rescue → recapitalisation → sale price → protest → ownership change",
+    "source1": "https://www.reuters.com/world/india/fairfaxs-55-billion-deal-indias-idbi-bank-faces-employee-political-opposition-2026-11-03/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "bb0f871a0a82",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.245Z",
+  "sheet": {
+    "id": "IB-20261105-03",
+    "row": 154,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

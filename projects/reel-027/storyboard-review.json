@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-23T05:30:40.507Z",
+  "bundle": "bundle-f80e715ee968",
+  "overall": 6.5,
+  "verdict": "fix",
+  "scores": {
+    "hook": 7,
+    "story": 7,
+    "visuals": 6,
+    "pacing": 6,
+    "clarity": 6,
+    "polish": 7
+  },
+  "notes": {
+    "hook": "Frame 0 shows 75% vs 162.5%, the stake (your whisky) and a question. But the 0–4 s frame is dense, repeats itself, and the lower third is empty.",
+    "story": "Clear 'why pay more' loop, answered by the 'preparation' twist at about 0:40. No real person or place early on. The ending has no date and says nothing about the viewer's own price.",
+    "visuals": "Real proof (Reuters headline, PTI quote, CIABC letter) and two photos. Several cards fill only the top half: 0:31–0:36, 0:37, 0:49–0:54.",
+    "pacing": "The hook frame holds about 4 s without a change. 0:31–0:36 and 0:49–0:54 are near-static holds. The middle section moves well.",
+    "clarity": "75% is duty only and 162.5% is duty + tax, so the main comparison isn't like-for-like. 'More than before the deal' compares 162.5% with tax against 150% without tax, which looks shaky.",
+    "polish": "Consistent newsprint style, and captions stay in the safe zone. Source lines at 0:19 and 0:46 are tiny, and the faint 162.5 behind the number at 0:31 adds clutter."
+  },
+  "fixes": [
+    {
+      "where": "S01 / 0:00–0:04",
+      "problem": "One frame holds about 4 s. The BOTTLE/BULK bars repeat the two boxes, and the band above the captions is empty. The labels also mix 'duty' with 'duty + tax'.",
+      "fix": "Drop the bars and use VersusSplit full-frame, with each side labelled 'duty + tax' if a like-for-like figure exists (or add a small note). Swap in the 'MORE THAN 2×' stamp and a new picture by 2 s."
+    },
+    {
+      "where": "S08 / 0:31–0:36",
+      "problem": "A 6 s HeroNumber with the bottom half empty. '162.5% vs 150%' mixes duty + tax with duty only.",
+      "fix": "Split it into two beats: BarChart of 150% before / 75% deal / 162.5% to release, then a ProcessFlow of '75% paid now → rest on bank guarantee'. Label the 150% bar 'duty only'."
+    },
+    {
+      "where": "S12–S13 / 0:49–0:57",
+      "problem": "The timeline fills only the top half and the 'Next' row has no date. The ending repeats the point and doesn't give the viewer a stake.",
+      "fix": "Add a third row, 'Ruling expected late Nov–Dec 2026', and make the cards bigger. Change S13 to: 'Watch December's ruling: your Blenders Pride price rides on it.'"
+    },
+    {
+      "where": "S09 / 0:37–0:39",
+      "problem": "The three-step list fills about 45% of the frame and the lower band is blank. No real artefact.",
+      "fix": "Use HeadlineZoom on the DRI memo wording, 'incorrectly claiming', or put a bulk-tanker PhotoStage beside steps 1–2 so the frame is filled."
+    }
+  ],
+  "integrity": [],
+  "oneLine": "Strong topic, and the proof cards are real. Fix the like-for-like duty comparison, the half-empty holds at 0:00, 0:31 and 0:49, and the undated ending before rendering.",
+  "costUsd": 0.2876068
+}

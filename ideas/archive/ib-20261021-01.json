@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "FOLLOW-UP: India's ethanol shift from sugar to maize is now colliding with chicken and egg economics",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "story",
+    "category": "Business Mystery / Food vs Fuel",
+    "hook": "India ne sugar ko ethanol se protect kiya. Problem solve? Not really. Ab ethanol ka pressure maize par shift ho raha hai—and maize poultry feed ka core ingredient hai. Toh petrol mein ethanol badhane ka effect chicken aur eggs tak kaise pahunch sakta hai?",
+    "mystery": "India stopped diverting sugar to ethanol and shifted more pressure toward grains—but what happens when the same maize is also the main feed for chickens?",
+    "viral": "Petrol + eggs/chicken + drought + food-vs-fuel conflict + policy domino effect + household wallet",
+    "why": "After sugar-based feedstocks were excluded from the 2026-27 ethanol tender, grain-based ethanol must carry more of the blending load. Industry estimates say the tender still leaves a roughly 6 billion-litre gap; filling that entirely from maize would require about 16 million tonnes, while poultry depends heavily on maize for feed and drought threatens supply.",
+    "angle": "Solving one food-vs-fuel conflict can create another: shifting ethanol away from sugar protects sugar availability but can intensify competition for maize among fuel, poultry, dairy and starch users, potentially transmitting energy policy into food prices.",
+    "numbers": "",
+    "companies": "",
+    "visual": "E20 petrol pump → sugar crossed out → maize pile → ethanol plant vs chicken farm tug-of-war → egg/chicken price tag",
+    "source1": "",
+    "source2": "",
+    "caveats": "FOLLOW-UP to Oct 19 E20 zero-sugar-diversion story. Material new development is the downstream maize shortage/competition consequence. Do not claim maize alone will fill the entire 6bn-litre gap.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "343060b87f28",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.131Z",
+  "sheet": {
+    "id": "IB-20261021-01",
+    "row": 72,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 44 words"
+    ]
+  }
+}

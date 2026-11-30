@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "IRDAI is exploring loans to stop people surrendering insurance policies just to pay premiums",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Insurance",
+    "hook": "Insurance policy years tak pay karo. Phir temporary cash problem aaye—and premium bharne ke liye policy hi surrender karni pade. IRDAI ab isi trap ko financing se solve karne ka idea explore kar raha hai.",
+    "mystery": "Why do people sometimes give up an insurance policy precisely when a temporary cash shortage makes protection more valuable?",
+    "viral": "Household money stress + insurance pain point + paradox + EMI familiarity + practical consumer value",
+    "why": "IRDAI chairman Ajay Seth said the regulator is exploring premium financing and lending against policy surrender value, including possible financing for health-insurance premiums; these are exploratory use cases, not final rules.",
+    "angle": "Insurance could move from an annual lump-sum purchase toward a financing problem, creating a new layer between insurers, lenders and policyholders while reducing lapses or premature surrender.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Annual premium due → cash crunch → surrender button → loan/EMI bridge → policy continues",
+    "source1": "",
+    "source2": "",
+    "caveats": "Exploratory concept; do not imply IRDAI has launched a consumer loan scheme.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "09b875743e2e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.085Z",
+  "sheet": {
+    "id": "IB-20261017-02",
+    "row": 38,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

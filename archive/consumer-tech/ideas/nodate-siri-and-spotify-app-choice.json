@@ -1,0 +1,49 @@
+{
+  "id": "nodate-siri-and-spotify-app-choice",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Siri and Spotify app choice",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Audio / Platform Competition",
+    "hook": "Siri ko Spotify bolne par Apple Music kyun yaad aata hai?",
+    "mystery": "Who gets to choose which music service a voice assistant uses?",
+    "viral": "Apple + choice + lock-in",
+    "why": "Voice assistants can steer app usage",
+    "angle": "Defaults shape ecosystem power",
+    "numbers": "",
+    "companies": "",
+    "visual": "Voice command → app choice",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "cbea5beb7785",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

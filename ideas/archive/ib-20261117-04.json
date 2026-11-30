@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261117-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "Fractal evaluates 800 AI startups and talks to 20–25 acquisition targets to buy specialized talent and frontier-model access",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Strategic Bet / Enterprise AI",
+    "hook": "Fractal ne 800 AI startups evaluate kiye aur ab 20–25 se baat kar rahi hai. AI company ko itni startups kharidne ki zaroorat kyun?",
+    "mystery": "Why would an established AI company buy startups instead of simply building more AI itself?",
+    "viral": "800-to-25 selection funnel; build-versus-buy strategic reveal",
+    "why": "Indian AI founders and IT professionals face a changing acquisition and capability market",
+    "angle": "M&A buys engineering teams, vertical workflows and frontier lab relationships—not just code",
+    "numbers": "",
+    "companies": "",
+    "visual": "800-to-25 acquisition funnel, talent/IP/cloud access triangle",
+    "source1": "https://www.reuters.com/world/india/indias-fractal-talks-with-up-25-ai-startups-acquisitions-ceo-says-2026-11-16/",
+    "source2": "https://economictimes.indiatimes.com/tech/artificial-intelligence/fractal-in-talks-with-up-to-25-ai-startups-for-acquisitions-ceo-says/articleshow/135886057.cms",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "76a1b6cba58a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.305Z",
+  "sheet": {
+    "id": "IB-20261117-04",
+    "row": 205,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 24 words"
+    ]
+  }
+}

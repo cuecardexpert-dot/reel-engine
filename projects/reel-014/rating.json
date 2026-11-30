@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 2,
+      "at": "2026-11-20T15:31:39.748Z",
+      "file": "projects/reel-014/renders/v2-terminal.mp4",
+      "overall": 5.1,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 4,
+        "story": 5,
+        "visuals": 6,
+        "pacing": 5,
+        "clarity": 6,
+        "polish": 5
+      },
+      "notes": {
+        "hook": "Frame 1 is a faded, generic Zoom browser mockup. There is no number, no Indian stake and no question. The '178 organisations' shock only lands at 0:13.",
+        "story": "The supply-chain mechanism is clear, but there is no Indian stake until 1:13. The 'Apple fixed it in 2025' and 'not every visitor hacked' beats deflate the tension instead of escalating it.",
+        "visuals": "Real BleepingComputer and Reuters headlines plus the poisoned-supplier diagram carry real information. But most frames fill only the top 40%, and 0:25 and 1:16 are almost empty.",
+        "pacing": "The same headline card holds from 0:07 to 0:14, Reuters from 0:49 to 0:57, and the ≠ card from 1:04 to 1:09. At 91 s it runs over length with no A-roll or punch-ins to break it up.",
+        "clarity": "A non-technical viewer can follow 'third-party script'. 'Ek supplier poison... delivery truck' is a garbled metaphor. Sources are shown, though the Scott Helme scan credit is tiny.",
+        "polish": "At 0:13, '178 ORGS' collides with 'SCOTT HELME'S SCAN'. Captions are choppy fragments ('the sites of', 'So how did'). The 'FIXED IN' text is half-drawn at 0:52."
+      },
+      "best": [
+        "Real BleepingComputer/Reuters headlines with the key words highlighted act as proof",
+        "The Optimizely → Zoom/BBC/CNN/Fox/KLM '+172 more' diagram (0:34) makes the supply-chain idea instantly visible"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:03",
+          "problem": "The hook is a faded browser with Zoom/BBC. There is no number, no Indian stake and no question, so nobody stops scrolling.",
+          "fix": "Open on the 178-site wall plus your own checkout page: '178 sites infected — your card typed on BBC/Zoom went where?' Have the voice say 178 in the first 2 s, with the visual already moving at frame 1."
+        },
+        {
+          "where": "S09–S12 / 0:49–1:16",
+          "problem": "The Indian stake (OTP) only arrives at 1:13. The Apple-fixed and not-everyone-hacked beats kill momentum in the back half.",
+          "fix": "Move the Indian angle (Indians use these sites, card/crypto, OTP as the wall, crypto has no OTP) into the first 15 s as the open loop. Compress S09 and S11 into one 4 s caveat and cut to ~70 s."
+        },
+        {
+          "where": "S02 0:07–0:14, S09 0:49–0:57, S11 1:04–1:09, 0:25, 1:16",
+          "problem": "Cards hold 5–8 s with the bottom half of the frame empty, and two near-blank frames between scenes.",
+          "fix": "Scale the cards to fill 70% of the frame. Add a punch-in or a second beat every 3 s (zoom into a highlighted word, then the 178 counter). Make sure no transition shows an empty frame. Fix the 178 ORGS/Scott Helme overlap at 0:13."
+        }
+      ],
+      "oneLine": "Smart explainer with real receipts, but it opens on a dead browser mockup and only remembers India at the 73-second mark.",
+      "costUsd": 0.24325800000000003,
+      "frames": "projects/reel-014/review/v2/frames.jpg"
+    }
+  ]
+}

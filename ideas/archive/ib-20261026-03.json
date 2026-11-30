@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261026-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-26",
+    "story": "RBI built a Tier-IV data-centre complex because India's money increasingly depends on computers never going down",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Business Mystery / Financial Infrastructure",
+    "hook": "UPI payment 2 seconds mein ho jata hai. But behind that screen, India's financial system depends on physical data centres that cannot simply go down. RBI ne Bhubaneswar mein Tier-IV complex kyun build kiya—and 'Tier IV' actually protects what?",
+    "mystery": "UPI and digital banking feel instant and invisible—so what physical infrastructure has to stay alive underneath India's financial system for money to keep moving?",
+    "viral": "UPI/digital-money universality + hidden physical infrastructure + central bank + cyber risk + Tier-IV reveal",
+    "why": "RBI's new ₹169 crore Bhubaneswar data centre and Cybersecurity Training Institute was inaugurated Oct 25. The 18.55-acre complex includes four data centres for mission-critical payment and settlement systems and carries Uptime Institute Tier IV certification.",
+    "angle": "Digital finance is still a physical-infrastructure business: resilient power, cooling, networking, redundancy and disaster recovery are prerequisites for 'instant' money. As payments digitise, data-centre failure becomes financial-system risk.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Phone payment → zoom underground to data centre → four facilities → redundant power/cooling paths → Tier IV badge → payment keeps moving during failure",
+    "source1": "",
+    "source2": "",
+    "caveats": "Do not imply UPI itself runs directly from this facility; official descriptions say it hosts RBI mission-critical payment and settlement systems and other initiatives.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "be913c677d13",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.172Z",
+  "sheet": {
+    "id": "IB-20261026-03",
+    "row": 103,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 39 words"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ib-20261122-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "FRND earns ₹367 crore FY26 revenue and ₹19.27 crore profit through paid voice-chat experiences",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 96,
+    "type": "story",
+    "category": "Business Model / Social Apps",
+    "hook": "FRND ne FY26 mein ₹367 crore kamaye; log voice chat ke virtual coins kyun kharidte hain?",
+    "mystery": "Why are users paying for voice conversations when messaging apps are free?",
+    "viral": "Free-versus-paid social contradiction",
+    "why": "A paid social experience targeting smaller Indian towns challenges ad-supported app economics.",
+    "angle": "Virtual coins and creator participation can monetise engagement directly while requiring moderation and creator payouts.",
+    "numbers": "₹367 crore revenue (FY26); ₹19.27 crore net profit (FY26); ₹136 crore creator payouts (FY26); ₹153 crore advertising (FY26)",
+    "companies": "FRND",
+    "visual": "Free chat app versus virtual coin wallet and creator payout flow",
+    "source1": "https://entrackr.com/news/frnd-posts-rs-367-cr-revenue-in-fy26-profit-jumps-10x-12814582",
+    "source2": "",
+    "caveats": "Company-reported financial results; user and engagement metrics are company claims, not independently audited.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T04:35:06.031Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-02",
+    "row": 34
+  },
+  "hash": "b876514fb065",
+  "importedAt": "2026-11-22T04:35:06.031Z",
+  "updatedAt": "2026-11-22T11:43:20.001Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

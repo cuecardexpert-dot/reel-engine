@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "America wants Reliance's Jamnagar refinery to process more Venezuelan oil",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Strategic Bet / Energy Geopolitics",
+    "hook": "US Secretary of State India aakar Reliance se ek unusual request discuss kar raha hai: more Venezuelan crude refine karo. Question hai—Venezuela ka oil, America ki diplomacy aur Jamnagar ki refinery ek story mein kaise aa gaye?",
+    "mystery": "Why is the US Secretary of State discussing Venezuelan crude with an Indian private company—and what makes Reliance's refinery strategically valuable to countries far beyond India?",
+    "viral": "Reliance familiarity + US/Venezuela geopolitics + world's largest refining complex + hidden industrial capability + oil-price stakes",
+    "why": "US Secretary of State Marco Rubio said Washington is discussing with Reliance Industries the refining of more Venezuelan crude and potentially greater involvement around Venezuelan oil, as countries seek alternative energy supplies. Reliance's Jamnagar complex can process difficult heavy crude grades.",
+    "angle": "India's refining capability is geopolitical infrastructure: sophisticated refineries can arbitrage difficult crude grades and make India valuable not just as an oil buyer, but as a processor in global energy re-routing.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Venezuela oil field → heavy crude tanker → Jamnagar refinery → fuels/export arrows → US-India diplomacy",
+    "source1": "",
+    "source2": "",
+    "caveats": "Talks/encouragement, not a completed new supply or production deal. Keep separate from prior consumer diesel-price-shield story.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "b2d40cdebffb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.134Z",
+  "sheet": {
+    "id": "IB-20261021-04",
+    "row": 75,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261101-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-01",
+    "story": "Starbucks India wants 1,000 stores even though its ₹1,367 crore business still loses money",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Premium Retail",
+    "hook": "Starbucks India ka FY26 revenue ₹1,367 crore hai, loss abhi bhi ₹99 crore. Phir target? Around 1,000 stores by 2028. Agar existing network profit mein nahi hai, more stores kholna solution kaise ho sakta hai?",
+    "mystery": "Why accelerate toward 1,000 stores when the existing India coffee business still reported a ₹99 crore annual loss?",
+    "viral": "Starbucks familiarity + premium coffee + 1,000-store ambition + loss-vs-expansion contradiction + India consumption",
+    "why": "Tata Starbucks FY26 operating revenue grew 7% to ₹1,367 crore and net loss narrowed 27% to ₹99 crore; the JV has stated an ambition to reach around 1,000 stores by 2028.",
+    "angle": "Retail chains can accept near-term losses while building density, brand habit and operating leverage—but expansion only works if mature stores eventually generate enough contribution to cover rent, labour and overhead.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹400 coffee → India map of stores → ₹1,367cr revenue → ₹99cr loss → 1,000-store target → mature-store economics question",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "bf4a98681f82",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.212Z",
+  "sheet": {
+    "id": "IB-20261101-02",
+    "row": 133,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

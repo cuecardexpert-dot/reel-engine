@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261028-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-28",
+    "story": "Tata Consumer is quietly becoming less of a tea-and-salt company",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Industry Shift / Consumer Brands",
+    "hook": "Tata Consumer sunte hi chai aur salt yaad aata hai. But latest quarter mein company's 'growth businesses' 40% grow hue and now 38% of India business hain. Kya Tata Consumer quietly apni identity change kar raha hai?",
+    "mystery": "If Tata Consumer is still thought of as tea and salt, why do its newer growth businesses already account for 38% of its India business?",
+    "viral": "Tata brand + familiar tea/salt starting point + 38% identity shift + Tata Sampann 57% growth + portfolio transformation",
+    "why": "Tata Consumer Q2 revenue rose 14% and profit 16%. Its growth businesses grew 40% and reached 38% of India business; Tata Sampann revenue rose 57% and ready-to-drink grew 47%, while India tea volumes were flat.",
+    "angle": "Large FMCG companies can reinvent themselves by using legacy distribution and brand trust to scale newer categories. The moat may shift from owning one famous category to owning shelf space and distribution across many food-and-beverage occasions.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Tea + salt → split screen → Tata Sampann/RTD/new launches → 38% growth-business pie → distribution shelf expands",
+    "source1": "",
+    "source2": "",
+    "caveats": "Growth-business definition is company-specific; tea remains important. Keep the story as portfolio transformation, not abandonment of tea/salt.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "321632128a23",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.189Z",
+  "sheet": {
+    "id": "IB-20261028-04",
+    "row": 115,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

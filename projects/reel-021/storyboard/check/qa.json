@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-21T17:17:41.209Z",
+  "theme": "newsprint",
+  "errors": [],
+  "warnings": [
+    "length 90.9s: \"auto\" means ~60 s (45–65 s). Cut the weakest supporting facts, not the story beats",
+    "no turn for 16s from 62s: consider a re-hook (\"but…\", a question, a new number)",
+    "S03: frame mostly empty (content fills 32% of the frame height)",
+    "scenes enter nearly empty, filled at 0.15 s vs 70% in: S09 (6% → 55%), S11 (0% → 80%), S13 (30% → 71%), S15 (23% → 55%). Have the main element on screen from the cut (bars at full height, cards complete, counters at their value) and animate from there"
+  ],
+  "story": [
+    "hook 8/10: \"Cut prices, and Airtel earns less from 26 crore customers. Don't cut, and each one has a r\" (open a question or contradiction (why? / but / gone / doubled))",
+    "hook options: H1 8 · H2 5 · H3 5",
+    "re-hooks: 8 turns · longest gap 16s"
+  ]
+}

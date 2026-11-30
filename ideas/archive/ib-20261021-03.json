@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "Grocery is about to overtake smartphones as India's second-largest online shopping category",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Industry Shift / E-commerce Consumer Behaviour",
+    "hook": "Indian e-commerce ka symbol years tak smartphone sale tha. Ab Redseer ka projection hai grocery online sales mein mobiles ko overtake karke second-largest category ban sakti hai. India online shopping ka habit fundamentally change ho gaya?",
+    "mystery": "How did Indian e-commerce move from a place for occasional big-ticket phone purchases to a place where everyday groceries can become a bigger category than mobiles?",
+    "viral": "Amazon/Flipkart/Blinkit relatability + grocery-vs-phone reversal + $90B market + habit shift + quick-commerce engine",
+    "why": "Redseer projects India's online retail market above $90 billion in 2026, up 22-24%. Grocery is forecast to grow 50-53% and rise from 16% to 19% of GMV, overtaking mobiles, whose share is projected to fall from about 19% to 16% as price increases suppress volumes.",
+    "angle": "E-commerce is shifting from episodic high-ticket shopping toward high-frequency household consumption. That changes logistics, advertising, loyalty and unit economics because groceries create many more customer touchpoints than phone upgrades.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old e-commerce: smartphone sale banner → new e-commerce: milk/grocery basket → 16%→19% grocery vs 19%→16% mobile → $90B counter",
+    "source1": "",
+    "source2": "",
+    "caveats": "Distinct from Oct 20 smartphone-shipment story: this is a structural category-mix shift in e-commerce, not handset replacement cycles. Forecasts are Redseer estimates.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1f111510c4d0",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.133Z",
+  "sheet": {
+    "id": "IB-20261021-03",
+    "row": 74,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

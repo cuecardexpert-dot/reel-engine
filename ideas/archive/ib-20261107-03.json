@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261107-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-07",
+    "story": "Government doubles rice releases while asking traders to disclose stock every Friday",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Food Inflation",
+    "hook": "India mein chawal ka price pressure badh raha hai. Government ne open-market rice sale target double kar diya—aur traders ko har Friday stock disclose karna hoga. Rice price ka control warehouse ke andar kaise hota hai?",
+    "mystery": "Why does the government need to release more rice and monitor private warehouses to contain prices?",
+    "viral": "Household staple + stockpiles + surprising policy lever",
+    "why": "Rice inflation directly affects household budgets and food businesses.",
+    "angle": "Buffer-stock releases and transparency can influence supply expectations, but harvest outcomes still matter.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Rice bowl → government warehouse → 25 to 50 lakh tonnes → Friday reporting",
+    "source1": "https://ddindia.co.in/2026/11/government-doubles-omss-rice-sale-target-to-50-lmt-for-2026-27-25-lmt-already-sold-through-e-auctions/",
+    "source2": "https://www.reuters.com/world/india/india-doubles-rice-sale-target-price-concerns-loom-2026-11-06/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "34c4d3cd3d22",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.258Z",
+  "sheet": {
+    "id": "IB-20261107-03",
+    "row": 164,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

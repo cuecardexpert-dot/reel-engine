@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261020-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-20",
+    "story": "FOLLOW-UP: India drops a plan to force coal imports because imported coal became too expensive",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Energy Security",
+    "hook": "Coal stocks tight hain. Power demand high hai. Obvious solution: coal import karo. India ne exactly wahi plan shelve kar diya—because global coal price aur weak rupee ne imported coal ko too expensive bana diya. Ab electricity security ka backup kya hai?",
+    "mystery": "India needs coal plants running hard because stocks are tight—so why did it abandon the obvious fix of importing more coal?",
+    "viral": "Electricity relatability + obvious-solution reversal + weak-rupee link + rail logistics + energy-security tension",
+    "why": "India decided not to proceed with a proposed coal-import mandate for power plants as global coal prices and currency weakness made imports costly; instead Coal India has been asked to raise domestic output and railways to improve coal movement.",
+    "angle": "Energy security is constrained by price and logistics, not just physical availability: an import backup can become economically unusable, shifting pressure to domestic mining and railway capacity.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Low coal-stock gauge → import ship crossed out → expensive coal + weak ₹ → Coal India mine → railway wagons → power plant",
+    "source1": "",
+    "source2": "",
+    "caveats": "FOLLOW-UP to Oct 14 solar-curtailment/coal-capacity story. Material new development is a near-term coal-supply response: proposed import mandate shelved and domestic production/rail logistics substituted.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1301d9a8b489",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.125Z",
+  "sheet": {
+    "id": "IB-20261020-04",
+    "row": 68,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 42 words"
+    ]
+  }
+}

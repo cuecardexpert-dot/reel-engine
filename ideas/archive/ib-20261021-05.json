@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "Festive India bought 20% more clothes and appliances—but expensive gadgets missed the party",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Spending",
+    "hook": "Same festive season. Same Indian consumer. Clothes, footwear aur appliances ki sales value 20%+ grow hui—ACs 50%+—but smartphones aur TVs struggle kar rahe hain. Consumer spending strong hai ya weak? Answer category ke andar chhupa hai.",
+    "mystery": "If festive consumer demand is strong, why are apparel and appliances booming while smartphones and TVs struggle?",
+    "viral": "Festive relatability + 20%/50% numbers + strong-vs-weak contradiction + EMI/financing + gadget inflation",
+    "why": "Industry estimates reported by ET show apparel, footwear, refrigerators, ACs and washing machines grew more than 20% in value during Navratri-Dussehra; AC sales rose more than 50%, while smartphones and televisions were pressured by rising memory-component prices. Financing helped support appliance purchases.",
+    "angle": "Headline consumption growth can hide category polarisation: financing and perceived utility can sustain expensive appliance purchases while component-driven gadget inflation causes consumers to postpone upgrades.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Festive shopping bags → AC +50% → apparel/appliances +20% → smartphone/TV price tags ↑ → EMI card → split consumer basket",
+    "source1": "",
+    "source2": "",
+    "caveats": "Sales growth cited is primarily value growth; unit growth was more modest. Related to smartphone weakness but thesis is broader festive spending polarisation across categories.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "49006e746b74",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.135Z",
+  "sheet": {
+    "id": "IB-20261021-05",
+    "row": 76,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261015-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-15",
+    "story": "India's EV and defence ambitions depend on a tiny magnet supply chain it is trying to build at home",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 80,
+    "type": "story",
+    "category": "Strategic Bet / Critical Materials",
+    "hook": "EV India mein banao. Wind turbine India mein banao. Defence equipment India mein banao. Lekin ek chhota sa magnet imported ho… toh self-reliance kitni real hai?",
+    "mystery": "India can assemble EVs, wind turbines and defence systems—but what if one small imported magnet can still bottleneck all three?",
+    "viral": "Hidden component + EV relevance + import-dependency tension + ₹1,250cr factory + defence/renewables stakes",
+    "why": "Nexon Geochem says it will set up a ₹1,250 crore Andhra Pradesh facility for sintered NdFeB permanent magnets used in EVs, wind turbines, automation and defence.",
+    "angle": "Manufacturing sovereignty is often determined several layers below the final product: controlling materials, alloys and magnets can matter as much as final assembly.",
+    "numbers": "",
+    "companies": "",
+    "visual": "EV motor → magnet zoom-in → import arrow → ₹1,250cr Andhra plant → wind turbine/defence montage",
+    "source1": "https://www.nexongeochem.com/",
+    "source2": "https://www.business-standard.com/industry/news/nexon-geochem-to-set-up-1-250-crore-rare-earth-magnet-plant-in-andhra-126101400554_1.html",
+    "caveats": "Plant announcement is a strategic bet, not proof import dependence is already solved. CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "9603fb7cb823",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.950Z",
+  "sheet": {
+    "id": "IB-20261015-05",
+    "row": 7
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

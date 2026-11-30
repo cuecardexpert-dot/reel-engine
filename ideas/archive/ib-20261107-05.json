@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261107-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-07",
+    "story": "MobiKwik gets final NBFC registration and can move from loan distribution toward direct lending",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 92,
+    "type": "versus",
+    "category": "Strategic Bet / Fintech",
+    "hook": "MobiKwik ke paas payments users hain. Ab RBI registration ke baad company direct loans originate kar sakti hai. Commission kamaane se loan risk lene tak ka jump kyun?",
+    "mystery": "Why would a payments app take credit risk onto its own regulated lending business?",
+    "viral": "Payments-to-credit reveal + risk-versus-margin tradeoff",
+    "why": "Consumers and small businesses may encounter more credit offers within payment apps.",
+    "angle": "Direct lending offers more control and potential margin, but adds underwriting and credit-loss exposure; final registration advances April in-principle approval.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Wallet → partner bank → own NBFC → loan risk dashboard",
+    "source1": "https://economictimes.indiatimes.com/markets/stocks/news/mobikwik-shares-jump-4-as-rbi-approves-nbfc-licence-co-targets-rs-5000-crore-loans/articleshow/135603603.cms",
+    "source2": "https://www.business-standard.com/finance/news/mobikwik-gets-rbi-s-nod-for-non-banking-financial-company-licence-126042700456_1.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "493327e26791",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.261Z",
+  "sheet": {
+    "id": "IB-20261107-05",
+    "row": 166,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

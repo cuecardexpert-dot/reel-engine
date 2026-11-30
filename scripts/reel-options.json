@@ -1,0 +1,291 @@
+{
+  "version": 3,
+  "niches": [
+    {
+      "id": "consumer-tech",
+      "label": "Consumer Tech",
+      "hint": "Archived 2026-11-20 (archive/consumer-tech/). Not accepted for new reels.",
+      "themes": [
+        "cloud",
+        "neon",
+        "pop",
+        "terminal",
+        "midnight"
+      ],
+      "music": [
+        "tech",
+        "hype",
+        "night-pulse",
+        "uplift",
+        "serious"
+      ],
+      "archived": true
+    },
+    {
+      "id": "indian-business",
+      "label": "Indian Business",
+      "hint": "Indian business stories, startups, markets, regulation, economy",
+      "themes": [
+        "paper",
+        "newsprint",
+        "bharat",
+        "luxe",
+        "markets",
+        "mint",
+        "bazaar"
+      ],
+      "music": [
+        "news",
+        "serious",
+        "uplift",
+        "luxe",
+        "hype"
+      ]
+    }
+  ],
+  "defaultNiche": "indian-business",
+  "themes": [
+    {
+      "id": "auto",
+      "label": "Auto",
+      "hint": "Picked for the topic"
+    },
+    {
+      "id": "midnight",
+      "label": "Midnight",
+      "hint": "Dark navy + amber glow · business stories"
+    },
+    {
+      "id": "paper",
+      "label": "Paper",
+      "hint": "Cream editorial, serif · explainers, policy"
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud",
+      "hint": "Clean light SaaS · startups, consumer tech, AI products"
+    },
+    {
+      "id": "terminal",
+      "label": "Terminal",
+      "hint": "Black + neon green · IT, SRE, engineering"
+    },
+    {
+      "id": "neon",
+      "label": "Neon",
+      "hint": "Purple synthwave glow · AI, future tech"
+    },
+    {
+      "id": "newsprint",
+      "label": "Newsprint",
+      "hint": "Tabloid black + red · breaking news, scandals"
+    },
+    {
+      "id": "luxe",
+      "label": "Luxe",
+      "hint": "Black + gold serif · billionaires, wealth, IPOs"
+    },
+    {
+      "id": "pop",
+      "label": "Pop",
+      "hint": "Bright yellow stickers · consumer brands, D2C, food apps"
+    },
+    {
+      "id": "bharat",
+      "label": "Bharat",
+      "hint": "Saffron + green · Indian economy, Make in India"
+    },
+    {
+      "id": "markets",
+      "label": "Markets",
+      "hint": "Trading-desk navy + ticker yellow · stocks, results, IPOs"
+    },
+    {
+      "id": "mint",
+      "label": "Mint",
+      "hint": "Clean mint fintech · UPI, banks, payments, credit"
+    },
+    {
+      "id": "bazaar",
+      "label": "Bazaar",
+      "hint": "Maroon + marigold poster · brands, FMCG, retail, festive sales"
+    }
+  ],
+  "themeAliases": {
+    "bold": "newsprint",
+    "clean": "cloud",
+    "dark": "midnight",
+    "light": "cloud",
+    "news": "newsprint",
+    "tech": "terminal",
+    "india": "bharat",
+    "stocks": "markets",
+    "fintech": "mint",
+    "brands": "bazaar"
+  },
+  "languages": [
+    {
+      "id": "hinglish",
+      "label": "Hinglish"
+    },
+    {
+      "id": "english",
+      "label": "English"
+    }
+  ],
+  "formats": [
+    {
+      "id": "auto",
+      "label": "Auto",
+      "hint": "Best fit for the story"
+    },
+    {
+      "id": "explainer",
+      "label": "Explainer",
+      "hint": "How / why something works"
+    },
+    {
+      "id": "breaking",
+      "label": "Breaking news",
+      "hint": "What just happened and why it matters"
+    },
+    {
+      "id": "story",
+      "label": "Story / timeline",
+      "hint": "Rise, fall or turning points over time"
+    },
+    {
+      "id": "versus",
+      "label": "Company vs company",
+      "hint": "Two players head to head"
+    },
+    {
+      "id": "list",
+      "label": "Top list",
+      "hint": "Top 3 / top 5, countdown"
+    },
+    {
+      "id": "myth",
+      "label": "Myth vs fact",
+      "hint": "Clear up a common belief"
+    }
+  ],
+  "lengths": [
+    {
+      "id": "auto",
+      "label": "Auto",
+      "hint": "About 60 s (45–65 s)"
+    },
+    {
+      "id": "30",
+      "label": "~30 s",
+      "hint": "One sharp point"
+    },
+    {
+      "id": "60",
+      "label": "~60 s",
+      "hint": "Standard"
+    },
+    {
+      "id": "90",
+      "label": "~90 s",
+      "hint": "Deeper story"
+    }
+  ],
+  "voices": [
+    {
+      "id": "auto",
+      "label": "Auto",
+      "hint": "Default voice for the language"
+    },
+    {
+      "id": "ai-male",
+      "label": "AI male",
+      "hint": "Energetic male (Hindi hm_omega / English am_michael)"
+    },
+    {
+      "id": "ai-female",
+      "label": "AI female",
+      "hint": "Hindi hf_beta / English af_heart"
+    },
+    {
+      "id": "my-voice",
+      "label": "My voice",
+      "hint": "Your cloned voice (ElevenLabs)",
+      "requires": "elevenlabs"
+    }
+  ],
+  "music": [
+    {
+      "id": "auto",
+      "label": "Auto",
+      "hint": "Matched to the story's mood"
+    },
+    {
+      "id": "news",
+      "label": "News",
+      "hint": "Tense pulse · breaking news, investigations"
+    },
+    {
+      "id": "hype",
+      "label": "Hype",
+      "hint": "Upbeat pop · launches, big wins"
+    },
+    {
+      "id": "serious",
+      "label": "Serious",
+      "hint": "Slow piano · layoffs, crashes, health"
+    },
+    {
+      "id": "uplift",
+      "label": "Uplift",
+      "hint": "Hopeful · comebacks, Make in India"
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "hint": "Glitchy arp · AI, SaaS, engineering"
+    },
+    {
+      "id": "luxe",
+      "label": "Luxe",
+      "hint": "Lounge · wealth, luxury"
+    },
+    {
+      "id": "night-pulse",
+      "label": "Night pulse",
+      "hint": "Dark ambient"
+    },
+    {
+      "id": "none",
+      "label": "No music",
+      "hint": "Voice and sound effects only"
+    }
+  ],
+  "faces": [
+    {
+      "id": "none",
+      "label": "Graphics only",
+      "hint": "No face on screen"
+    },
+    {
+      "id": "me",
+      "label": "You on camera (record later)",
+      "hint": "Face slots with a placeholder for now; record the lines in face-shots.md and they drop in"
+    },
+    {
+      "id": "twin-bubble",
+      "label": "AI twin in a bubble",
+      "hint": "Your AI twin in a corner circle during graphics",
+      "requires": "heygen"
+    },
+    {
+      "id": "twin-full",
+      "label": "AI twin on camera",
+      "hint": "Your AI twin as the main on-camera shot (40–60%)",
+      "requires": "heygen"
+    }
+  ],
+  "maxVariants": 3,
+  "maxNotes": 1000
+}

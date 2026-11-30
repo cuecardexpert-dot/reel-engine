@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261112-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-12",
+    "story": "Kutumb parent triples operating revenue while spending ₹273 crore on advertising—and still reports profit",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Model",
+    "hook": "Kutumb aur Crafto AI ki parent company ne ₹386 crore operating revenue kiya. Ads par ₹273 crore spend kiye—phir bhi ₹41.6 crore profit. Yeh app economics kaise work karta hai?",
+    "mystery": "How can a portfolio of consumer apps spend nearly three quarters of costs on advertising and remain profitable?",
+    "viral": "Unexpected profitability despite huge ad spend; multiple app revenue engines",
+    "why": "Indian consumer app founders and creators can learn why acquisition efficiency and paid digital services matter.",
+    "angle": "Portfolio of freemium apps monetises through subscriptions, ads and paid services; FY26 standalone financials do not show app-by-app margins.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Five app icons → ₹386 crore revenue → ₹273 crore ads → ₹41.6 crore net profit",
+    "source1": "https://entrackr.com/fintrackr/kutumb-parent-posts-rs-405-cr-total-income-in-fy26-profit-surges-6x-12800245",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e244992e6144",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.276Z",
+  "sheet": {
+    "id": "IB-20261112-02",
+    "row": 179,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  }
+}

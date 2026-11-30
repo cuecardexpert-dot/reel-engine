@@ -1,0 +1,49 @@
+{
+  "id": "nodate-meta-smart-glasses-without-a-camera",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Meta smart glasses without a camera",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smart Glasses / Privacy",
+    "hook": "Meta ke newest smart glasses ka biggest upgrade hai—camera nahi hai.",
+    "mystery": "Why remove the most futuristic feature from smart glasses?",
+    "viral": "Contradiction + privacy debate + future tech",
+    "why": "Removing a feature can reduce social friction, improve battery and broaden everyday use.",
+    "angle": "Smart glasses may split into camera-first creator glasses and camera-free everyday AI glasses.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Camera glasses → camera crossed out → lighter everyday glasses",
+    "source1": "Meta primary announcement",
+    "source2": "Reuters privacy context",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "aba2bfdc57f8",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261026-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-26",
+    "story": "Arvind's new Varanasi garment factory shows why worker housing can be part of manufacturing infrastructure",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "explainer",
+    "category": "Strategic Bet / Manufacturing & Jobs",
+    "hook": "Arvind ne Varanasi mein ₹150 crore garment plant open kiya. Factory sportswear banayegi—but interesting part machines nahi hai. Company worker hostels bhi build kar rahi hai. Garment manufacturer ko housing business mein kyun jaana padta hai?",
+    "mystery": "Why would a garment factory build worker hostels when its business is supposed to be making clothes?",
+    "viral": "Factory + jobs + women workers + unexpected hostel reveal + Purvanchal manufacturing + hidden labour infrastructure",
+    "why": "Arvind's new Varanasi facility was inaugurated Oct 25 with about ₹150 crore investment, expected to employ more than 1,000 people, predominantly women. Reporting says the plant has dedicated worker hostels and plans to expand residential infrastructure as operations grow.",
+    "angle": "Manufacturing competitiveness can depend on labour logistics as much as machinery. In labour-intensive industries, safe housing and shorter commutes can widen the worker pool, improve retention and make factories viable outside traditional clusters.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹150cr factory → sewing lines → women workers → commute map → worker hostel → retention/productivity loop → export garments",
+    "source1": "",
+    "source2": "",
+    "caveats": "Related to Oct 12 worker-housing bottleneck theme but this is a concrete company/factory case. Avoid claiming housing alone drove the location decision without company evidence.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "244f1a33ae9b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.174Z",
+  "sheet": {
+    "id": "IB-20261026-05",
+    "row": 105,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

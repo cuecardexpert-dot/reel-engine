@@ -1,0 +1,67 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Regenerate: node scripts/voiceover.mjs reel-007",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Apple ka pehla *touchscreen* MacBook Pro… aur iFixit ne ise *khol diya*.",
+      "say": "एप्पल का पहला टचस्क्रीन मैकबुक प्रो... और आई फ़िक्स इट ने इसे खोल दिया!"
+    },
+    "S02": {
+      "line": "Pehle *good news*: poora lid *aaraam se* nikal jaata hai.",
+      "say": "पहले गुड न्यूज़: पूरा लिड आराम से निकल जाता है!"
+    },
+    "S03": {
+      "line": "Hinges mein sirf *teen screws*, aur display cable ke *simple brackets*.",
+      "say": "हिंजेस में सिर्फ़ तीन स्क्रूज़, और डिस्प्ले केबल के सिंपल ब्रैकेट्स."
+    },
+    "S04": {
+      "line": "Par asli kahani *lid ke andar* hai.",
+      "say": "पर असली कहानी... लिड के अंदर है!"
+    },
+    "S05": {
+      "line": "Screen panel ko *akele* badal hi nahi sakte. Aur alag karte hi… glass *crack*.",
+      "say": "स्क्रीन पैनल को अकेले बदल ही नहीं सकते. और अलग करते ही... ग्लास क्रैक!"
+    },
+    "S06": {
+      "line": "*OLED* aur *touch* layers, dono toot gayin. Repair ho sakta hai *mehenga*.",
+      "say": "ओ एल ई डी और टच लेयर्स, दोनों टूट गईं. रिपेयर हो सकता है महंगा!"
+    },
+    "S07": {
+      "line": "Ab ports. *MagSafe*? Bas *do screws* aur ek bracket.",
+      "say": "अब पोर्ट्स. मैगसेफ़? बस दो स्क्रूज़ और एक ब्रैकेट."
+    },
+    "S08": {
+      "line": "Lekin *USB-C* ke raaste mein hai *logic board*. Port theek karna hai? Pehle board nikalo.",
+      "say": "लेकिन यू एस बी सी के रास्ते में है लॉजिक बोर्ड! पोर्ट ठीक करना है? पहले बोर्ड निकालो."
+    },
+    "S09": {
+      "line": "HDMI, SD card reader, storage aur memory… sab board pe *soldered*.",
+      "say": "एच डी एम आई, एस डी कार्ड रीडर, स्टोरेज और मेमोरी... सब बोर्ड पे सोल्डर्ड!"
+    },
+    "S10": {
+      "line": "Aur chamakta *Apple logo*? Peeche ek *LED strip*. Kharab hua toh repair *lagbhag namumkin*.",
+      "say": "और चमकता एप्पल लोगो? पीछे एक एल ई डी स्ट्रिप. खराब हुआ तो रिपेयर... लगभग नामुमकिन!"
+    },
+    "S11": {
+      "line": "Achhi baat: battery mushkil hai, par *removable* hai.",
+      "say": "अच्छी बात: बैटरी मुश्किल है, पर रिमूवेबल है."
+    },
+    "S12": {
+      "line": "Aur board swap ke baad *touchscreen* aur *Touch ID*, dono seedha chal gaye.",
+      "say": "और बोर्ड स्वैप के बाद टचस्क्रीन और टच आई डी, दोनों सीधा चल गए!"
+    },
+    "S13": {
+      "line": "iFixit ka score? *10 mein se 5*. Pichhle M5 model se *ek point* zyada.",
+      "say": "आई फ़िक्स इट का स्कोर? दस में से पाँच! पिछले एम फ़ाइव मॉडल से एक पॉइंट ज़्यादा."
+    },
+    "S14": {
+      "line": "Toh lid *easy* hai, par screen aur ports *mehenge* pad sakte hain.",
+      "say": "तो लिड ईज़ी है, पर स्क्रीन और पोर्ट्स... महंगे पड़ सकते हैं!"
+    },
+    "S15": {
+      "line": "Aap lenge? *Touchscreen* ya *repairability*? Comment karo, aur *follow* karo.",
+      "say": "आप लेंगे? टचस्क्रीन या रिपेयरेबिलिटी? कमेंट करो, और फ़ॉलो करो!"
+    }
+  }
+}

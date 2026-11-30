@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261031-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-31",
+    "story": "Delhivery crossed ₹3,000 crore quarterly revenue while testing physical-AI robots inside warehouses",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "versus",
+    "category": "Strategic Bet / Logistics Automation",
+    "hook": "Delhivery ka quarterly revenue first time ₹3,000 crore cross hua, express parcels 325 million. But next bet delivery rider ko replace karna nahi hai—company warehouses ke andar physical-AI robotics test kar rahi hai. Logistics ka most automatable work customer ko dikhta hi nahi?",
+    "mystery": "Can a logistics company improve margins by replacing part of the hidden manual work inside warehouses with AI and robotics?",
+    "viral": "E-commerce parcel familiarity + ₹3,066cr revenue + 325M shipments + physical AI + warehouse automation visuals",
+    "why": "Delhivery reported ₹3,066 crore Q2 revenue, ₹41 crore net profit and 325 million express-parcel shipments, up 32% YoY. It says early AI investments are improving sales/onboarding, claims and fraud detection, and it has begun testing robotics in under-the-roof operations.",
+    "angle": "Logistics automation may arrive first in repetitive, controlled warehouse environments rather than the messy last mile. Higher parcel density plus robotics/software can turn fixed network infrastructure into a productivity flywheel if utilisation stays high.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Parcel order → warehouse sort floor → 325M shipments → robot test → labour/productivity meter → ₹3,066cr revenue / ₹41cr profit",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "63a3c34dac98",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.210Z",
+  "sheet": {
+    "id": "IB-20261031-05",
+    "row": 131,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 43 words"
+    ]
+  }
+}

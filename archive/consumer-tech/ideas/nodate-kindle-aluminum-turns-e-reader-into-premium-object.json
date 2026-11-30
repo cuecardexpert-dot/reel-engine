@@ -1,0 +1,49 @@
+{
+  "id": "nodate-kindle-aluminum-turns-e-reader-into-premium-object",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Kindle Aluminum turns e-reader into premium object",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "E-reader / Pricing",
+    "hook": "Books same hain. Screen similar hai. Phir Kindle suddenly premium kyun ho gaya?",
+    "mystery": "If the reading experience is similar, what makes a luxury Kindle worth it?",
+    "viral": "Price shock + luxury-vs-utility debate",
+    "why": "Tests whether buyers value materials and object quality after core functionality matures.",
+    "angle": "Mature gadgets may differentiate through identity and materials rather than functionality.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Cheap Kindle → aluminum body → price jump",
+    "source1": "Wired",
+    "source2": "Amazon support",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "047d7cb6206f",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

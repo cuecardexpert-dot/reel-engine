@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261012-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-12",
+    "story": "Foreign investors sell India while Indian households keep buying",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Markets",
+    "hook": "Foreign investors India se thousands of crores nikaal rahe hain. Aur exactly same time Indians record amount stock market mein daal rahe hain. Toh market upar kyun nahi ja raha?",
+    "mystery": "How can foreign investors be pulling money out while Indian households are putting record amounts into equities—and the market still struggles?",
+    "viral": "Money contradiction + SIP relatability + market anxiety + surprising structural shift",
+    "why": "Record domestic mutual-fund and SIP flows are increasingly offsetting heavy foreign selling, changing who supports Indian equities.",
+    "angle": "Domestic household capital may be reducing the stock market's dependence on foreign institutional investors, even while IPO supply absorbs liquidity.",
+    "numbers": "",
+    "companies": "",
+    "visual": "FII money flowing out → SIP auto-debit → mutual fund inflows → flat Nifty chart",
+    "source1": "",
+    "source2": "",
+    "caveats": "Good contradiction, but the payoff needs to explain market mechanics simply or it can feel too finance-heavy.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "98e8d2010f19",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.045Z",
+  "sheet": {
+    "id": "IB-20261012-03",
+    "row": 4,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-23T02:29:01.893Z",
+  "theme": "newsprint",
+  "key": "2fdcd6086c03eeae",
+  "startKey": "2fdcd6086c03eeae",
+  "errors": [
+    "S01: overlap: text covered by another element (move it to empty space, never on top) — \"IS YOURS REAL?\" under a photo/image at [241,835,839,971]",
+    "S08: overlap: text runs across the edge of a card/photo that is not its own — \"A licensed plant in the Nalagarh belt, n\" half on \"PHARMA HUB\" at [61,233,482,264]",
+    "S09: overlap: text covered by another element (move it to empty space, never on top) — \"NormalMRP\" under \"BORROWED BRAND\" at [817,1062,951,1107]",
+    "S09: overlap: text runs across the edge of a card/photo that is not its own — \"BORROWED BRAND\" half on \"TABLETS · 10 × 1B.No ···· EXP \" at [173,1013,913,1194]",
+    "S08: says it shows a place, but there is no map or image (shows \"place: a licensed pharma plant in Nalagarh's belt, licensed factories all around, easy cover\")"
+  ],
+  "warnings": [
+    "on camera 30%: aim for 35–50% with face \"You on camera\" (A/S scenes at the question after the hook, the turns, the \"for you\" beat and the ending)",
+    "S08: overlap: text covered by another element (move it to empty space, never on top) — \"Nalagarh · Himachal's pharma belt\" under a drawing at [66,1150,947,1189] (mid-scene, 35% in)",
+    "S08: frame mostly empty (content fills 34% of the frame height)",
+    "S11: frame mostly empty (content fills 31% of the frame height)",
+    "S01: the hook scene holds 6.3 s; keep S01 to 2–4 s and change the picture in S02",
+    "scenes enter nearly empty, filled at 0.15 s vs 70% in: S07 (17% → 40%). Have the main element on screen from the cut (bars at full height, cards complete, counters at their value) and animate from there"
+  ],
+  "story": [
+    "hook 9/10: \"67,000 antibiotic pills, one illegal Himachal factory. Yours real?\"",
+    "hook options: H1 9 · H2 9 · H3 9",
+    "re-hooks: 7 turns · longest gap 14s"
+  ]
+}

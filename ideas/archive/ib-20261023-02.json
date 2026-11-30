@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261023-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-23",
+    "story": "Swiggy's profitable food-delivery engine is funding an Instamart business still losing nearly ₹900 crore a quarter",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Quick Commerce Economics",
+    "hook": "Swiggy ka food-delivery business record adjusted core profit bana raha hai. Same company ka Instamart? Quarter mein roughly ₹895 crore adjusted core loss. Toh profitable food delivery se quick commerce ki war kitni der fund ki ja sakti hai?",
+    "mystery": "How can the same Swiggy app contain a food-delivery business producing record core profit and a quick-commerce business still losing nearly ₹900 crore in one quarter?",
+    "viral": "Swiggy familiarity + ₹895cr loss + profitable-core-vs-growth-bet contradiction + Blinkit rivalry + dark-store economics",
+    "why": "Swiggy's September-quarter revenue rose 36.1% to ₹7,571 crore and consolidated loss narrowed to ₹922 crore. Food delivery posted record adjusted core profit of ₹341 crore, while Instamart's adjusted core loss widened to ₹895 crore; Instamart NOV rose 34.8% to ₹6,594 crore.",
+    "angle": "Swiggy increasingly looks like two different economic machines under one app: mature food delivery throws off profit while quick commerce consumes capital to build density and defend future frequency. The strategic question is whether Instamart can reach scale before competition makes that capital too expensive.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Swiggy app splits → food delivery +₹341cr → Instamart -₹895cr → 1,240 vs Blinkit 2,751 dark stores → density map",
+    "source1": "",
+    "source2": "",
+    "caveats": "Do not reduce group net loss to Instamart alone; use segment adjusted metrics precisely. Fresh fingerprint: food-delivery profit vs quick-commerce capital allocation, not prior quick-commerce ad/media story.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "5c34a5510887",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.142Z",
+  "sheet": {
+    "id": "IB-20261023-02",
+    "row": 82,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 39 words"
+    ]
+  }
+}

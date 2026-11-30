@@ -1,0 +1,51 @@
+{
+  "id": "ib-20261106-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-06",
+    "story": "Airtel earns more per subscriber but network costs squeeze results",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Telecom",
+    "hook": "Airtel ARPU ₹271, revenue 17% up. Profit estimates miss kyun?",
+    "mystery": "Why doesn't rising ARPU ensure better earnings?",
+    "viral": "Revenue versus costs",
+    "why": "Recharge pricing",
+    "angle": "Network cost +11%, licence fees +13%",
+    "numbers": "",
+    "companies": "",
+    "visual": "Recharge to tower",
+    "source1": "https://www.reuters.com/world/india/indias-bharti-airtel-misses-profit-view-higher-network-costs-2026-11-05/",
+    "source2": "https://www.airtel.in/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "717bd14243da",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.250Z",
+  "sheet": {
+    "id": "IB-20261106-02",
+    "row": 158,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

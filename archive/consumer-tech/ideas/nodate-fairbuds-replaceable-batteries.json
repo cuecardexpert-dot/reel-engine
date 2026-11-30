@@ -1,0 +1,49 @@
+{
+  "id": "nodate-fairbuds-replaceable-batteries",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Fairbuds replaceable batteries",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Audio / Repairability",
+    "hook": "Earbuds ki battery kharab… poora product kyun phekein?",
+    "mystery": "Why are replaceable batteries returning to wireless earbuds?",
+    "viral": "Money + repairability",
+    "why": "Battery degradation limits gadget life",
+    "angle": "Repairability challenges sealed design",
+    "numbers": "",
+    "companies": "",
+    "visual": "Earbud teardown → battery swap",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "78b1234ed931",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

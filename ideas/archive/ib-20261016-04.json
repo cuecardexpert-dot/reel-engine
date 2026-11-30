@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261016-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-16",
+    "story": "An Indian-founded startup is sending robots abroad to do construction work at 3x human speed",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Physical AI",
+    "hook": "AI ka next battlefield laptop screen nahi ho sakta. Ek Indian-founded startup robots ko construction sites par bhej raha hai—and it says they can work at 3x human speed.",
+    "mystery": "Why is an Indian-founded AI startup targeting drywall and interior construction—one of the least digitised industries—instead of another software workflow?",
+    "viral": "Physical AI + robots + construction visuals + Indian founders + 3x claim + global pilots",
+    "why": "Origin emerged from stealth with $20 million in funding for construction robots; it says OG-1 robots work at three times human speed with human-level quality, with pilots planned across the US, Europe and Saudi Arabia.",
+    "angle": "AI value may move from automating digital knowledge work into labour-constrained physical industries where productivity growth has historically been weak.",
+    "numbers": "",
+    "companies": "",
+    "visual": "AI chatbot → construction site → robot → 3x speed meter → global pilot map",
+    "source1": "",
+    "source2": "",
+    "caveats": "3x speed and human-level quality are company claims; present as claims, not independently verified facts.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2bdfca1c265c",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.081Z",
+  "sheet": {
+    "id": "IB-20261016-04",
+    "row": 35,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 29 words"
+    ]
+  }
+}

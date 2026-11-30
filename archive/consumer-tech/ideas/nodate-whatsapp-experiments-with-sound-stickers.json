@@ -1,0 +1,49 @@
+{
+  "id": "nodate-whatsapp-experiments-with-sound-stickers",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "WhatsApp experiments with sound stickers",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Internet Culture / Messaging",
+    "hook": "WhatsApp sticker agar awaaz bhi kare… genius or incredibly annoying?",
+    "mystery": "Are stickers with sound genius or unbearable?",
+    "viral": "Humor + memes + WhatsApp + comments",
+    "why": "Could create a new meme format inside the world's biggest messaging apps.",
+    "angle": "Messaging keeps absorbing richer media formats once associated with social platforms.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Sticker appears → meme sound plays",
+    "source1": "WABetaInfo",
+    "source2": "Feature under development",
+    "caveats": "",
+    "notes": "Not yet public beta.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "832558972f6e",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "_comment": "English (job language). `line` = caption (*x* = emphasis), `say` = what the voice reads. Voice: ai-female → af_heart 1.1×.",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "lines": {
+    "S01": {
+      "line": "Cut prices, and Airtel earns less from *26 crore* customers. Don't cut, and each one has a reason to try *Jio*.",
+      "say": "Cut prices, and Airtel earns less from twenty-six crore customers. Don't cut... and each one has a reason to try a Jio SIM!",
+      "shows": "compare: cut prices (26 crore customers) vs a free Jio SIM"
+    },
+    "S02": {
+      "line": "September 2016. Jio launches 4G with *free* calls and data, until 31 December.",
+      "say": "September, twenty sixteen. Jio launches 4G with free calls and data, until December thirty-first.",
+      "shows": "proof: Jio Welcome Offer ticket, ₹0 till 31 Dec 2016"
+    },
+    "S03": {
+      "line": "Then, on 1 December, it goes further: free until *31 March*.",
+      "say": "Then, on December first, it goes further. Free... until March thirty-first.",
+      "shows": "timeline: 1 Dec 2016 offer, free till 31 Mar 2017"
+    },
+    "S04": {
+      "line": "But capped at *1GB a day*, down from 4.",
+      "say": "But capped at one gigabyte a day, down from four.",
+      "shows": "compare: 4GB vs 1GB daily cap"
+    },
+    "S05": {
+      "line": "TRAI had already stopped sign-ups at the *90-day* limit. So how?",
+      "say": "TRAI had already stopped Welcome Offer sign-ups, at the ninety-day limit. So how?",
+      "shows": "number: TRAI 90-day promo limit"
+    },
+    "S06": {
+      "line": "Jio called it a *new, separate* offer. TRAI later agreed. Airtel *challenged* that.",
+      "say": "Jio called it a new, separate offer. TRAI later agreed. Airtel challenged that.",
+      "shows": "name: Jio vs Airtel, TRAI ruling + TDSAT appeal"
+    },
+    "S07": {
+      "line": "But a week after Jio's move, Airtel struck. Not with free. With a *paid* pack.",
+      "say": "But a week after Jio's move, Airtel struck. Not with free... with a paid pack.",
+      "shows": "punch: free ≠ paid pack"
+    },
+    "S08": {
+      "line": "In Delhi, *₹345* for 28 days: free local and STD calls to any network, plus 1GB of 4G.",
+      "say": "In Delhi, three forty-five rupees for twenty-eight days: free local and STD calls to any network, plus one gigabyte of 4G data.",
+      "shows": "proof: Airtel ₹345 / 28-day pack (press release)"
+    },
+    "S09": {
+      "line": "Why paid? Jio was new and needed scale. Free was its *cost of winning customers*.",
+      "say": "Why paid? Jio was new, and needed scale. So free was its cost... of winning customers.",
+      "shows": "process: why free works for a newcomer"
+    },
+    "S10": {
+      "line": "Airtel needed to keep its *heavy users*, without cutting every plan.",
+      "say": "Airtel needed to keep its heavy users, without cutting every plan.",
+      "shows": "process: Airtel defends heavy users, no cut elsewhere"
+    },
+    "S11": {
+      "line": "But it still hurt. That quarter, Airtel's profit fell about *55%*. It blamed Jio's pricing.",
+      "say": "But it still hurt. That quarter, Airtel's profit fell about fifty-five percent. Airtel blamed Jio's pricing.",
+      "shows": "proof: Airtel Q3 FY17 profit ₹504 Cr, −55%"
+    },
+    "S12": {
+      "line": "By February, Jio said it had *10 crore* users.",
+      "say": "By February, Jio said it had ten crore users!",
+      "shows": "number: Jio 10 crore users in 170 days"
+    },
+    "S13": {
+      "line": "That fight made *unlimited calls plus data* your normal recharge.",
+      "say": "That fight made unlimited calls, plus data... your normal recharge.",
+      "shows": "compare: pay-per-call vs bundle recharge"
+    },
+    "S14": {
+      "line": "But since July 2024, Jio charges up to *25%* more for it. Airtel, up to *21%*.",
+      "say": "But since July twenty twenty-four, Jio charges up to twenty-five percent more for it. Airtel, up to twenty-one.",
+      "shows": "number: Jio ₹239 → ₹299 (+25%), Airtel up to 21%"
+    },
+    "S15": {
+      "line": "Free was the hook. *Your recharge* is the bill. Check what your plan really gives you.",
+      "say": "Free was the hook. Your recharge... is the bill. So check what your plan really gives you.",
+      "shows": "punch: what to check before your next recharge"
+    }
+  }
+}

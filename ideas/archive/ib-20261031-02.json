@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261031-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-31",
+    "story": "India halted Sun Pharma eye-drop production after quality-system failures at a factory meant to be a major sterile-products hub",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Pharma Quality",
+    "hook": "Medicine ka brand Sun Pharma hai. But regulator ka action ek drug par nahi—Assam facility ke all ophthalmic products par hai. July mein 11 eye-care brands recall hue, regulators asked about 332 batches, and now production cannot restart until compliance is accepted. Pharma mein factory quality itself kitna valuable asset hai?",
+    "mystery": "How can India's largest drugmaker lose production from an entire eye-care facility because the quality system—not just one medicine—fails regulatory scrutiny?",
+    "viral": "Sun Pharma familiarity + eye-drop safety + 332 batches + whole-facility halt + hidden quality-system infrastructure",
+    "why": "Indian regulators ordered a halt to manufacture, sale and distribution of ophthalmic products from Sun Pharma's Assam facility after finding quality-management-system failures. The action followed a July voluntary recall of about 11 eye-care brands and regulatory questions concerning 332 batches.",
+    "angle": "In pharma, manufacturing quality is part of the product. A plant can be strategically valuable yet commercially unusable until regulators trust its systems; quality failures can therefore remove capacity across many brands at once, not only one SKU.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Eye-drop bottle → 11 brands recalled → 332 batches → factory gate shuts → quality-system checklist → regulator approval needed to restart",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "cc6cd7c993ee",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.206Z",
+  "sheet": {
+    "id": "IB-20261031-02",
+    "row": 128,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 51 words"
+    ]
+  }
+}

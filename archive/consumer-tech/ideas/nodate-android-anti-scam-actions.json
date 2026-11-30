@@ -1,0 +1,49 @@
+{
+  "id": "nodate-android-anti-scam-actions",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Android anti-scam actions",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Android / Security",
+    "hook": "Android scam hone se pehle rok sakta hai?",
+    "mystery": "Can Android interrupt a scam before money is sent?",
+    "viral": "Scam + protection + demo",
+    "why": "Practical protection for users",
+    "angle": "Intervention timing matters",
+    "numbers": "",
+    "companies": "",
+    "visual": "Scam flow → warning",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d9243ad52f41",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

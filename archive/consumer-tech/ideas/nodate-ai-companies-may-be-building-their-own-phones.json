@@ -1,0 +1,49 @@
+{
+  "id": "nodate-ai-companies-may-be-building-their-own-phones",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "AI companies may be building their own phones",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Smartphones / Consumer AI",
+    "hook": "AI companies ko app banana enough nahi lag raha… phone kyun chahiye?",
+    "mystery": "Why would an AI company want to build a phone instead of staying an app?",
+    "viral": "Future shock + Apple/Google threat + strategy",
+    "why": "AI companies currently depend on Apple and Google for access to the most important personal device.",
+    "angle": "The smartphone war could become hardware companies vs AI companies that want to own the interface.",
+    "numbers": "",
+    "companies": "",
+    "visual": "iPhone/Android → AI app trapped inside → hypothetical AI phone",
+    "source1": "Qualcomm CEO comments",
+    "source2": "Tech coverage",
+    "caveats": "",
+    "notes": "Unnamed companies; avoid overstating OpenAI/Anthropic involvement.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "f7e4a6156263",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "ib-20261119-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "BSNL completes 100,000-site 4G rollout yet quarterly loss widens to ₹1,532 crore",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Telecom",
+    "hook": "BSNL ne 1 lakh 4G sites rollout kar diye. Phir bhi loss ₹1,532 crore tak badh gaya. Network banane se business better kyun nahi hua?",
+    "mystery": "Why does a nationwide 4G rollout initially worsen BSNL's finances even as mobile revenue rises?",
+    "viral": "Public brand + strong contradiction + 4G rollout + ARPU gap",
+    "why": "Millions depend on affordable telecom and public spending on BSNL's turnaround.",
+    "angle": "Depreciation and network running costs arrive before sufficient revenue; mobile growth is offset by weak fixed-line revenue and lower ARPU.",
+    "numbers": "",
+    "companies": "",
+    "visual": "1 lakh towers map → mobile revenue +9.4% → total revenue -4.1% → loss chart",
+    "source1": "https://tele.net.in/national-news/bsnl-announces-results-for-q2-fy27-12819139",
+    "source2": "https://allpress.in/article/645dc11adae6.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-19T18:09:00.011Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a292f24e8da5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.310Z",
+  "sheet": {
+    "id": "IB-20261119-01",
+    "row": 214,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 25 words"
+    ]
+  },
+  "draft": {
+    "title": "BSNL ka 4G aa gaya, phir bhi loss ₹1,532 crore kyun?",
+    "hooks": [
+      "BSNL ne 1 lakh 4G sites laga di. Phir bhi loss badhkar ₹1,532 crore ho gaya.",
+      "Naya network, naye customers, aur nuksaan pehle se zyada. BSNL ke ₹1,532 crore ka raaz kya hai?",
+      "BSNL ka mobile revenue 9.4% badha. Phir bhi company ka loss ₹426 crore aur badh gaya. Kyun?"
+    ],
+    "hook": 1,
+    "script": "BSNL ne 1 lakh 4G sites laga di. Phir bhi loss badhkar ₹1,532 crore ho gaya. Ek saal pehle yahi ₹1,106 crore tha. Naya network aaya, aur nuksaan badh gaya? Kyun? Pehle revenue dekho. ₹5,032 crore, 4.1% neeche. Sabse bada jhatka fibre broadband se aaya. Lekin mobile revenue 9.4% upar gaya. Matlab 4G kaam karna shuru kar raha hai. Asli twist kharchon mein hai. Expenses 8.8% badhkar ₹7,732 crore ho gaye. Wajah: depreciation, network cost aur employee cost. Tower lagte hi uski cost har quarter books mein aane lagti hai. Customer dheere dheere aate hain. Yahi hai asli game. Depreciation pehle aata hai, revenue baad mein. Aur BSNL ka ARPU sirf ₹108 hai, Airtel ka ₹271. Ab agle quarters mein ek cheez dekho. Kya mobile revenue kharchon se tez badhta hai? Agar haan, toh sasta 4G tikega. Agar nahi, toh bill phir se taxpayer bharega.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "BSNL completed 4G rollout across 1,00,000 sites",
+        "status": "verified",
+        "source": "https://tele.net.in/national-news/bsnl-announces-results-for-q2-fy27-12819139",
+        "note": "Both sources say so. Both are news reports. I did not open BSNL's own filing or a DoT/PIB release."
+      },
+      {
+        "claim": "Q2 FY27 (Sep 2026 quarter) consolidated net loss ₹1,532 crore, vs ₹1,106 crore a year earlier",
+        "status": "verified",
+        "source": "https://allpress.in/article/645dc11adae6.html",
+        "note": "Tele.net gives the same numbers as Rs 15.32 bn and Rs 11.06 bn. The previous quarter was ₹1,280 crore. The loss grew by ₹426 crore year on year. These are news reports (Mint republished on allpress, dated 17 Nov 2026). No primary filing was opened."
+      },
+      {
+        "claim": "Revenue from operations ₹5,032 crore, down 4.1% YoY, with the biggest drop in fibre (FTTH)",
+        "status": "verified",
+        "source": "https://tele.net.in/national-news/bsnl-announces-results-for-q2-fy27-12819139",
+        "note": "Also down 5.2% QoQ. Both sources blame the fall mainly on consumer fixed access / FTTH."
+      },
+      {
+        "claim": "Consumer mobility revenue up 9.4% YoY",
+        "status": "verified",
+        "source": "https://allpress.in/article/645dc11adae6.html",
+        "note": "₹2,455.6 crore, also up 7.6% QoQ. The script's line that 4G 'is starting to work' is our reading of this growth. The sources do not say it."
+      },
+      {
+        "claim": "Total expenses up 8.8% YoY to about ₹7,732 crore, driven by depreciation and amortisation, network and employee costs",
+        "status": "verified",
+        "source": "https://allpress.in/article/645dc11adae6.html",
+        "note": "₹7,732.7 crore. Neither source gives a separate depreciation figure, so the script does not use a number for depreciation."
+      },
+      {
+        "claim": "4G rollout added capex and depreciation before it lifted overall revenue",
+        "status": "verified",
+        "source": "https://allpress.in/article/645dc11adae6.html",
+        "note": "This is the article's own framing. The script keeps it general because the loss also comes from falling fibre revenue and higher staff costs, not only 4G."
+      },
+      {
+        "claim": "BSNL ARPU about ₹108 vs Airtel ₹271",
+        "status": "verified",
+        "source": "https://tele.net.in/national-news/bsnl-announces-results-for-q2-fy27-12819139",
+        "note": "These are ARPU figures quoted in the reports (Jio ₹218.8, Vi ₹198). They may cover slightly different periods. Show on screen as 'approx, as reported'."
+      },
+      {
+        "claim": "Taxpayer / government has funded BSNL before",
+        "status": "verified",
+        "source": "https://allpress.in/article/645dc11adae6.html",
+        "note": "Three revival packages total ₹3.22 trillion. There was also a ₹1,616.7 crore equity infusion for FY26 AGR dues. The ending is framed as what to watch, not a prediction."
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-19T17:22:50.838Z",
+    "writtenAt": "2026-11-19T17:23:42.353Z",
+    "edited": true
+  },
+  "jobId": "j20261119-225814"
+}

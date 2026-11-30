@@ -1,0 +1,46 @@
+{
+  "at": "2026-11-22T11:13:23.359Z",
+  "bundle": "bundle-f335c87fc04b",
+  "overall": 6.3,
+  "verdict": "fix",
+  "scores": {
+    "hook": 7,
+    "story": 7,
+    "visuals": 5,
+    "pacing": 6,
+    "clarity": 6,
+    "polish": 6
+  },
+  "notes": {
+    "hook": "Frame 0 shows the frozen ₹95.20, the −₹28 loss and a question. But Indian Oil is only a tiny logo, and 'sales UP' doesn't appear until 2 s.",
+    "story": "Strong contradiction: a loss, then the ₹30,100 Cr profit twist, then the refinery explanation. The ending works as 'what to watch'. S12–S13 (crude cools but the loss doesn't) slows things just before the end.",
+    "visuals": "Every scene is a dark card with no real photo. The ThePrint card at 0:19 is the only proof. Lots of empty space above the captions at 0:04, 0:22, 0:43 and 0:49. All scenes look alike.",
+    "pacing": "Several scenes hold the same layout for about 3 s (0:10/0:13, 0:22/0:25, 0:28/0:31, 0:43/0:46, 0:49/0:52, 0:55/0:57) with only small changes. In the middle the rhythm doesn't vary.",
+    "clarity": "At 0:07 the hero number '+18.7%' contradicts the spoken 'up 25%' and the +25.4% bar. Labels on the gauge and profit bars are too small to read on a phone.",
+    "polish": "Captions are clean and inside the safe zone. Source lines and labels on the cards (0:16, 0:28, 0:34, 0:55) are tiny, and the crossed-out text at 0:16 is unreadable."
+  },
+  "fixes": [
+    {
+      "where": "S02 / 0:07",
+      "problem": "The hero number reads +18.7% while the voice and caption say 'up 25%' and the bar shows +25.4%. Viewers will see a mismatch in the first 10 s.",
+      "fix": "Make the HeroNumber +25.4% (or change the line to match the real figure) so the big number, the bar and the voice all say the same thing."
+    },
+    {
+      "where": "S05 / 0:16 and S09 / 0:34",
+      "problem": "No real photos anywhere, and the reel needs at least 2 PhotoStage scenes. Both process cards are text-heavy flowcharts with tiny type.",
+      "fix": "Use PhotoStage for S05 (photo of a queue at an Indian fuel pump or a diesel tanker) and for S09 (photo of a refinery such as Jamnagar or Panipat), each with one big label: '₹40/L cheaper at the pump' and 'Their own refinery'."
+    },
+    {
+      "where": "S07 / 0:22 and S12–S13 / 0:43–0:52",
+      "problem": "₹570 Cr sits small in the upper third with empty bars, the gauge holds for about 6 s, and the −₹28→−₹27 card floats in an empty frame.",
+      "fix": "Make ₹570 Cr a full-frame HeroNumber with a running-total MoneyCounter. Merge S12 and S13 into one VersusSplit: 'Crude −19%' against 'Diesel loss −4%', with the 'World diesel stayed high' headline as a proof card."
+    },
+    {
+      "where": "S08 / 0:28–0:31",
+      "problem": "The profit bars are cramped and hold about 4 s with no change; company names and figures are unreadable.",
+      "fix": "Use BarChart with the Indian Oil, BPCL and HPCL logos and big ₹21,630 / ₹4,993 / ₹3,482 Cr labels, revealed one bar at a time, with ₹30,100 Cr landing last as a punch-in."
+    }
+  ],
+  "oneLine": "A strong contradiction story let down by look-alike dark cards, no real photos and a wrong +18.7% hero number at 0:07; fix those before rendering.",
+  "costUsd": 0.2769806
+}

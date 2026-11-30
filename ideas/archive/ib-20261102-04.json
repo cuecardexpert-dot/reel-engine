@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261102-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-02",
+    "story": "Odisha is trying to jump from mining metals to making the chips that depend on advanced materials",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Strategic Bet / Semiconductors",
+    "hook": "Odisha ko hum mining aur metals ke liye jaante hain. Ab state semiconductor pipeline $4.7 billion ke around bata raha hai—including India's first compound-semiconductor fab and advanced 3D glass packaging. Mines se chips tak jump ka logic kya hai?",
+    "mystery": "Why is a state known for mines and metals betting billions on silicon-carbide chips and advanced 3D packaging instead of competing head-on for conventional silicon fabs?",
+    "viral": "State identity reversal + $4.7B pipeline + SiC/3D packaging + EV/AI/defence relevance + India chip race",
+    "why": "Odisha says its semiconductor pipeline is about $4.7 billion. Five state-approved projects include SiC fabrication, advanced 3D glass packaging, memory modules and OSAT; two projects are among the 12 approved under the India Semiconductor Mission. RIR Power's SiC facility is nearing commercial production.",
+    "angle": "India's semiconductor opportunity is not only leading-edge CPU fabs. Compound semiconductors and advanced packaging serve EVs, power electronics, AI and defence, giving states a route to specialise in valuable layers of the chip stack rather than copying Gujarat's cluster exactly.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Odisha mine → silicon-carbide wafer → EV inverter → 3D chip package → AI server → $4.7B pipeline map",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "76e4215196ca",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.224Z",
+  "sheet": {
+    "id": "IB-20261102-04",
+    "row": 140,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 39 words"
+    ]
+  }
+}

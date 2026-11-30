@@ -1,0 +1,51 @@
+{
+  "_comment": "English (job language). `line` = caption (*x* = emphasis), `say` = what the voice reads. Voice: ai-male → am_michael 1.1×. Regenerate: node scripts/voiceover.mjs reel-016",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lines": {
+    "S01": {
+      "line": "In July and August, India's grid couldn't take *1.8 billion units* of solar and wind power.",
+      "say": "In July and August, India's grid couldn't take... one point eight billion units of solar and wind power!"
+    },
+    "S02": {
+      "line": "Yet its top power planner says: maybe *more coal*. How?",
+      "say": "Yet its top power planner says: maybe... more coal. How?"
+    },
+    "S03": {
+      "line": "Demand was on fire: *270 gigawatts* at peak in *July*.",
+      "say": "Demand was on fire: two hundred and seventy gigawatts at peak, in July!"
+    },
+    "S04": {
+      "line": "India planned *97 GW* of new coal by *2035*. Now the *CEA* chief says maybe *105*, or even *150*. His estimate, not a plan.",
+      "say": "India planned ninety seven gigawatts of new coal by twenty thirty five. Now the C E A chief says maybe one oh five... or even one fifty! His estimate, not a plan."
+    },
+    "S05": {
+      "line": "The answer is *the clock*. Solar peaks at *midday*.",
+      "say": "The answer is... the clock. Solar peaks at midday."
+    },
+    "S06": {
+      "line": "Transmission fell short, so the grid cut *4.2%* of solar.",
+      "say": "Transmission fell short, so the grid cut four point two percent of solar."
+    },
+    "S07": {
+      "line": "Batteries? Just *9.1 GWh* running. *151 GWh* still on tender.",
+      "say": "Batteries? Just nine point one gigawatt hours running. One fifty one... still on tender!"
+    },
+    "S08": {
+      "line": "The shortages came in the *evening*, after sunset.",
+      "say": "The shortages came in the evening... after sunset."
+    },
+    "S09": {
+      "line": "Then you need power *on command*. Today, that's *coal*.",
+      "say": "Then you need power on command. Today... that's coal."
+    },
+    "S10": {
+      "line": "India has *clean energy*. Not *clean power on demand*.",
+      "say": "India has clean energy. Not... clean power on demand."
+    },
+    "S11": {
+      "line": "Your evening power rides on *wires and batteries*. Watch those *151 GWh*.",
+      "say": "Your evening power rides on wires and batteries. Watch those one fifty one gigawatt hours."
+    }
+  }
+}

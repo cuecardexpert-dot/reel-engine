@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261114-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-14",
+    "story": "India audits 2,000+ recyclers after fake e-waste recycling certificates expose compliance loophole",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Business Mystery / Regulation",
+    "hook": "India mein purane phones aur appliances recycle karne ke certificates bik rahe the. Lekin investigation mein ek recycler ne recycling ki hi nahi. Toh companies ka green compliance paper par hi kaise ho gaya?",
+    "mystery": "How can electronics makers pay for recycling that may never happen?",
+    "viral": "Fake green compliance; paperwork versus physical reality",
+    "why": "Electronic waste, environmental safety and brand accountability",
+    "angle": "EPR credits require physical verification; electricity and machinery checks expose paper-only recycling",
+    "numbers": "",
+    "companies": "",
+    "visual": "E-waste pile → certificate → empty recycler → electricity audit",
+    "source1": "https://www.reuters.com/business/retail-consumer/india-orders-audit-electronic-waste-recyclers-catch-fake-compliance-2026-11-13/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d508e829f8eb",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.967Z",
+  "sheet": {
+    "id": "IB-20261114-01",
+    "row": 17
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

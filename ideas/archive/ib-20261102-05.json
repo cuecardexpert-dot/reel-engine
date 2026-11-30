@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261102-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-02",
+    "story": "Restaurants and airlines are getting another fuel-price hike while household LPG remains frozen",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Inflation",
+    "hook": "Restaurant ka 19-kg LPG cylinder ₹2,820 ho gaya. Jet fuel fourth straight month mehenga. But household LPG price unchanged. Same global energy shock consumer tak directly kyun nahi aa raha—but restaurant aur airline tak aa raha hai?",
+    "mystery": "Why are commercial LPG and jet fuel getting repeated price hikes while household LPG, petrol and diesel stay unchanged?",
+    "viral": "Restaurant + airfare + household-budget relatability + two-price-system mystery + inflation transmission",
+    "why": "From Nov 1, commercial LPG rose ₹10 to ₹2,820 per 19-kg cylinder and ATF rose ₹1.37/litre to ₹138.50, the fourth straight monthly ATF increase. Domestic 14.2-kg LPG, petrol and diesel prices were unchanged.",
+    "angle": "Energy inflation can be transmitted unevenly. Commercial users may face benchmark-linked repricing sooner, while household/administered prices can be held stable, shifting pressure into restaurant margins, airline fares or oil-company/government balance sheets instead of the household bill immediately.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Restaurant LPG cylinder ↑ → airplane fuel gauge ↑ → household LPG price flat → arrows showing where inflation moves instead",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "7205cc8af0e7",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.227Z",
+  "sheet": {
+    "id": "IB-20261102-05",
+    "row": 141,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

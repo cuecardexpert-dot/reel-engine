@@ -1,0 +1,49 @@
+{
+  "id": "nodate-garmin-enduro-4-claims-up-to-90-day-battery",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Garmin Enduro 4 claims up to 90-day battery",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Wearables / Battery",
+    "hook": "Smartwatch battery problem solve ho chuka hai… but there’s a catch.",
+    "mystery": "How can one smartwatch last months while others need frequent charging?",
+    "viral": "Huge number + Apple/Garmin comparison + battery pain",
+    "why": "Battery life reflects product philosophy and display/connectivity trade-offs.",
+    "angle": "Long battery life is often a design choice, not magic.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Apple Watch charge loop → Garmin 90-day claim → MIP display trade-off",
+    "source1": "TechRadar",
+    "source2": "Garmin product materials",
+    "caveats": "",
+    "notes": "Claim depends on solar/usage assumptions.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "458be4fd6db3",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261023-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-23",
+    "story": "KFC India's operator cut its loss by using cheaper meal deals even while restaurant costs stayed high",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "explainer",
+    "category": "Business Mystery / Restaurant Pricing",
+    "hook": "Restaurant ka cost high hai. Normal instinct: price badhao. KFC India operator ne opposite kiya—discounted meal deals push kiye, demand improve hui aur quarterly loss smaller hua. Cheaper meal se business better kaise hota hai?",
+    "mystery": "How can a restaurant chain improve its economics by selling cheaper meals when food, rent and labour costs are still elevated?",
+    "viral": "KFC familiarity + cheaper-price paradox + value meals + inflation + restaurant traffic economics",
+    "why": "Sapphire Foods India, operator of KFC and Pizza Hut outlets, reported a smaller quarterly loss as higher sales supported by discounted meal offers helped offset elevated operating costs.",
+    "angle": "Restaurants have high fixed costs. A cheaper bundle can sacrifice margin per order but improve store traffic and utilisation enough to spread rent, staff and kitchen costs across more transactions; the key question is whether volume offsets discounting.",
+    "numbers": "",
+    "companies": "",
+    "visual": "KFC meal price ↓ → customer queue ↑ → kitchen utilisation ↑ → fixed-cost pie divided across more orders → loss narrows",
+    "source1": "",
+    "source2": "",
+    "caveats": "Need exact sales/traffic and same-store metrics before scripting a causal 10/10 version; Reuters attributes improvement partly to discounted meal offers.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "74021a67b870",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.148Z",
+  "sheet": {
+    "id": "IB-20261023-06",
+    "row": 86,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

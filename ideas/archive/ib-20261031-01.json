@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261031-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-31",
+    "story": "Omron opened its first India factory to reduce Vietnam dependence—but local manufacturing will not make its BP monitors cheaper",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Strategic Bet / Healthcare Manufacturing",
+    "hook": "Omron ne Chennai mein apni first India factory open ki. India mein 300 million+ people hypertension ke saath live karte hain, but home BP monitor penetration below 5%. Factory India aa gayi—phir bhi company price cut nahi karegi. Toh local manufacturing ka real goal cheap product hai hi nahi?",
+    "mystery": "Why manufacture BP monitors in India if the company does not plan to cut prices—and why can India become a global production base anyway?",
+    "viral": "300M+ hypertension + below-5% home penetration + first India factory + Vietnam diversification + no-price-cut contradiction",
+    "why": "Omron Healthcare opened its first Indian factory in Chennai, targeting about 3 million units annually by 2028. It wants to reduce reliance on Vietnam, grow India's underpenetrated home BP-monitor market and eventually supply Europe from India.",
+    "angle": "Local manufacturing is not always primarily about cheaper consumer prices. It can be about supply-chain resilience, market access, localisation and creating a second export base; India can be both the demand opportunity and the diversification hedge.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Vietnam factory → single-source risk → Chennai factory → 300M hypertension → <5% home monitors → 3M units/year → Europe export arrow → price tag unchanged",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "b72e9c71702e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.205Z",
+  "sheet": {
+    "id": "IB-20261031-01",
+    "row": 127,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 49 words"
+    ]
+  }
+}

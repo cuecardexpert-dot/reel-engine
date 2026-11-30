@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261024-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-24",
+    "story": "Zetwerk's orders are growing—but fulfilling more manufacturing orders can consume more cash",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Model / Manufacturing Working Capital",
+    "hook": "Zetwerk ka FY26 revenue ₹15,913 crore—40% up. Manufacturing order book ₹12,370 crore—43% up. Sounds great. Phir operations ne ₹682 crore cash consume kyun kiya? Manufacturing mein more orders kabhi-kabhi cash problem kyun ban jaate hain?",
+    "mystery": "Why can winning more manufacturing orders make a fast-growing company need more cash instead of generating more cash?",
+    "viral": "Make-in-India + IPO + ₹15,913cr revenue + order-book paradox + hidden working-capital lesson",
+    "why": "Zetwerk FY26 revenue rose 40.4% to ₹15,913 crore and its manufacturing order book rose 43.3% to ₹12,370 crore, while operating cash outflow widened to ₹682 crore. It listed on Oct 23 and ended below its IPO price after an initial premium.",
+    "angle": "Manufacturing growth can consume working capital: materials and suppliers may need paying before customers pay after delivery or milestones. Scale is valuable only if the company can convert orders and accounting revenue into cash efficiently.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹12,370cr order book → buy metal/pay supplier → factory → delivery → customer pays later → cash gap ₹682cr → IPO",
+    "source1": "",
+    "source2": "",
+    "caveats": "FY26 net loss includes large exceptional/non-cash items, so the Reel should focus on working capital and cash conversion rather than sensationalising the ₹1,606cr reported loss.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1c9250ae553d",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.154Z",
+  "sheet": {
+    "id": "IB-20261024-04",
+    "row": 91,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

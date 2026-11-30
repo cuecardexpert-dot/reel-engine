@@ -1,0 +1,49 @@
+{
+  "id": "nodate-gopro-falls-to-3-while-dji-insta360-reach-93",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "GoPro falls to ~3% while DJI + Insta360 reach ~93%",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Cameras / Creator Tech / Failure",
+    "hook": "Action camera bolte hi GoPro yaad aata tha. Phir GoPro apni hi category kaise haar gaya?",
+    "mystery": "How did the company that defined action cameras lose its own category?",
+    "viral": "Famous fallen brand + huge numbers + nostalgia + competition",
+    "why": "Creator cameras expanded beyond rugged action cams into 360, pocket gimbal and AI-assisted formats.",
+    "angle": "GoPro may have lost not just to better products but to a market whose definition changed.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old GoPro footage → DJI/Insta360 → 73/20/3 market-share bars",
+    "source1": "IDC / FT reporting",
+    "source2": "GoPro investor materials",
+    "caveats": "",
+    "notes": "Record-this-today winner from Oct 13 scan.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "213782add3f7",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

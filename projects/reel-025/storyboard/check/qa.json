@@ -1,0 +1,39 @@
+{
+  "at": "2026-11-23T02:30:50.388Z",
+  "theme": "newsprint",
+  "key": "4ea2a587124a24ee",
+  "startKey": "4ea2a587124a24ee",
+  "errors": [
+    "logo missing for \"IndiGo\" (run: node scripts/logo-fetch.mjs \"IndiGo\")",
+    "S01: overlap: text covered by another element (move it to empty space, never on top) — \"34%\" under a photo/image at [87,486,993,1000]",
+    "S01: overlap: text covered by another element (move it to empty space, never on top) — \"IndiGo A320neo\" under \"₹1,879 Cr LOSS?\" at [108,983,293,1014]",
+    "S01: overlap: text runs across the edge of a card/photo that is not its own — \"IndiGo A320neo\" half on \"₹1,879 Cr LOSS?\" at [108,983,293,1014]",
+    "S05: text touches the frame edge (keep 40+ px from both sides) — \"29 Oct 2026\" at [905,51,1061,88]",
+    "S05: text touches the frame edge (keep 40+ px from both sides) — \"CEO Willie Walsh, at the Q2 FY27 results briefing\" at [54,668,1045,721]",
+    "S06: overlap: text covered by another element (move it to empty space, never on top) — \"~₹5,960 Cr\" under \"+67%\" at [485,578,735,637]",
+    "S06: overlap: text runs across the edge of a card/photo that is not its own — \"~₹5,960 Cr\" half on \"+67%\" at [485,578,735,637]",
+    "S08: overlap: text covered by another element (move it to empty space, never on top) — \"₹724\" under a box at [636,803,792,889]",
+    "S08: overlap: text covered by another element (move it to empty space, never on top) — \"the rupee's cost\" under \"IT'S THE RUPEE\" at [585,674,843,717]",
+    "S08: overlap: text runs across the edge of a card/photo that is not its own — \"IT'S THE RUPEE\" half on a box at [102,693,586,806]",
+    "S06: no visual change for 5.1s (keep a beat every 2–5 s: build, swap, zoom, counter)",
+    "S08: no visual change for 5.3s (keep a beat every 2–5 s: build, swap, zoom, counter)",
+    "S09: no visual change for 7.5s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "on camera 33%: aim for 35–50% with face \"You on camera\" (A/S scenes at the question after the hook, the turns, the \"for you\" beat and the ending)",
+    "no turn for 17s from 33s: consider a re-hook (\"but…\", a question, a new number)",
+    "script review says REVISE (hook 8, story 7, clarity 6): S09: ₹1,333 crore forex cost and a ₹724 crore ex-forex loss don't subtract from ₹1,879 crore (that would leave ₹546 crore). On screen it looks like a maths error, and the basis isn't in the brief.",
+    "S01: overlap: a label/stamp sits on a photo (place it in empty space beside it) — \"₹1,879 Cr LOSS?\" on a photo at [168,867,855,1024]",
+    "S01: content fills 62% of the band above the captions; 70%+ reads as full frame",
+    "S02: overlap: text runs across the edge of a card/photo that is not its own — \"IndiGo quarterly results (PTI, 29 Oct 20\" half on \"Net loss₹1,879 Crone quarter\" at [202,1290,878,1330] (mid-scene, 35% in)",
+    "S02: content fills 66% of the band above the captions; 70%+ reads as full frame",
+    "S06: content fills 64% of the band above the captions; 70%+ reads as full frame",
+    "S09: content fills 65% of the band above the captions; 70%+ reads as full frame",
+    "S01: the hook scene holds 5.5 s; keep S01 to 2–4 s and change the picture in S02"
+  ],
+  "story": [
+    "hook 9/10: \"34% more per km from you. Yet IndiGo is losing. Why?\"",
+    "hook options: H1 9 · H2 9 · H3 9",
+    "re-hooks: 6 turns · longest gap 17s"
+  ]
+}

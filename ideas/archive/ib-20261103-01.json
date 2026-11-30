@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261103-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-03",
+    "story": "ITC raised cigarette prices after a tax shock—revenue jumped 46% but profit still fell 20%",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Tax Economics",
+    "hook": "ITC ka revenue 46% jump hua. Sounds fantastic. But profit 20% gira—and cigarette business ka profit more than 25% down. Reason? Tax hike ke baad prices badhe, demand weak hui. Price badhao toh revenue up—but profit down kaise?",
+    "mystery": "How can ITC's total revenue jump 46% while its main profit engine—cigarettes—gets hit hard enough to pull overall profit down 20%?",
+    "viral": "ITC familiarity + revenue-up/profit-down contradiction + cigarette tax + price elasticity + FMCG diversification",
+    "why": "ITC reported Q2 profit down 20% to about ₹4,137 crore while total revenue rose 46% to about ₹28,318 crore. Cigarette profit fell more than a quarter after an excise-duty increase led to industry-wide price hikes and weaker volumes; raw-material costs rose 15%.",
+    "angle": "A tax can hit a high-margin cash engine through both demand and cost while other lower-margin businesses keep headline revenue growing. Revenue mix matters more than the top-line growth number.",
+    "numbers": "",
+    "companies": "",
+    "visual": "ITC cigarette pack → tax stamp ↑ → price tag ↑ → volume ↓ → cigarette profit -25%+ → total revenue +46% → overall profit -20%",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "082f7ac03df5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.228Z",
+  "sheet": {
+    "id": "IB-20261103-01",
+    "row": 142,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 38 words"
+    ]
+  }
+}

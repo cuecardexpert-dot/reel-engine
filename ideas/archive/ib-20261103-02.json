@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261103-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-03",
+    "story": "Petronet has a 20-year Qatar LNG contract—but around 90 cargoes are still stuck in a delivery backlog",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Energy Security",
+    "hook": "Petronet ka Qatar ke saath 7.5 million-tonne annual LNG contract hai—and deal 2048 tak renewed hai. Sounds like supply secured. But around 75–80 cargoes current conflict se delayed hain, plus older backlog mila kar at least 90. Long-term contract energy security guarantee kyun nahi karta?",
+    "mystery": "If India has a long-term LNG contract with Qatar, how can dozens of contracted cargoes still fail to arrive on time?",
+    "viral": "90-cargo backlog + Qatar/India + Strait of Hormuz + long-term-contract paradox + energy-security stakes",
+    "why": "Petronet says 75–80 Qatar LNG cargoes have been delayed during the Middle East conflict under force majeure, on top of 15–16 older undelivered cargoes from 2015–16. Contract terms allow delayed deliveries through April 2029; the core supply agreement has been renewed through 2048.",
+    "angle": "Energy security has layers: a signed contract secures commercial entitlement, but shipping routes, force majeure, geopolitics and terminal capacity determine whether molecules physically arrive when needed.",
+    "numbers": "",
+    "companies": "",
+    "visual": "2048 contract scroll → LNG tanker route through Hormuz → force majeure stamp → 90 cargo icons queue → Dahej terminal → diversification map",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "39bcb7e1862e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.231Z",
+  "sheet": {
+    "id": "IB-20261103-02",
+    "row": 143,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 45 words"
+    ]
+  }
+}

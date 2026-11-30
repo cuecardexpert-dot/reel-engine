@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-20T15:31:34.590Z",
+      "file": "projects/reel-019/renders/v1-cloud.mp4",
+      "overall": 3.9,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 3,
+        "story": 4,
+        "visuals": 4,
+        "pacing": 4,
+        "clarity": 5,
+        "polish": 5
+      },
+      "notes": {
+        "hook": "At 0.1 s the frame is blank apart from a tiny source line. ¥220 for a Japanese app has no Indian stake, no question and no hook in the voice. English voice instead of the Hinglish default.",
+        "story": "India shows up only at 1:07, and only as 'this app isn't sold in India'. The open loop 'who broke it' is answered at 0:37 in jargon. The ending is useful advice but has no stakes or twist.",
+        "visuals": "Mostly small cards floating on empty pastel space (0:22, 0:37, 0:43–0:49, 1:04). No Aeon, Kaspersky or Google logos. The notice is a mock card, not a real screenshot.",
+        "pacing": "¥220 holds from 0–9 s. The terminal card barely changes from 0:43–0:49. 1:04 is an empty frame. 80 s is too long for one feature-bug story.",
+        "clarity": "Sources are shown, which is good. But Device Admin, 'new SDK', wipeData and the 'main user' would lose a typical viewer. ₹130 is approximate and the yen ticks ¥211→¥220.",
+        "polish": "The FEATURE BROKEN stamp covers the ₹130 line (0:07) and ANTI-THEFT covers the rupee subline (1:10). Source text is unreadably small. Captions are clean and stay in safe zones."
+      },
+      "best": [
+        "Real, sourced proof chain: Aeon's notice, Android developer docs and Kaspersky's help page each named on screen",
+        "The 'Before you renew' checklist (1:13–1:19) gives an Indian Android user a concrete action plus the free Find Hub alternative"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:03",
+          "problem": "The first frame is blank, and the hook is a Japanese price with no Indian stake or question. Viewers will scroll.",
+          "fix": "Open on the S11 stake: 'Paying ₹ for phone anti-theft? On Android 14 the wipe may not work.' Show the Kaspersky/Aeon 'wipe fails' card fully drawn at frame 1 and rescore the hook to 8+. Re-voice in Hinglish (hm_omega)."
+        },
+        {
+          "where": "S06–S07 / 0:37–0:52",
+          "problem": "Jargon (Device Admin, SDK, wipeData, main user) in a mostly empty frame. The terminal mockup is small and static for about 9 s.",
+          "fix": "Cut to one plain line: 'Google locked the old wipe button that these apps used'. Show it as a full-frame BeforeAfter (Android 13 wipes ✓ / Android 14 locks ✗) with Android version logos. Trim about 8 s."
+        },
+        {
+          "where": "S03, S08, S10 / 0:16, 0:55, 1:07–1:10",
+          "problem": "No real artefacts or logos, and the stamps overlap the text at 0:07 and 1:10.",
+          "fix": "Add logo-fetch logos for Aeon, Kaspersky and Google Find Hub, and replace the mock notice with a real screenshot of the Aeon notice and the Kaspersky help page. Move the FEATURE BROKEN and ANTI-THEFT stamps so they don't cover the sublines. Fill 1:04 with the 'keep or drop' decision card."
+        }
+      ],
+      "oneLine": "A Japanese app's bug notice dressed up as Indian business. Nobody in India stops scrolling for ¥220.",
+      "costUsd": 0.23988120000000002,
+      "frames": "projects/reel-019/review/v1/frames.jpg"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nodate-android-ai-scam-detection",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Android AI scam detection",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Consumer Security / AI",
+    "hook": "Scammer call kare aur phone khud warning de?",
+    "mystery": "Can an AI detect a scam while the conversation is happening?",
+    "viral": "Fear + useful demo",
+    "why": "Scams are relatable and costly",
+    "angle": "Real-time detection versus false positives",
+    "numbers": "",
+    "companies": "",
+    "visual": "Call → warning → detection",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "0d89d94f985c",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

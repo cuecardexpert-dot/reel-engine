@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261102-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-02",
+    "story": "India is taxing diesel and jet-fuel exports harder while removing the petrol export levy entirely",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Energy Policy",
+    "hook": "Same refinery. Same crude oil. But government ne diesel export duty ₹11.50/litre kar di, ATF ₹11/litre—and petrol export duty zero. Agar goal domestic fuel availability hai, teen fuels ko opposite direction mein kyun treat kiya ja raha hai?",
+    "mystery": "Why would India make diesel and jet-fuel exports more expensive while simultaneously making petrol exports cheaper?",
+    "viral": "Petrol/diesel universality + opposite tax moves + refinery economics + war/energy-security tension + policy mystery",
+    "why": "Effective Nov 1, India raised diesel export duty from ₹8.50 to ₹11.50/litre and ATF duty from ₹10.50 to ₹11/litre, while scrapping the ₹2.50/litre petrol export levy. The levies were introduced during the West Asia crisis to discourage exports and protect domestic availability.",
+    "angle": "Export taxes can steer refinery output toward domestic markets without directly controlling production. Different fuel balances allow the government to discourage exports where domestic supply is tighter while relaxing levies where petrol availability is more comfortable.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Refinery barrel → splits into petrol/diesel/ATF → petrol tax ₹2.50→0, diesel ₹8.50→₹11.50, ATF ₹10.50→₹11 → India vs export arrows",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "6ccc8173efb6",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.221Z",
+  "sheet": {
+    "id": "IB-20261102-02",
+    "row": 138,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 38 words"
+    ]
+  }
+}

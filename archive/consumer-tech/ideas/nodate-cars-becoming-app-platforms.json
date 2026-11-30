@@ -1,0 +1,49 @@
+{
+  "id": "nodate-cars-becoming-app-platforms",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Cars becoming app platforms",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Automotive Tech",
+    "hook": "Car ab sirf gaadi nahi, app platform kyun ban rahi hai?",
+    "mystery": "Why is the car dashboard becoming a software platform?",
+    "viral": "Cars + apps + lock-in",
+    "why": "Drivers increasingly depend on infotainment software",
+    "angle": "App ecosystems can create recurring control",
+    "numbers": "",
+    "companies": "",
+    "visual": "Dashboard → apps → subscriptions",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "6d9ebd606940",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

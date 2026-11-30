@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-11",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "Apple is cutting India-bound standard iPhone 17 production after a 20% price hike—but Pro demand is holding up",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Electronics Pricing",
+    "hook": "iPhone 17 ka India price ₹82,900 se ₹99,900 ho gaya. Demand weak hui, Apple India-bound production cut kar raha hai. Strange part? Kuch buyers cheaper phone par nahi—aur expensive Pro models ki taraf ja rahe hain. Why?",
+    "mystery": "Why would a 20% price increase hurt Apple's mainstream iPhone while some Indian buyers simultaneously move toward even more expensive Pro models?",
+    "viral": "iPhone familiarity + ₹17k price jump + price-sensitive India + premiumisation paradox + refurbished/older-phone shift",
+    "why": "ET reports Apple is cutting India-bound standard iPhone 17 production after its 256GB price rose 20.5% to ₹99,900; capacity can shift to exports, while Pro demand remains firmer and some consumers are deferring purchases or choosing older/refurbished models.",
+    "angle": "A price hike can hollow out the middle: value-conscious buyers trade down or wait, while committed premium buyers spend a little more for Pro—creating polarisation rather than a simple demand decline.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹82,900 → ₹99,900 → base-model demand ↓ → buyer splits: wait/refurbished vs Pro → factory output redirected to exports",
+    "source1": "",
+    "source2": "",
+    "caveats": "Production/demand details are sourced to people and retailers cited by ET; Apple did not comment. Keep separate from Consumer Tech tracker despite cross-category relevance.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a1b3ba748927",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.096Z",
+  "sheet": {
+    "id": "IB-20261017-11",
+    "row": 47,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

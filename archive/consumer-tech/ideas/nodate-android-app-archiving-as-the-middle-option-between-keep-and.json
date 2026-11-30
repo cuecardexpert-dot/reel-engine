@@ -1,0 +1,49 @@
+{
+  "id": "nodate-android-app-archiving-as-the-middle-option-between-keep-and",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Android app archiving as the middle option between keep and delete",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Apps / Storage",
+    "hook": "Phone storage full ho toh app delete karna hi kyun? Android ke paas third option hai.",
+    "mystery": "Why delete an app completely when Android can archive most of it?",
+    "viral": "Hidden feature + usefulness + saves",
+    "why": "Makes storage management less destructive for apps used only occasionally.",
+    "angle": "Useful hidden features can outperform news because people save and immediately try them.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Storage full → Archive → icon remains → quick restore",
+    "source1": "Android Police",
+    "source2": "Android feature documentation",
+    "caveats": "",
+    "notes": "Evergreen/useful rather than breaking news.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "4ee86174d965",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

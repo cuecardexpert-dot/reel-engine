@@ -1,0 +1,49 @@
+{
+  "id": "nodate-google-wallet-on-iphone-without-tap-to-pay",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Google Wallet on iPhone without tap-to-pay",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Digital Wallets / Apple",
+    "hook": "Google Wallet iPhone par aa gaya… tap-to-pay ke bina?",
+    "mystery": "Why launch a wallet on iPhone without contactless payments?",
+    "viral": "Apple vs Google + contradiction",
+    "why": "Wallets include passes and receipts, not just NFC",
+    "angle": "Platform competition extends beyond tap payments",
+    "numbers": "",
+    "companies": "",
+    "visual": "Wallet → NFC terminal",
+    "source1": "Google official announcement",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8928afcddcf1",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

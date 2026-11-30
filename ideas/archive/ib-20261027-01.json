@@ -1,0 +1,55 @@
+{
+  "id": "ib-20261027-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-27",
+    "story": "Tata Communications is spending up to $450 million on 10,000 km of fibre because AI data centres need a network between the GPUs",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Strategic Bet / AI Infrastructure",
+    "hook": "AI race mein sab GPUs aur data centres ki baat karte hain. Tata Communications ab up to $450 million sirf 10,000 km fibre par spend kar raha hai. Kyun? Because AI ka hidden bottleneck chip ke andar nahi—data centres ke beech ho sakta hai.",
+    "mystery": "If AI compute lives inside data centres, why is Tata spending billions on fibre outside them—and can connectivity become the next AI bottleneck?",
+    "viral": "AI hype + Tata + $450M + 10,000km physical network + hidden infrastructure reveal",
+    "why": "Tata Communications plans a 10,000-km AI-ready fibre network connecting Mumbai, Pune, Hyderabad, Chennai and later other data-centre hubs, with investment of $400-450 million over three to five years.",
+    "angle": "AI infrastructure is a stack: chips need power and cooling, but distributed compute also needs enormous low-latency bandwidth. As data centres proliferate, the network connecting them can become a valuable toll road.",
+    "numbers": "",
+    "companies": "",
+    "visual": "AI chatbot → GPU rack → zoom out to separate data centres → 10,000km fibre map → latency meter → $450M investment",
+    "source1": "",
+    "source2": "",
+    "caveats": "Investment is planned/phased, not already fully deployed. Avoid confusing data-centre compute capacity with fibre-network capacity.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "72343db49f56",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.175Z",
+  "sheet": {
+    "id": "IB-20261027-01",
+    "row": 106,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 44 words",
+      "Story is 23 words"
+    ]
+  }
+}

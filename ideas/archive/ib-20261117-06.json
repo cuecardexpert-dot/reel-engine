@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261117-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "SEBI forms panel to simplify IPO and capital-raising rules while balancing investor protection",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 88,
+    "type": "story",
+    "category": "Regulation / Capital Markets",
+    "hook": "IPO rules simplify karne ke liye SEBI ne nayi committee banayi. Lekin kam paperwork aur investor protection dono ek saath kaise?",
+    "mystery": "Can fundraising be made easier without weakening investor disclosures?",
+    "viral": "Regulation tradeoff; hidden compliance costs; investor protection dilemma",
+    "why": "Indian founders and investors face changing capital market entry costs",
+    "angle": "Duplicative compliance may be reduced while retaining substantive disclosures, but no reforms enacted yet",
+    "numbers": "",
+    "companies": "",
+    "visual": "IPO filing stack versus streamlined disclosures; committee announcement",
+    "source1": "https://timesofindia.indiatimes.com/business/india-business/sebi-panel-to-review-fund-raising-rules/articleshow/135907055.cms",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "6390620fa9c1",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.306Z",
+  "sheet": {
+    "id": "IB-20261117-06",
+    "row": 207,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 21 words"
+    ]
+  }
+}

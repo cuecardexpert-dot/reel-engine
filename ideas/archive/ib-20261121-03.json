@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261121-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "SEBI proposes dropping 2023 offshore fund rules after nearly $50 billion equity outflows",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 95,
+    "type": "breaking",
+    "category": "Regulation / Markets",
+    "hook": "Lagbhag $50 billion foreign outflow ke baad SEBI investor disclosure rules relax kyun karna chahta hai?",
+    "mystery": "Why relax offshore fund transparency requirements while seeking foreign capital?",
+    "viral": "Transparency versus foreign money",
+    "why": "Foreign investment flows affect Indian markets and the rupee.",
+    "angle": "Ownership transparency competes with compliance costs for concentrated offshore funds.",
+    "numbers": "2023: additional disclosure rules introduced; Jan 2025–Oct 2026: nearly $50 billion outflows; Nov 2026: nearly $12 billion inflows",
+    "companies": "SEBI, Foreign Portfolio Investors",
+    "visual": "Fund ownership layers against capital-flow arrows",
+    "source1": "https://www.reuters.com/legal/government/indias-markets-regulator-proposes-removing-additional-disclosure-requirements-2026-11-20/",
+    "source2": "",
+    "caveats": "Only a proposal; outflows cannot be causally attributed to the rule.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-03",
+    "row": 231,
+    "missing": true
+  },
+  "hash": "17fc8da37dbf",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.339Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

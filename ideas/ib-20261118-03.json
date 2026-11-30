@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261118-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-18",
+    "story": "Yotta's ₹2,948 crore AI data-centre loan comes with a catch: promoter must eventually own Nvidia GPUs",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 83,
+    "type": "explainer",
+    "category": "Business Mystery",
+    "hook": "AI data centre banane ke liye ₹2,948 crore loan mila… lekin bank ne Nvidia chips ki ownership par unusual condition kyun rakhi?",
+    "mystery": "Why would a lender require the data-centre promoter to own the AI chips that customers initially rent?",
+    "viral": "GPU collateral, obsolescence and lender risk in AI infrastructure finance",
+    "why": "India's AI infrastructure ambitions and debt-funded GPU expansion",
+    "angle": "GPU hardware is fast-depreciating collateral; ownership and cash-flow covenants matter",
+    "numbers": "",
+    "companies": "",
+    "visual": "Data centre → Nvidia GPUs → loan covenant visual",
+    "source1": "https://www.livemint.com/companies/news/as-yotta-debt-crosses-1-4b-with-new-iifcl-loan-for-noida-dc-lenders-grow-wary/amp-11794711701363.html",
+    "source2": "https://www.reuters.com/world/india/indias-yotta-targets-jan-march-2027-ipo-seeks-up-15-billion-amid-ai-boom-2026-09-02/",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "f883854dbc23",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.988Z",
+  "sheet": {
+    "id": "IB-20261118-03",
+    "row": 29
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 22 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

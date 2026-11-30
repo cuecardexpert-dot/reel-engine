@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261030-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-30",
+    "story": "Pine Labs is positioned to make money from the UPI fee that most payment apps spent years living without",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "story",
+    "category": "Business Model / Payments Monetisation",
+    "hook": "UPI ka superpower tha merchant ke liye almost zero fee. Pine Labs ke UPI payment value ka nearly two-thirds ₹2,000 se above hai—and new MDR framework exactly wahi transactions monetise kar sakta hai. Free payment rail suddenly revenue engine kaise ban sakti hai?",
+    "mystery": "UPI became huge by being almost free for merchants—so what changes when a payments-infrastructure company has nearly two-thirds of its UPI value above the new monetisation threshold?",
+    "viral": "UPI universality + free-to-paid contradiction + nearly two-thirds exposure + 6x profit + merchant economics",
+    "why": "Pine Labs Q2 profit rose more than sixfold to ₹38.57 crore and revenue rose 24% to ₹806 crore. Its largest digital-infrastructure/transaction segment grew 20.8%; the company says nearly two-thirds of its UPI gross transaction value is above ₹2,000 and could benefit from the proposed 0.4% MDR framework.",
+    "angle": "UPI's monetisation may finally create a direct revenue pool for payment infrastructure, but the winners may be companies concentrated in higher-value merchant transactions rather than apps with the most low-value payment frequency.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹0 UPI QR → Pine Labs terminal → transaction crosses ₹2,000 → 0.4% MDR appears → fee split across payment stack → profit engine",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3819b10261e2",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.199Z",
+  "sheet": {
+    "id": "IB-20261030-01",
+    "row": 122,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 43 words"
+    ]
+  }
+}

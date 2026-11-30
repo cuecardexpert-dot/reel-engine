@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-16",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "India's Account Aggregator rails can move financial data with consent—but the ecosystem still needs someone to pay",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 91,
+    "type": "story",
+    "category": "Business Model / Financial Data Infrastructure",
+    "hook": "India wants your bank, GST aur financial data consent ke saath easily move ho. Great. But Nandan Nilekani ne ek uncomfortable point raise kiya: Account Aggregators themselves need fee income. Free rail forever kaise chalegi?",
+    "mystery": "If Account Aggregators are supposed to make financial-data sharing easy and cheap, who pays to keep the infrastructure alive?",
+    "viral": "Digital-public-infrastructure familiarity + free-vs-sustainable paradox + credit access + hidden payer question",
+    "why": "Nandan Nilekani said Account Aggregators need a sustainable business model and fee income, and suggested data providers may also need compensation as the framework expands toward broader adoption.",
+    "angle": "Financial-data portability can create value for lenders and borrowers, but the infrastructure layer needs incentives; the long-term model may depend on who captures enough value from faster underwriting and data access to pay for the rail.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Bank/GST/ITR data icons → consent switch → AA pipe → lender decision → question mark over who pays the fee",
+    "source1": "",
+    "source2": "",
+    "caveats": "Excellent paradox but lower mass recognition than consumer brands; needs a concrete loan example.; This is a business-model question rather than a settled model; avoid implying a specific fee structure has already been adopted.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "870b0c7f39b5",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.105Z",
+  "sheet": {
+    "id": "IB-20261017-16",
+    "row": 52,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

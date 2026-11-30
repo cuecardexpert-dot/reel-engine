@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261104-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-04",
+    "story": "Marico profit rises 31% as raw-material share falls despite renewed input risk",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / FMCG",
+    "hook": "Marico sales around 13% up, profit 31% up. Raw material cost share 48.9% se 41.9%. Coconut price ke through hair-oil company ka profit kaise change hota hai?",
+    "mystery": "Why did Parachute maker's profit grow much faster than sales, and can it last?",
+    "viral": "Parachute familiarity; margin surprise; farm commodity",
+    "why": "Marico Q2 sales ₹3897cr, profit ₹550cr; raw material share fell, management warns new input pressure.",
+    "angle": "A branded FMCG product can remain highly exposed to agricultural input costs.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Coconut; Parachute bottle; raw-cost and profit bars",
+    "source1": "https://www.capitalmarket.com/markets/news/Hot-Pursuit/marico-consolidated-net-profit-rises-30-95-in-the-september-2026-quarter/1743177",
+    "source2": "https://m.economictimes.com/markets/stocks/earnings/marico-profit-jumps-31-flags-rising-input-costs-amid-west-asia-woes/articleshow/135478761.cms",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d01b175a6540",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.241Z",
+  "sheet": {
+    "id": "IB-20261104-04",
+    "row": 150,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 27 words"
+    ]
+  }
+}

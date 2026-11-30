@@ -1,0 +1,349 @@
+{
+  "id": "ib-20261121-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "Rooter doubles FY26 revenue to ₹170.4 crore while losses shrink 40%",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 97,
+    "type": "story",
+    "category": "Business Model / Gaming",
+    "hook": "Rooter ka revenue ₹170 crore hua; lekin gaming streams se zyada paisa kahaan ban raha hai?",
+    "mystery": "Is Rooter becoming a gaming marketplace rather than a livestreaming business?",
+    "viral": "Gaming monetisation reversal",
+    "why": "Indian gamers may fund a new digital-commerce channel beyond advertising.",
+    "angle": "In-game vouchers and gift cards may drive revenue; segment split remains undisclosed.",
+    "numbers": "FY26 operating revenue ₹170.4 crore; FY25 operating revenue ₹78.9 crore; FY26 net loss ₹19.2 crore; FY25 net loss ₹32 crore",
+    "companies": "Rooter",
+    "visual": "Stream-to-voucher checkout with expense waterfall",
+    "source1": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+    "source2": "",
+    "caveats": "Commerce mix inferred from expenses; segment split undisclosed.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "script-ready",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-21T16:53:51.894Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-21T16:55:28.466Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-21T17:09:46.488Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-21T17:12:34.253Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-01",
+    "row": 229,
+    "missing": true
+  },
+  "hash": "224d55c54df0",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.334Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-21T16:53:51.894Z",
+    "event": "On 20 Nov 2026 Entrackr reported Rooter's FY26 (year to March 2026) financials, which it says it read from the company's financial statements. Operating revenue rose 2.2x to ₹170.4 crore from ₹78.9 crore in FY25, and net loss narrowed 40% to ₹19.2 crore from ₹32 crore. Cost of materials was 77% of expenses, which points to resale of in-game currency, vouchers and gift cards through Rooter Shop.",
+    "eventDate": "2026-11-20",
+    "premise": {
+      "holds": "partly",
+      "note": "Rooter's move toward gaming commerce is real, but 'is it becoming a marketplace?' is no longer an open mystery. The founder said in May 2025 that Rooter Shop was already about 70% of revenue. A sharper angle: in May 2025 management targeted 3–4x growth and EBITDA positivity by FY26. FY26 came in at about 2.2x growth, a -9.97% EBITDA margin and a ₹19.2 crore loss. Also, the FY25 revenue the company announced (₹82 crore) is higher than the ₹78.9 crore operating revenue in the statements."
+    },
+    "mechanism": "Rooter is using its livestreaming audience (BGMI, Free Fire and other mobile gamers) as a cheap way to sell in-game currency, vouchers and gift cards that it buys from publishers and distributors and resells through Rooter Shop. Resale is booked as gross revenue, so the top line grows fast while margins stay thin. Cost of materials (₹146.7 crore) ate most of FY26 revenue (₹170.4 crore), and Rooter spent ₹1.11 for every ₹1 earned. The loss shrank mainly through fixed-cost cuts (employee costs down 21%), not through rich margins.",
+    "claims": [
+      {
+        "claim": "FY26 operating revenue was ₹170.4 crore, up from ₹78.9 crore in FY25",
+        "kind": "unverified",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Only Entrackr reports it, citing financial statements it reviewed. It is probably correct, but no second outlet or MCA copy was found. Check against the MCA/Tofler filing before treating it as verified."
+      },
+      {
+        "claim": "Net loss narrowed about 40%, from ₹32 crore (FY25) to ₹19.2 crore (FY26)",
+        "kind": "unverified",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Same single source. The arithmetic is right (about a 40% cut)."
+      },
+      {
+        "claim": "Total expenses rose 69.5% to ₹189.7 crore; cost of materials ₹146.7 crore (3.4x, about 77% of expenses); employee costs ₹14.6 crore (down 21%); other costs about ₹28 crore",
+        "kind": "unverified",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Single source. FY25 values for these lines are not given explicitly."
+      },
+      {
+        "claim": "FY26 EBITDA margin -9.97%; ₹1.11 spent per ₹1 of operating revenue",
+        "kind": "unverified",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Entrackr's own calculation."
+      },
+      {
+        "claim": "Cost of materials is purchases of in-game currencies, vouchers and gift cards for resale through Rooter Shop",
+        "kind": "unverified",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Entrackr's inference ('likely comprises'). It is not a disclosed line item, and there is no segment split."
+      },
+      {
+        "claim": "Rooter Shop made up about 70% of revenue in FY25; brand monetisation and partnerships the other 30%",
+        "kind": "company-claim",
+        "source": "https://cxotoday.com/media-coverage/rooter-expands-into-gaming-commerce-records-120-yoy-revenue-growth-in-fy25/",
+        "note": "Founder & CEO Piyush, May 2025. Seen in search-result summaries; Business Today's article does not give the split. No FY26 split has been disclosed."
+      },
+      {
+        "claim": "FY25 revenue was ₹82 crore, up from ₹38 crore in FY24 (120% growth); losses cut 63%",
+        "kind": "company-claim",
+        "source": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28",
+        "note": "Announced by the company on 28 May 2025. The statements show FY25 operating revenue of ₹78.9 crore. The ₹82 crore figure probably includes other income or is unaudited, so use ₹78.9 crore."
+      },
+      {
+        "claim": "Targets: about 4x growth by FY26, a $90 million Rooter Shop GMV run rate by March 2026, and EBITDA positivity / profitability by FY26",
+        "kind": "forecast",
+        "source": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28",
+        "note": "Business Today has the 4x ARR and $90M GMV targets. The EBITDA-positive-by-FY26 target appears in search summaries of May 2025 coverage (e.g. CXOToday). Reported FY26 actuals miss the targets: about 2.2x revenue and a negative EBITDA margin."
+      },
+      {
+        "claim": "Average Rooter Shop user spends about ₹2,400 a month; 85 million+ gamers on the platform",
+        "kind": "company-claim",
+        "source": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28",
+        "note": "May 2025 company figures, not audited."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "₹170.4 crore",
+        "what": "operating revenue",
+        "period": "FY26",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹78.9 crore",
+        "what": "operating revenue",
+        "period": "FY25",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹19.2 crore",
+        "what": "net loss",
+        "period": "FY26",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹32 crore",
+        "what": "net loss",
+        "period": "FY25",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹189.7 crore",
+        "what": "total expenses (up 69.5% from ₹111.9 crore)",
+        "period": "FY26",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹146.7 crore",
+        "what": "cost of materials (about 77% of expenses, 3.4x YoY)",
+        "period": "FY26",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹14.6 crore",
+        "what": "employee benefit expenses (down 21%)",
+        "period": "FY26",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "-9.97%",
+        "what": "EBITDA margin",
+        "period": "FY26",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹1.11",
+        "what": "spent per ₹1 of operating revenue",
+        "period": "FY26",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹50.3 crore",
+        "what": "current assets",
+        "period": "as of March 2026",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913"
+      },
+      {
+        "value": "₹82 crore",
+        "what": "company-announced revenue (vs ₹78.9 crore operating revenue in statements)",
+        "period": "FY25",
+        "source": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28"
+      },
+      {
+        "value": "~70%",
+        "what": "Rooter Shop share of revenue (company claim)",
+        "period": "FY25",
+        "source": "https://cxotoday.com/media-coverage/rooter-expands-into-gaming-commerce-records-120-yoy-revenue-growth-in-fy25/"
+      },
+      {
+        "value": "$90 million",
+        "what": "targeted Rooter Shop GMV run rate (forecast)",
+        "period": "by March 2026",
+        "source": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28"
+      },
+      {
+        "value": "~₹2,400",
+        "what": "average monthly spend per Rooter Shop user (company claim)",
+        "period": "as of May 2025",
+        "source": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28"
+      }
+    ],
+    "companies": [
+      "Rooter"
+    ],
+    "sources": [
+      {
+        "url": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "title": "Rooter's revenue jumps over 2X to Rs 170 Cr in FY26, losses shrink 40% (Entrackr, 20 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28",
+        "title": "Rooter's gaming push pays off: FY25 revenue hits Rs 82 crore, user spends average Rs 2.4k a month (Business Today, 28 May 2025)",
+        "primary": false
+      },
+      {
+        "url": "https://cxotoday.com/media-coverage/rooter-expands-into-gaming-commerce-records-120-yoy-revenue-growth-in-fy25/",
+        "title": "Rooter Expands into Gaming Commerce; Records 120% YoY Revenue Growth in FY25 (CXOToday)",
+        "primary": false
+      },
+      {
+        "url": "https://www.buzzincontent.com/insight/rooter-reports-10-million-revenue-for-fy25-eyes-further-growth-through-gaming-commerce-9313569",
+        "title": "Rooter reports $10 million revenue for FY25, eyes further growth through gaming commerce (Buzzincontent)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "The FY26 figures come from a single outlet (Entrackr) citing financial statements. No MCA filing copy or second outlet was found.",
+      "Rooter has not disclosed an FY26 segment split. Rooter Shop's share is known only from the founder's FY25 claim (about 70%).",
+      "It is unknown whether Rooter Shop sales are booked gross (full voucher value) or net (commission). This changes how 'doubling revenue' should be read.",
+      "Whether the $90 million GMV run rate target for March 2026 was hit is undisclosed.",
+      "Why the company's announced ₹82 crore FY25 revenue differs from the ₹78.9 crore operating revenue (other income? unaudited?) is not explained.",
+      "The legal entity name was not confirmed in the sources read.",
+      "There is no company statement on the FY26 results; management's explanation of the missed EBITDA-positive target is unknown."
+    ],
+    "verdict": "weak",
+    "verdictNote": "The story is plausible and makes a strong reel angle ('revenue doubled, but each ₹1 of sales costs ₹1.11 and the FY26 profitability promise was missed'). But every FY26 number rests on one Entrackr report, and the marketplace mystery was already answered by the company in 2025. Confirm the figures from the MCA/RoC filing or a second outlet and it becomes a go.",
+    "model": "default",
+    "doneAt": "2026-11-21T16:55:28.465Z",
+    "basedOn": "224d55c54df0"
+  },
+  "draft": {
+    "title": "Rooter more than doubled revenue. Why is it still losing money?",
+    "hooks": [
+      "Rooter's revenue more than doubled to ₹170 crore. So why is it still spending more than it earns?",
+      "Rooter aimed to be EBITDA positive by FY26. Instead it spent ₹1.11 for every rupee it earned.",
+      "Is your BGMI top-up Rooter's real business? Its ₹146.7 crore cost line suggests it is."
+    ],
+    "hook": 0,
+    "script": "Rooter's revenue more than doubled to ₹170 crore. So why is it still spending more than it earns? Entrackr read Rooter's FY26 financial statements. Revenue: ₹170.4 crore, up from ₹78.9 crore. Loss down 40%, to ₹19.2 crore. Sounds like a turnaround. But in May 2025, Rooter was targeting about 4x growth and EBITDA positivity by FY26. It got about 2.2x. And it's still in the red. So where does the money go? According to Entrackr, ₹146.7 crore went on buying in-game currency, vouchers and gift cards to resell on Rooter Shop. That's 77% of all its costs. The company says the Shop was already about 70% of its revenue in FY25. So the streams pull gamers in, and the shop sells them top-ups. Big sales, thin margins: Rooter spent ₹1.11 for every rupee it earned. Part of the smaller loss came from employee costs, down 21%. So if you top up BGMI or Free Fire on Rooter, you are the business model. Now watch FY27: can a reseller ever turn profitable?",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "Revenue more than doubled to ₹170 crore / ₹170.4 crore in FY26, up from ₹78.9 crore",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Rests on C1 (unverified). The script credits Entrackr's reading of the statements. Single outlet, no MCA copy found. Show 'as reported by Entrackr' on screen."
+      },
+      {
+        "claim": "Loss down 40%, to ₹19.2 crore",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Rests on C2 (unverified). FY25 loss was ₹32 crore. Credited to Entrackr."
+      },
+      {
+        "claim": "In May 2025, Rooter was targeting about 4x growth and EBITDA positivity by FY26",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/latest/corporate/story/rooters-gaming-push-pays-off-fy25-revenue-hits-rs-82-crore-user-spends-average-rs-24k-a-month-478152-2025-05-28",
+        "note": "Rests on C8 (forecast). Worded as a target, not an outcome."
+      },
+      {
+        "claim": "It got about 2.2x",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "₹170.4 ÷ ₹78.9 from C1 (unverified). Against the company's own announced ₹82 crore FY25 figure (C7) the growth is about 2.1x. Either way it is well short of 4x."
+      },
+      {
+        "claim": "Still in the red / spending more than it earns",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Rests on C2 (net loss) and C4 (EBITDA margin -9.97%), both unverified and from Entrackr."
+      },
+      {
+        "claim": "₹146.7 crore went on buying in-game currency, vouchers and gift cards to resell on Rooter Shop",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Rests on C3 and C5 (unverified). Said with 'According to Entrackr'."
+      },
+      {
+        "claim": "That's 77% of all its costs",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Rests on C3 (unverified): ₹146.7 crore out of ₹189.7 crore total expenses."
+      },
+      {
+        "claim": "The company says the Shop was already about 70% of its revenue in FY25",
+        "status": "verified",
+        "source": "https://cxotoday.com/media-coverage/rooter-expands-into-gaming-commerce-records-120-yoy-revenue-growth-in-fy25/",
+        "note": "Rests on C6 (company claim), attributed. It covers FY25 only. The FY26 segment split is undisclosed, so the script makes no FY26 share claim."
+      },
+      {
+        "claim": "The streams pull gamers in, and the shop sells them top-ups",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "This is the dossier's mechanism reading, inferred from C5 and C6. It is analysis, not a disclosed fact, and the script says nothing about gross vs net booking."
+      },
+      {
+        "claim": "Rooter spent ₹1.11 for every rupee it earned",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Rests on C4 (unverified), Entrackr's own calculation for FY26."
+      },
+      {
+        "claim": "Part of the smaller loss came from employee costs, down 21%",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "Rests on C3 (unverified): employee costs ₹14.6 crore, down 21%. 'Part of' is used on purpose: the full cause of the smaller loss isn't broken down and management hasn't explained it."
+      },
+      {
+        "claim": "BGMI or Free Fire top-ups on Rooter",
+        "status": "unclear",
+        "source": "https://entrackr.com/fintrackr/rooters-revenue-jumps-over-2x-to-rs-170-cr-in-fy26-losses-shrink-40-12825913",
+        "note": "The dossier's mechanism names BGMI and Free Fire gamers as Rooter's audience, and C5 covers in-game currency resale. No numbered claim confirms specific titles sold on Rooter Shop, so keep the titles generic on screen if they can't be confirmed."
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-21T17:09:46.488Z",
+    "writtenAt": "2026-11-21T17:12:34.252Z",
+    "researchVersion": 1
+  }
+}

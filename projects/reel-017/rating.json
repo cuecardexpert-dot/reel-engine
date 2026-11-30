@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-20T15:31:36.835Z",
+      "file": "projects/reel-017/renders/v1-newsprint.mp4",
+      "overall": 5.4,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 5,
+        "story": 7,
+        "visuals": 4,
+        "pacing": 5,
+        "clarity": 6,
+        "polish": 5
+      },
+      "notes": {
+        "hook": "Frame 0.1 is an almost blank page with a faint grid. '17 NBFCs' fills a small strip. There's no Indian viewer stake and no question on screen until 0:07.",
+        "story": "Strong conflict (RBI vs Trusts), real twist (RBI rejects, Nov 16 letter), good what-to-watch ending. The viewer stake arrives only at 1:19.",
+        "visuals": "Every frame uses the top 30% and leaves the rest as empty paper. The same timeline repeats four times (0:28–0:49). 0:34 and 0:52 are blank. There's no presenter on screen.",
+        "pacing": "Ninety seconds of small card updates without a real visual reset. 0:28–0:52 is one slow timeline crawl. The hook builds over 2 s instead of hitting at once.",
+        "clarity": "Easy to follow and sources are cited. But the source text is tiny, 'Upper Layer NBFC' is never explained in plain words, and ₹19,549 vs ₹20,000 is confusing.",
+        "polish": "The caption style is consistent, but the boxes are small. Highlighting splits words ('NBFCs' half grey). The faded first frame and the blank frames look unfinished."
+      },
+      "best": [
+        "Real proof artefacts: the RBI letter with 'including the requirement of listing' highlighted (0:55) and the Noel Tata quote card (0:58) are credible and on-story.",
+        "A clean two-sided conflict (RBI says list vs Trusts say no, with SP Group as third party) that escalates to a dated board meeting."
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:02",
+          "problem": "The first frame is a faint, mostly empty grid. The shock and stake aren't visible and the build-in wastes the first second.",
+          "fix": "Open fully drawn at frame 0. Show a big '16 listed / 1 not: TATA SONS' with the Tata logo filling the centre and the question 'Kya aap Tata Sons ke shares khareed paoge?' on screen. Move the S15 stake up into S01/S02."
+        },
+        {
+          "where": "S05–S09 / 0:22–0:52",
+          "problem": "The cards sit in the top third with 60% empty paper. The same timeline is redrawn four times, and 0:34 and 0:52 are near-blank frames.",
+          "fix": "Scale cards and timeline to fill the middle 70% of the frame. Replace the repeated timeline with a split: a deadline countdown stamp 'MISSED 30 Sep 2025' (S06) and a big '₹20,000 Cr karz chukaya' MoneyCounter (S07). Hold the RBI 'REJECTED' stamp full-frame for S09. Fill the blank frames."
+        },
+        {
+          "where": "Whole reel",
+          "problem": "It has no A-roll or face for 90 s and is all small text cards on paper. That reads as an animatic and makes nobody visible responsible for the claims.",
+          "fix": "Add the talking-head recording (40–60% on camera) or at least a pip 'br' presenter. Cut length to about 60 s by merging S03/S04 and S12/S13."
+        }
+      ],
+      "oneLine": "Good story, real proof, but it looks like a half-empty slideshow with a weak first frame, and nobody's on camera to carry it.",
+      "costUsd": 0.23801920000000001,
+      "frames": "projects/reel-017/review/v1/frames.jpg"
+    }
+  ]
+}

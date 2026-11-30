@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261016-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-16",
+    "story": "Wipro's revenue rose 9% while deal bookings collapsed to a near four-year low",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / IT Services",
+    "hook": "Wipro ka revenue 9% badha. Lekin same quarter mein deal bookings $4.7 billion se girkar $2.6 billion—almost four-year low. Business improve ho raha hai ya problem future mein chhupi hai?",
+    "mystery": "How can an IT company report higher revenue while the number that points toward future business is deteriorating sharply?",
+    "viral": "Famous Indian IT company + good-number/bad-number contradiction + AI disruption + future-revenue tension",
+    "why": "Wipro Q2 revenue rose 9.1% YoY to ₹247.53 billion, while total contract value bookings fell to $2.6 billion from $4.7 billion a year earlier.",
+    "angle": "IT-services earnings are backward-looking while bookings are a pipeline signal; AI-driven pricing pressure and competitive deal wins can weaken tomorrow while today's revenue holds up.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Revenue +9% → bookings $4.7B→$2.6B → AI/pricing pressure → future pipeline question",
+    "source1": "",
+    "source2": "",
+    "caveats": "Distinct from prior HCLTech AI-productivity and Zoho AI-cost fingerprints.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "f08fdec7f1af",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.078Z",
+  "sheet": {
+    "id": "IB-20261016-02",
+    "row": 33,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  }
+}

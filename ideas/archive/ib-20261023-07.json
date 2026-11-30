@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261023-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-23",
+    "story": "India's banking-system cash surplus collapsed 99% in a day—and banks bid for more than three times RBI's offered cash",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 91,
+    "type": "explainer",
+    "category": "Business Mystery / Banking Liquidity",
+    "hook": "Wednesday banks ke paas ₹48,304 crore surplus liquidity thi. Next day? Around ₹542 crore—almost 99% gone. RBI ne ₹50,000 crore offer kiya aur banks ne ₹1.62 lakh crore bid kiya. Banking system ka cash itni fast disappear kaise hota hai?",
+    "mystery": "How can India's banks go from having tens of thousands of crores of excess cash to almost none overnight—and why does that push the overnight interest rate above RBI's repo rate?",
+    "viral": "99% collapse + huge ₹ numbers + hidden plumbing of banking + RBI auction + money-cost mystery",
+    "why": "Banking-system liquidity surplus fell to about ₹542 crore on Oct 22 from ₹48,304 crore a day earlier amid GST and other outflows, FX intervention and currency leakage. RBI's ₹50,000 crore overnight variable-rate repo drew ₹1.62 lakh crore of bids.",
+    "angle": "Monetary policy works through plumbing as well as the headline repo rate. Taxes, currency demand and FX intervention can drain bank reserves, pushing overnight borrowing costs above policy rate and influencing how easily banks fund lending.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹48,304cr tank → GST/FX/cash drains → ₹542cr left → RBI ₹50k cr tap → ₹1.62L cr bids → call rate 5.65%",
+    "source1": "",
+    "source2": "",
+    "caveats": "Strong mystery but finance-heavy; MAYBE for broad Instagram audience. Liquidity surplus is a system measure and can swing sharply day to day.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2025cee51497",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.149Z",
+  "sheet": {
+    "id": "IB-20261023-07",
+    "row": 87,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 40 words"
+    ]
+  }
+}

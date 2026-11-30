@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261120-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "RBI dollar sales fall from $48 billion to $4.8 billion as foreign investment returns",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Business Mystery / Rupee",
+    "hook": "RBI ne pehle $48 billion dollars beche; ab sirf $4.8 billion, rupee ko achanak support kaise mila?",
+    "mystery": "What changed so the RBI could defend the rupee with far fewer dollar sales?",
+    "viral": "Money mystery + currency reversal + household costs",
+    "why": "The rupee affects imported goods, foreign travel, fuel prices and companies' currency costs.",
+    "angle": "Foreign capital inflows and oil-price relief can reduce intervention needs, while reserves and forward positions still carry risk.",
+    "numbers": "$48 billion net RBI sales (preceding month before Oct 15 2026); $4.8 billion net RBI sales (Oct 15–Nov 6 2026); nearly $12 billion equity inflows (Nov 2026 to Nov 19); 1.5% rupee gain (Nov 2026 to Nov 19)",
+    "companies": "Reserve Bank of India",
+    "visual": "Two-period RBI intervention bars and reverse foreign-flow arrows",
+    "source1": "https://www.reuters.com/world/india/foreigners-flocking-back-indian-assets-allow-rbi-pare-fx-market-footprint-2026-11-19/",
+    "source2": "https://www.reuters.com/world/india/record-foreign-inflows-fuel-indian-stocks-november-surge-2026-11-16/",
+    "caveats": "FOLLOW-UP: Material reversal from previous rupee-defense story; dollar-sales estimates include forward maturities and differ by measurement period.",
+    "notes": "",
+    "followUpOf": "IB-20261019-04",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T02:55:07.752Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261120-05",
+    "row": 225,
+    "missing": true
+  },
+  "hash": "ba1c0d06da1a",
+  "importedAt": "2026-11-20T02:55:07.752Z",
+  "updatedAt": "2026-11-22T11:43:20.327Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

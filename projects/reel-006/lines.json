@@ -1,0 +1,63 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Regenerate: node scripts/voiceover.mjs reel-006",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Aapka *HRV* data gayab… aur training plan *galat*?",
+      "say": "आपका एच आर वी डेटा गायब... और ट्रेनिंग प्लान गलत?"
+    },
+    "S02": {
+      "line": "Oura ring pehente ho aur Wahoo pe train karte ho? Toh *yeh suno*.",
+      "say": "ऊरा रिंग पहनते हो और वहू पे ट्रेन करते हो? तो यह सुनो!"
+    },
+    "S03": {
+      "line": "Wahoo ka naya *My Readiness* score ab *Oura* ke saath live hai.",
+      "say": "वहू का नया माय रेडीनेस स्कोर अब ऊरा के साथ लाइव है!"
+    },
+    "S04": {
+      "line": "Yeh Oura se teen cheezein leta hai: *HRV*, *resting heart rate* aur *sleep*.",
+      "say": "यह ऊरा से तीन चीज़ें लेता है: एच आर वी, रेस्टिंग हार्ट रेट, और स्लीप."
+    },
+    "S05": {
+      "line": "Aur aapki training ke against ek *Recovery score* banata hai, *minus 100 se plus 100* tak.",
+      "say": "और आपकी ट्रेनिंग के अगेंस्ट एक रिकवरी स्कोर बनाता है, माइनस सौ से प्लस सौ तक."
+    },
+    "S06": {
+      "line": "Par yahan ek *twist* hai.",
+      "say": "पर यहाँ... एक ट्विस्ट है!"
+    },
+    "S07": {
+      "line": "Data do raaston se aa sakta hai. *Direct Oura link* se, ya *Apple Health* ke through.",
+      "say": "डेटा दो रास्तों से आ सकता है. डायरेक्ट ऊरा लिंक से, या एप्पल हेल्थ के थ्रू."
+    },
+    "S08": {
+      "line": "Aur Apple Health wale raaste mein… *HRV pahunchta hi nahi*.",
+      "say": "और एप्पल हेल्थ वाले रास्ते में... एच आर वी पहुँचता ही नहीं!"
+    },
+    "S09": {
+      "line": "Kyunki Oura, HRV ko Health app mein *bhejta hi nahi*. Resting heart rate bhi *nahi*.",
+      "say": "क्योंकि ऊरा, एच आर वी को हेल्थ ऐप में भेजता ही नहीं. रेस्टिंग हार्ट रेट भी नहीं!"
+    },
+    "S10": {
+      "line": "Aur bina HRV ke, recovery advice *adhoori*.",
+      "say": "और बिना एच आर वी के... रिकवरी एडवाइस अधूरी!"
+    },
+    "S11": {
+      "line": "Direct link se *full data*, aur *90 din* tak ki history bhi.",
+      "say": "डायरेक्ट लिंक से फ़ुल डेटा, और नब्बे दिन तक की हिस्ट्री भी!"
+    },
+    "S12": {
+      "line": "Bas dhyaan rahe: *Oura membership* chahiye, aur Apple Health route *17 November* ko aa raha hai.",
+      "say": "बस ध्यान रहे: ऊरा मेंबरशिप चाहिए, और एप्पल हेल्थ रूट सत्रह नवंबर को आ रहा है."
+    },
+    "S13": {
+      "line": "Toh Oura pehente ho? Wahoo mein *direct link* hi lagao.",
+      "say": "तो ऊरा पहनते हो? वहू में... डायरेक्ट लिंक ही लगाओ!"
+    },
+    "S14": {
+      "line": "Aap recovery kaise track karte ho? Comment karo, aur *follow* karo.",
+      "say": "आप रिकवरी कैसे ट्रैक करते हो? कमेंट करो, और फ़ॉलो करो!"
+    }
+  }
+}

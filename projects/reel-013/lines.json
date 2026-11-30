@@ -1,0 +1,47 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Voice: auto → hm_omega. Regenerate: node scripts/voiceover.mjs reel-013",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Saamne wale ne smart chashma pehna hai. Kya woh aapko *record* kar raha hai? Aapko pata bhi nahi chalega.",
+      "say": "सामने वाले ने स्मार्ट चश्मा पहना है. क्या वो आपको... रिकॉर्ड कर रहा है? आपको पता भी नहीं चलेगा!"
+    },
+    "S02": {
+      "line": "*Google* ne 12 November ko apne *Gemini* wale eyewear ke privacy rules bataye.",
+      "say": "गूगल ने बारह नवंबर को, अपने जेमिनाई वाले आईवेयर के प्राइवेसी रूल्स बताए."
+    },
+    "S03": {
+      "line": "Rule 1: photo ya video lo, toh bahar ek *LED* jalti hai, taaki saamne wale ko pata chale.",
+      "say": "रूल नंबर वन: फ़ोटो या वीडियो लो, तो बाहर एक एल ई डी जलती है... ताकि सामने वाले को पता चले!"
+    },
+    "S04": {
+      "line": "Aur agar koi LED ko dhak de? Google kehta hai, sensors *camera hi block* kar dete hain.",
+      "say": "और अगर कोई एल ई डी को ढक दे? गूगल कहता है... सेंसर्स कैमरा ही ब्लॉक कर देते हैं!"
+    },
+    "S05": {
+      "line": "Gemini ko photo jaane se pehle, phone pe hi *bystanders ke chehre blur* hote hain.",
+      "say": "जेमिनाई को फ़ोटो जाने से पहले, फ़ोन पे ही... आस पास वालों के चेहरे ब्लर होते हैं."
+    },
+    "S06": {
+      "line": "Camera visuals na *Gemini History* mein save hote, na *AI training* ya *ads* mein use.",
+      "say": "कैमरा विज़ुअल्स ना जेमिनाई हिस्ट्री में सेव होते, ना ए आई ट्रेनिंग या ऐड्स में यूज़."
+    },
+    "S07": {
+      "line": "Play Store apps camera se *live-stream* ya *face recognition* nahi kar sakte. LED chhupane wale stickers ke ads bhi *ban*.",
+      "say": "प्ले स्टोर ऐप्स, कैमरा से लाइव स्ट्रीम या फ़ेस रिकग्निशन नहीं कर सकते. एल ई डी छुपाने वाले स्टिकर्स के ऐड्स भी बैन!"
+    },
+    "S08": {
+      "line": "Ek video max *90 second*. Meta ke glasses mein *5 minute* tak.",
+      "say": "एक वीडियो, मैक्स नाइंटी सेकंड! मेटा के ग्लासेज़ में... पाँच मिनट तक."
+    },
+    "S09": {
+      "line": "Lekin dhyan do: yeh sab Google ka *design* hai. Real life mein kitna kaam karega, woh *reviews* batayenge.",
+      "say": "लेकिन ध्यान दो: यह सब गूगल का डिज़ाइन है. रियल लाइफ़ में कितना काम करेगा... वो रिव्यूज़ बताएंगे."
+    },
+    "S10": {
+      "line": "Kya yeh rules smart glasses ko *creepy* tag se bacha payenge? *Comment* karo!",
+      "say": "क्या यह रूल्स, स्मार्ट ग्लासेज़ को क्रीपी टैग से बचा पाएंगे? कमेंट करो!"
+    }
+  }
+}

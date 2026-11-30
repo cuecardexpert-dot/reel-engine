@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261018-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-18",
+    "story": "India can make huge volumes of solar modules—but still imports about 95% of the cells inside them",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Solar Manufacturing",
+    "hook": "India ki solar module capacity around 260 GW tak pahunch gayi. Sounds self-reliant. Lekin FY26 mein solar cells ka roughly 95% import hua. Toh 'Made in India solar panel' ke andar actually India kitna hai?",
+    "mystery": "If India has built massive solar-module manufacturing capacity, why does the industry still depend so heavily on imported solar cells and upstream Chinese materials?",
+    "viral": "Made-in-India contradiction + China dependence + energy security + hidden component layer + huge capacity numbers",
+    "why": "Financial Express reports Indian solar-module capacity has expanded to roughly 260 GW, while about 95% of solar cells were imported in FY26; domestic cell capacity rose to about 38 GW and policy is pushing locally made cells.",
+    "angle": "Final assembly can scale much faster than upstream capability. Energy independence depends on cells, wafers, polysilicon, inverters and batteries—not only the module factory visible at the end of the chain.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Made-in-India solar panel → peel layers → cell marked import → wafer/polysilicon → China arrow → domestic cell factory",
+    "source1": "",
+    "source2": "",
+    "caveats": "Distinct from Oct 14 solar-curtailment/grid story: this is manufacturing supply-chain dependence, not transmission/storage.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8f4587e826de",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.109Z",
+  "sheet": {
+    "id": "IB-20261018-03",
+    "row": 55,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

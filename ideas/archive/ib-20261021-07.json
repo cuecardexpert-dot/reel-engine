@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261021-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-21",
+    "story": "Flipkart is preparing to take food delivery beyond its employee pilot with a lower-cost restaurant model built partly on ONDC",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Strategic Bet / Food Delivery",
+    "hook": "Amazon India food delivery se exit kar chuka. Ab Flipkart October-end public launch target kar raha hai with lower restaurant costs and ONDC. Flipkart ko kya different dikhta hai?",
+    "mystery": "Amazon and Google struggled to crack Indian food delivery, so why does Flipkart think it can challenge Zomato and Swiggy now?",
+    "viral": "Flipkart familiarity + Zomato/Swiggy duopoly + failed-big-tech precedent + restaurant commission pain + ONDC twist",
+    "why": "Reports say Flipkart is preparing a public food-delivery launch around end-October after an employee pilot in Bengaluru, aiming to expand to 5-6 cities by year-end. It is using its main app, Ekart riders, ONDC restaurant onboarding plus direct sign-ups.",
+    "angle": "Flipkart may enter food delivery without rebuilding every layer from zero: existing shoppers, Ekart logistics and ONDC can reduce parts of the cold-start problem. The war may shift from consumer discounts to restaurant economics and cross-category frequency.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Flipkart shopping app to food tab to ONDC restaurant network to Ekart rider to lower restaurant-cost pitch",
+    "source1": "",
+    "source2": "",
+    "caveats": "Public launch timing and exact pricing remain reported plans. Distinct from Flipkart FY26 profitability story: this is a new strategic category-entry thesis.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3dce68bddd5a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.139Z",
+  "sheet": {
+    "id": "IB-20261021-07",
+    "row": 78,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 29 words"
+    ]
+  }
+}

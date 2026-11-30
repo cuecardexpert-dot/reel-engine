@@ -1,0 +1,49 @@
+{
+  "id": "nodate-htc-privacy-first-smart-glasses",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "HTC privacy-first smart glasses",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "AR / Smart Glasses",
+    "hook": "Smart glasses mein privacy selling point ban gayi?",
+    "mystery": "Can smart glasses compete on privacy rather than more cameras?",
+    "viral": "Privacy + design",
+    "why": "Trust affects adoption",
+    "angle": "Fewer data risks can be a feature",
+    "numbers": "",
+    "companies": "",
+    "visual": "Glasses → privacy control",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3eeba84c1daa",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

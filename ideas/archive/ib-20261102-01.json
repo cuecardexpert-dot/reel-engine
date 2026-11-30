@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261102-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-02",
+    "story": "India's ₹2.31 lakh crore GST month looks like a consumption boom—but import-linked tax grew almost 3x faster than domestic GST",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Economy & Trade",
+    "hook": "October GST collection ₹2.31 lakh crore—second-highest ever. Sounds like Indian consumption boom. But hidden number dekho: import-linked GST +42.2%, domestic GST +15.8%. Tax collection strong hai—but growth ka unusually large part imports se kyun aa raha hai?",
+    "mystery": "If GST collections are signalling a booming Indian economy, why did tax revenue from imports grow 42.2% while domestic GST grew only 15.8%?",
+    "viral": "Record-like ₹2.31L cr number + imports-vs-domestic contradiction + economy/consumer relevance + hidden composition reveal",
+    "why": "October gross GST collections rose 22.9% YoY to ₹2.31 lakh crore; domestic revenue rose 15.8% to ₹1.59 lakh crore while import-linked revenue jumped 42.2% to ₹72,246 crore. Net GST rose 25.6% to ₹2.03 lakh crore.",
+    "angle": "Headline tax growth can hide very different economic drivers. Import GST can rise because import values/volumes increase, so a huge GST number should not automatically be read as equally huge domestic demand growth.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹2.31L cr GST counter → split into domestic +15.8% vs imports +42.2% → cargo containers/electronics/oil → question: consumption or imports?",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "5c5d34c20b63",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.219Z",
+  "sheet": {
+    "id": "IB-20261102-01",
+    "row": 137,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261028-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-28",
+    "story": "L&T is becoming an Indian infrastructure giant whose growth increasingly comes from outside India",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Industry Shift / Infrastructure Globalisation",
+    "hook": "L&T ko hum Indian infrastructure company samajhte hain. But latest quarter mein new orders ka 63% international tha—and revenue ka 58% bhi India ke bahar se. L&T actually kitna Indian-market business reh gaya hai?",
+    "mystery": "If L&T is India's iconic infrastructure company, why did 63% of its new quarterly orders and 58% of revenue come from international markets?",
+    "viral": "L&T familiarity + ₹8.5 lakh crore order book + India-company/global-revenue contradiction + Gulf infrastructure + geopolitical resilience",
+    "why": "L&T Q2 profit rose 33%, order inflows hit a record ₹1.48 lakh crore and the total order book reached ₹8.53 lakh crore. International orders were 63% of quarterly inflow and international markets generated 58% of revenue.",
+    "angle": "India's engineering champions can globalise through capabilities built at home. L&T's future earnings increasingly depend on Gulf and other international infrastructure cycles, diversifying domestic demand but adding geopolitical exposure.",
+    "numbers": "",
+    "companies": "",
+    "visual": "India map/L&T → ₹1.48L cr orders → 63% arrow overseas → Gulf projects → ₹8.53L cr order book → global engineering map",
+    "source1": "",
+    "source2": "",
+    "caveats": "Internationalisation is the thesis, not merely quarterly earnings. Avoid implying all overseas exposure is Gulf-only.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c30fd12d6987",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.186Z",
+  "sheet": {
+    "id": "IB-20261028-02",
+    "row": 113,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  }
+}

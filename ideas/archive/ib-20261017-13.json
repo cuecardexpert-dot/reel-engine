@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261017-13",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "E2E Networks shows why renting GPUs can suddenly become a very different business once utilisation rises",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Model / AI Cloud Infrastructure",
+    "hook": "AI cloud ka simple business lagta hai—GPU kharido aur rent par do. But GPU kharidna hi business nahi hai. Real game hai utilisation: expensive machines kitne hours paid kaam kar rahi hain?",
+    "mystery": "How can a cloud company grow revenue 411% and swing from loss to profit when the hardware underneath is extremely expensive?",
+    "viral": "411% growth + AI/GPU hype + hidden utilisation economics + dramatic loss-to-profit swing",
+    "why": "E2E Networks reported Q2 FY27 operating revenue of ₹223.8 crore, up 411% YoY, and net profit of ₹72.7 crore versus a ₹13.5 crore loss a year earlier.",
+    "angle": "AI infrastructure has high fixed-capital costs; once utilisation and average realisation improve, revenue can scale faster than some operating costs—but depreciation and capacity execution still matter.",
+    "numbers": "",
+    "companies": "",
+    "visual": "GPU rack with idle meter → utilisation gauge fills → ₹43.8cr to ₹223.8cr revenue → loss flips to ₹72.7cr profit",
+    "source1": "",
+    "source2": "",
+    "caveats": "Need official segment/capacity data in final script to isolate utilisation from capacity expansion.; Avoid saying utilisation alone caused the full growth unless directly supported; revenue growth also reflects capacity additions and higher realisation.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "shortlisted",
+      "at": "2026-11-20T02:14:59.989Z"
+    },
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:08:20.379Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8c84d2b00569",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.100Z",
+  "sheet": {
+    "id": "IB-20261017-13",
+    "row": 49,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 32 words"
+    ]
+  }
+}

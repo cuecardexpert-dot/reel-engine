@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261108-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-08",
+    "story": "Sugar Cosmetics cuts losses 41% while revenue falls 11% and cash shrinks",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "story",
+    "category": "Business Mystery / D2C Turnaround",
+    "hook": "Sugar Cosmetics ka loss 41% kam hua—but sales 11% down, aur cash balance bhi shrink. Ye turnaround hai ya survival mode?",
+    "mystery": "Can a beauty brand call it a turnaround when losses shrink but customers buy less and cash keeps falling?",
+    "viral": "Familiar beauty brand + profit-vs-growth contradiction + cash cliff",
+    "why": "FY26 revenue ₹361cr (-10.7%), net loss ₹79.3cr (-41%), advertising ₹119.4cr (-29%); cash ₹10.3cr. Relevant to D2C founders and shoppers.",
+    "angle": "Cutting marketing improves losses today but may weaken customer acquisition tomorrow; durable recovery needs renewed demand without restoring old burn.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Sugar lipstick → revenue down → ad spend down → loss down → cash meter → Renee rival",
+    "source1": "https://entrackr.com/fintrackr/sugar-cosmetics-cuts-losses-by-41-in-fy26-revenue-dips-11-12791144",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "68979e65c55a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.263Z",
+  "sheet": {
+    "id": "IB-20261108-01",
+    "row": 167,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 21 words"
+    ]
+  }
+}

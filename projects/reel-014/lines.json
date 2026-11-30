@@ -1,0 +1,63 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Voice: hm_omega 1.25×. Regenerate: node scripts/voiceover.mjs reel-014",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Aapne bas *Zoom* ya *BBC* kholi. Website asli thi... par usme chhupa *code* nahi.",
+      "say": "आपने बस ज़ूम या बी बी सी खोली. वेबसाइट असली थी... पर उसमें छुपा कोड... नहीं!"
+    },
+    "S02": {
+      "line": "16 November: *178 organisations* ki sites pe malicious code mila.",
+      "say": "सोलह नवंबर: एक सौ अठहत्तर ऑर्गनाइज़ेशन्स की साइट्स पे... मैलिशियस कोड मिला!"
+    },
+    "S03": {
+      "line": "Aur companies ke *servers* hack kiye bina. Kaise?",
+      "say": "और कंपनीज़ के सर्वर्स हैक किए बिना. कैसे?"
+    },
+    "S04": {
+      "line": "Websites bahar ka code chalati hain: analytics, ads, *A/B testing*. Seedha *aapke browser* mein.",
+      "say": "वेबसाइट्स बाहर का कोड चलाती हैं: एनालिटिक्स, ऐड्स, ए बी टेस्टिंग. सीधा... आपके ब्राउज़र में!"
+    },
+    "S05": {
+      "line": "*Optimizely* ke signup system mein *kamzori* thi. Attackers ne customers ke projects mein code *ghusa* diya.",
+      "say": "ऑप्टिमाइज़ली के साइनअप सिस्टम में कमज़ोरी थी. अटैकर्स ने कस्टमर्स के प्रोजेक्ट्स में कोड घुसा दिया!"
+    },
+    "S06": {
+      "line": "Ek supplier poison... aur *178* sites ek saath delivery truck.",
+      "say": "एक सप्लायर पॉइज़न... और एक सौ अठहत्तर साइट्स, एक साथ डिलीवरी ट्रक!"
+    },
+    "S07": {
+      "line": "Crypto *wallet address* dikha? Chupke se *hacker ka address*.",
+      "say": "क्रिप्टो वॉलेट एड्रेस दिखा? चुपके से... हैकर का एड्रेस!"
+    },
+    "S08": {
+      "line": "Card number, *CVV* type kiya? Copy karke bahar bhejne ki koshish.",
+      "say": "कार्ड नंबर, सी वी वी टाइप किया? कॉपी करके, बाहर भेजने की कोशिश."
+    },
+    "S09": {
+      "line": "*iPhone* pe exploit kits. Par Apple ne Reuters ko bataya: yeh *2025 mein hi fix* ho chuka.",
+      "say": "आईफ़ोन पे एक्सप्लॉइट किट्स. पर ऐपल ने रॉयटर्स को बताया: ये दो हज़ार पच्चीस में ही फ़िक्स हो चुका."
+    },
+    "S10": {
+      "line": "Optimizely: rasta *block*, code *hataya*, customers ko *bataya*.",
+      "say": "ऑप्टिमाइज़ली: रास्ता ब्लॉक, कोड हटाया, कस्टमर्स को बताया."
+    },
+    "S11": {
+      "line": "Matlab yeh nahi ki *har visitor hack* hua. Kitne shikaar bane, *abhi pata nahi*.",
+      "say": "मतलब ये नहीं कि हर विज़िटर हैक हुआ. कितने शिकार बने... अभी पता नहीं."
+    },
+    "S12": {
+      "line": "India mein zyaadatar online card payments pe *OTP* lagta hai: ek extra deewar.",
+      "say": "इंडिया में ज़्यादातर ऑनलाइन कार्ड पेमेंट्स पे ओ टी पी लगता है: एक एक्स्ट्रा दीवार!"
+    },
+    "S13": {
+      "line": "Toh: phone *update* rakho, 16 November ke crypto *address* check karo, card *statement* dekho.",
+      "say": "तो: फ़ोन अपडेट रखो, सोलह नवंबर के क्रिप्टो एड्रेस चेक करो, कार्ड स्टेटमेंट देखो."
+    },
+    "S14": {
+      "line": "Lesson: *taala* aur bada brand, matlab yeh nahi ki page ka har code *bharosemand* hai. *Follow* karo.",
+      "say": "लेसन: ताला और बड़ा ब्रैंड, मतलब ये नहीं कि पेज का हर कोड भरोसेमंद है. फ़ॉलो करो!"
+    }
+  }
+}

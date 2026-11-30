@@ -1,0 +1,49 @@
+{
+  "id": "nodate-cmf-makes-modular-milk-carton-style-bluetooth-speakers",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "CMF makes modular milk-carton-style Bluetooth speakers",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Audio / Product Design",
+    "hook": "Bluetooth speakers boring ho gaye. Nothing ne solution nikala—speaker ko milk carton bana do.",
+    "mystery": "In a crowded speaker market, what is CMF really competing on?",
+    "viral": "Visual WTF + affordable gadget + customization + debate",
+    "why": "When baseline specs converge, physical identity and customization become differentiation.",
+    "angle": "Design itself becomes marketing when hardware specs are commoditized.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Generic black speakers → CMF carton shape → removable knob/panel",
+    "source1": "The Verge",
+    "source2": "Nothing/CMF primary pages",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "4c625f3ce35a",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

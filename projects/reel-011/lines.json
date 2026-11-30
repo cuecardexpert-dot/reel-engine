@@ -1,0 +1,35 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Voice: ai-female → hf_beta. Regenerate: node scripts/voiceover.mjs reel-011",
+  "voice": "hf_beta",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Breaking! *Galaxy Buds* ab *hearing aid* bhi!",
+      "say": "ब्रेकिंग! गैलेक्सी बड्स, अब... हियरिंग एड भी!"
+    },
+    "S02": {
+      "line": "*11 August* ko US *FDA* ne Samsung ka Hearing Aid feature clear kiya.",
+      "say": "ग्यारह अगस्त को, यू एस एफ़ डी ए ने, सैमसंग का हियरिंग एड फ़ीचर क्लियर किया."
+    },
+    "S03": {
+      "line": "Matlab earbuds, *OTC* hearing aid ki tarah. *Bina prescription*!",
+      "say": "मतलब ईयरबड्स, ओ टी सी हियरिंग एड की तरह. बिना प्रिस्क्रिप्शन!"
+    },
+    "S04": {
+      "line": "*18+* adults ke liye, *mild se moderate* hearing loss mein.",
+      "say": "अठारह प्लस एडल्ट्स के लिए, माइल्ड से मॉडरेट हियरिंग लॉस में."
+    },
+    "S05": {
+      "line": "Saath mein *Hearing Test*, registered *medical software*.",
+      "say": "साथ में हियरिंग टेस्ट, रजिस्टर्ड मेडिकल सॉफ़्टवेयर!"
+    },
+    "S06": {
+      "line": "Abhi sirf *Buds3 Pro* aur *Buds4 Pro*. Launch *Q4 2026*, US se.",
+      "say": "अभी सिर्फ़, बड्स थ्री प्रो और बड्स फ़ोर प्रो. लॉन्च... क्यू फ़ोर, दो हज़ार छब्बीस, यू एस से."
+    },
+    "S07": {
+      "line": "Earbuds ab *hearing support* bhi. India mein chahiye? *Comment* karo!",
+      "say": "ईयरबड्स अब हियरिंग सपोर्ट भी! इंडिया में चाहिए? कमेंट करो!"
+    }
+  }
+}

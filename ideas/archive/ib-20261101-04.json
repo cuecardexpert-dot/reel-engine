@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261101-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-01",
+    "story": "Atomberg's IPO plan allocates more fresh capital to marketing than R&D as the fan startup becomes a broader appliance company",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Consumer Appliances",
+    "hook": "Atomberg smart fans se famous hua. Ab SEBI-approved IPO mein fresh issue ka ₹150 crore brand aur performance marketing ke liye, ₹100 crore R&D ke liye aur ₹90 crore debt repayment ke liye earmark hai. Appliance company ka next moat technology hai—or brand?",
+    "mystery": "Why would a technology-led appliance company entering public markets earmark ₹150 crore for brand/performance marketing versus ₹100 crore for R&D?",
+    "viral": "Smart-fan familiarity + IPO + marketing-vs-R&D allocation + fan-to-appliance expansion + brand moat question",
+    "why": "Atomberg received SEBI approval for an IPO with up to ₹450 crore fresh issue plus OFS. It plans ₹150 crore for brand/performance marketing, ₹100 crore for R&D and ₹90 crore for debt repayment; FY26 revenue rose 34.8% to ₹1,293.77 crore.",
+    "angle": "Once hardware differentiation spreads, consumer-appliance growth can depend as much on brand salience and distribution as engineering. Atomberg's capital allocation suggests the next phase is not just inventing better motors but becoming a household multi-category brand.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Atomberg fan motor → ₹450cr IPO → money splits: ₹150cr marketing / ₹100cr R&D / ₹90cr debt → mixer/water purifier/appliance shelf",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "af84f69f3c18",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.215Z",
+  "sheet": {
+    "id": "IB-20261101-04",
+    "row": 135,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 43 words"
+    ]
+  }
+}

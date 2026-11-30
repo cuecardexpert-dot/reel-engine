@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261122-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "Handpickd records ₹28.6 crore FY26 revenue but ₹43.1 crore loss despite avoiding warehouses",
+    "verdict": "MAKE",
+    "priority": "RECORD TODAY",
+    "score": 97,
+    "type": "story",
+    "category": "Business Mystery / Grocery",
+    "hook": "Bina warehouse grocery startup ne ₹28.6 crore beche, phir ₹43.1 crore loss kaise kiya?",
+    "mystery": "Why does an inventory-free grocery model lose more than its sales?",
+    "viral": "Counterintuitive asset-light losses",
+    "why": "Indian households face a contest between convenience, freshness and delivery economics.",
+    "angle": "Pre-orders remove inventory risk but cannot fix near-zero procurement margin and costly last-mile fulfilment.",
+    "numbers": "₹28.6 crore revenue (FY26); ₹28.9 crore procurement (FY26); ₹43.1 crore net loss (FY26); ₹12 crore packaging and delivery (FY26)",
+    "companies": "Handpickd, Sorted",
+    "visual": "Warehouse icon disappears then procurement and delivery costs overtake revenue",
+    "source1": "https://entrackr.com/fintrackr/handpickd-posts-rs-286-cr-revenue-and-rs-43-cr-loss-in-fy26-12815932",
+    "source2": "",
+    "caveats": "RoC-based figures via Entrackr; procurement and revenue are accounting categories, not a formal gross-margin reconciliation.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T04:35:06.031Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-01",
+    "row": 237,
+    "missing": true
+  },
+  "hash": "cd9257ec1f49",
+  "importedAt": "2026-11-22T04:35:06.031Z",
+  "updatedAt": "2026-11-22T11:43:20.350Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

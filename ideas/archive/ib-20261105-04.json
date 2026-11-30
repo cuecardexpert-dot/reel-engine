@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261105-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-05",
+    "story": "India proposes immediate drug-factory licence suspension after failed quality tests",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Regulation / Pharma Quality",
+    "hook": "Medicine quality test fail ho gaya—but factory licence suspend karne se pehle notice aur response ka process. India ab kuch serious failures par immediate suspension propose kar raha hai. Speed vs due process ka balance kya hai?",
+    "mystery": "Why can a factory keep producing while regulators first issue a show-cause notice after critical drug-quality failures?",
+    "viral": "Patient safety + regulatory dilemma + dramatic process change",
+    "why": "Proposal targets critical failures such as sterility, impurities, assay and dissolution; comments open for 30 days.",
+    "angle": "Quality control shifts toward earlier intervention, while manufacturers need reliable testing and corrective-action review.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Medicine lab test → failure → old notice path vs proposed instant suspension → CAPA",
+    "source1": "https://www.reuters.com/legal/litigation/india-proposes-instant-manufacturing-licence-suspension-drugs-failing-quality-2026-11-04/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c5711ce0e7da",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.247Z",
+  "sheet": {
+    "id": "IB-20261105-04",
+    "row": 155,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

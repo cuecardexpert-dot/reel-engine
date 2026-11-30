@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261105-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-05",
+    "story": "SBI profit grows while a small data breach exposes banking's invisible cyber cost",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 91,
+    "type": "explainer",
+    "category": "Business Mystery / Banking Cybersecurity",
+    "hook": "SBI ka profit badha, loans 18% grow hue. But 3,897 customer records dark web par expose hue. Bank ka real risk sirf bad loans nahi—data trust bhi hai?",
+    "mystery": "How can a bank look financially stronger while a breach reveals an entirely different kind of risk?",
+    "viral": "Familiar bank + invisible cyber risk + financial vs operational contrast",
+    "why": "Cybersecurity investment and AI threat testing matter to depositors even when earnings are strong.",
+    "angle": "Bank resilience increasingly includes cyber controls, not just capital ratios; scale of incident should not be exaggerated.",
+    "numbers": "",
+    "companies": "",
+    "visual": "SBI results → loan book → dark web records → cyber testing lab",
+    "source1": "https://www.reuters.com/world/india/state-bank-india-posts-quarterly-profit-rise-2026-11-03/",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "7ae55df0a326",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.248Z",
+  "sheet": {
+    "id": "IB-20261105-05",
+    "row": 156,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

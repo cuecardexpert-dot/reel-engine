@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261026-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-26",
+    "story": "India's private capex pipeline hit ₹99.7 lakh crore—but the boom is becoming concentrated in fewer, much larger projects",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Business Mystery / Investment Economy",
+    "hook": "India ka private capex pipeline ₹99.7 lakh crore—39% up. Sounds amazing. But project count utna fast nahi badha: average project size 2.7x ho gaya, top sectors aur states mein concentration bhi badh rahi hai. Bigger investment boom… bigger risk kyun?",
+    "mystery": "If India's private investment pipeline is booming, why are lenders simultaneously being warned that the boom itself is becoming riskier?",
+    "viral": "₹99.7L cr giant number + 39% growth + boom-vs-risk contradiction + state/sector concentration + bank-lending stakes",
+    "why": "Union Bank research says the outstanding private capex pipeline reached ₹99.7 lakh crore in Sep 2026, up 39% YoY and 4.1x March 2014. The number of projects rose only 50% since 2014 while average project size rose 2.7x to ₹1,878 crore; manufacturing and electricity hold 74% of the pipeline.",
+    "angle": "A capex boom can create concentration risk: fewer mega-projects mean delays or failures can hit lenders and supply chains harder. Announced investment also does not equal executed factories; transmission investment lagging generation is one example of execution bottlenecks.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹99.7L cr counter → 5,311 projects → average project ₹1,878cr → Maharashtra 29% → manufacturing/electricity 74% → lender risk meter",
+    "source1": "",
+    "source2": "",
+    "caveats": "Pipeline means announced/outstanding projects, not completed investment. Keep execution-risk distinction explicit.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "28fd317a444f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.170Z",
+  "sheet": {
+    "id": "IB-20261026-02",
+    "row": 102,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 40 words"
+    ]
+  }
+}

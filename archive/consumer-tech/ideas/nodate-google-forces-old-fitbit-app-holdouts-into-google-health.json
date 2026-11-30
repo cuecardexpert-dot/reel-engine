@@ -1,0 +1,49 @@
+{
+  "id": "nodate-google-forces-old-fitbit-app-holdouts-into-google-health",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Google forces old Fitbit-app holdouts into Google Health",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Apps / Ecosystem Takeover",
+    "hook": "Google ne Fitbit ko ek din mein kill nahi kiya… usse slowly Google bana diya.",
+    "mystery": "Did Google improve Fitbit—or slowly turn Fitbit into Google?",
+    "viral": "Nostalgia + Big Tech takeover + user frustration",
+    "why": "Acquisitions can erase a product identity one layer at a time: account, app, APIs and brand.",
+    "angle": "Consumers can buy one product and later experience a very different ecosystem.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Fitbit logo → acquisition → old app → Google Health → forced update",
+    "source1": "TechRadar",
+    "source2": "Google Health / Fitbit support",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a9e2c97d7068",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

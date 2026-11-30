@@ -1,0 +1,49 @@
+{
+  "id": "nodate-e-ink-kaleido-4-color-display",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "E Ink Kaleido 4 color display",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "E-readers / Display Tech",
+    "hook": "Screen slow ho, phir bhi better kyun?",
+    "mystery": "Why would a slower-looking display be better for some gadgets?",
+    "viral": "Contradiction + visual",
+    "why": "Battery and eye-comfort tradeoffs matter",
+    "angle": "Display technology prioritizes different needs",
+    "numbers": "",
+    "companies": "",
+    "visual": "LCD vs E Ink",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "28b94dc6ace3",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

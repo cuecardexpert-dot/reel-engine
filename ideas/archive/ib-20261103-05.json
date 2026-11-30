@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261103-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-03",
+    "story": "Indian startup funding fell 47.5% in October—while startups simultaneously rushed into public markets",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Industry Shift / Startup Capital",
+    "hook": "October mein Indian startup funding 47.5% month-on-month girkar just $678 million. Koi $100 million+ private round nahi. Same month? Jio, Zetwerk aur AceVector public markets mein list hue. Startup capital dry ho raha hai—or bas private se public market shift ho raha hai?",
+    "mystery": "Why is private startup funding collapsing in the same month that Indian tech companies are proving they can raise billions from public investors?",
+    "viral": "47.5% funding crash + IPO boom contradiction + startup audience + capital-market shift + no $100m round",
+    "why": "Entrackr's October tracker says Indian startups raised $678 million, down 47.5% month-on-month, with no $100 million-plus private round. The same month saw high-profile public listings including Jio Platforms, Zetwerk and AceVector.",
+    "angle": "India's startup capital market may be bifurcating: mature companies with scale and disclosure can tap public markets while private growth capital becomes more selective. A weak monthly funding total can coexist with a strong exit/listing environment.",
+    "numbers": "",
+    "companies": "",
+    "visual": "VC cheque counter $678m / -47.5% → 'no $100m round' → IPO bell → Jio/Zetwerk/AceVector → private vs public capital split",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8c7fb7e9e829",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.238Z",
+  "sheet": {
+    "id": "IB-20261103-05",
+    "row": 146,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 43 words"
+    ]
+  }
+}

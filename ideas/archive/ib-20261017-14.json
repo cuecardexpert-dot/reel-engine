@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-14",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "ixigo processed ₹5,304 crore of travel bookings in a quarter—but its operating revenue was only ₹321 crore",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Model / Online Travel Aggregator",
+    "hook": "Ixigo ke through Q2 mein ₹5,304 crore ka travel value flow hua. But company ka revenue ₹321 crore. Baaki ₹4,900+ crore gaya kahan? Yahin OTA business model samajh aata hai.",
+    "mystery": "If ₹5,304 crore of bookings flowed through ixigo in one quarter, why did the company report only about ₹321 crore of operating revenue?",
+    "viral": "Huge-number mismatch + travel relatability + GMV/GTV-vs-revenue reveal + hotels emerging as new growth engine",
+    "why": "ixigo reported Q2 FY27 GTV of ₹5,304.47 crore, operating revenue of ₹320.96 crore and profit of ₹63 crore; hotel GTV, including Brevistay, rose 2.6x YoY to ₹111.34 crore.",
+    "angle": "Travel platforms do not own the full ticket value; they monetise slices around bookings and can increase wallet share by cross-selling higher-growth categories such as hotels.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹5,304cr giant counter → only ₹321cr stays as revenue → train/flight/bus icons → hotel tile grows 2.6x",
+    "source1": "",
+    "source2": "",
+    "caveats": "Need take-rate/segment fee disclosures before stating which booking category has the best margin.; Profit was partly aided by a FreshBus stake sale, so do not present ₹63 crore as purely operating business-model profit.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "aa1f7fab8029",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.102Z",
+  "sheet": {
+    "id": "IB-20261017-14",
+    "row": 50,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  }
+}

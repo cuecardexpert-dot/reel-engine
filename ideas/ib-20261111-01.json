@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261111-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-11",
+    "story": "ShareChat crosses ₹1,016 crore revenue but advertising falls 13% as paid chatrooms and microdramas become revenue engines",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Business Mystery / Social Media",
+    "hook": "ShareChat aur Moj ke 30 crore se zyada users hain. But advertising revenue 13% gira. Aur chatrooms se ₹471 crore, QuickTV subscriptions se ₹293 crore. Social media ka asli business ads se shift ho raha hai?",
+    "mystery": "Why does a social platform with 300m+ users earn more from chatrooms and subscriptions while its advertising business declines?",
+    "viral": "Familiar social apps + surprising revenue split + 672cr loss + monetisation mystery",
+    "why": "India's regional-language internet platforms are experimenting with paid engagement while Meta dominates ad monetisation.",
+    "angle": "FY26 revenue ₹1,016cr (+40.5%), ad ₹252cr (-13%), chatrooms ₹471cr, QuickTV ₹293cr; loss ₹672cr. Audience size alone doesn't guarantee advertising power.",
+    "numbers": "",
+    "companies": "",
+    "visual": "300m users → ad revenue down → chatroom ₹471cr → QuickTV ₹293cr → loss ₹672cr",
+    "source1": "https://entrackr.com/fintrackr/sharechat-parent-crosses-rs-1000-cr-revenue-in-fy26-posts-rs-672-cr-loss-12797478",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "f3575d39da13",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.961Z",
+  "sheet": {
+    "id": "IB-20261111-01",
+    "row": 13
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-20T12:34:00.584Z",
+  "theme": "newsprint",
+  "errors": [
+    "story.md missing: write the story spine first (viewer stake in India, hook, tension, escalation, twist, mechanism, payoff)",
+    "S11: no visual change for 6.2s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "S01: text under Instagram's right-side buttons — \"RBI Upper Layer list, Aug 2026 (as reported by Bus\" at [63,1238,1017,1269]",
+    "S01: frame mostly empty (content fills 38% of the frame height)",
+    "S04: frame mostly empty (content fills 18% of the frame height)",
+    "S06: frame mostly empty (content fills 28% of the frame height)",
+    "S16: frame mostly empty (content fills 19% of the frame height)"
+  ]
+}

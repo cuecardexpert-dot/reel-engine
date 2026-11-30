@@ -1,0 +1,63 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Regenerate: node scripts/voiceover.mjs reel-010",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Console lene ja rahe ho? Pehle *pocket* check kar lo!",
+      "say": "कंसोल लेने जा रहे हो? पहले... पॉकेट चेक कर लो!"
+    },
+    "S02": {
+      "line": "Pehle rule simple tha. *PS4* $399 mein aaya, teen saal mein *$299*.",
+      "say": "पहले रूल सिंपल था. पी एस फ़ोर, तीन सौ निन्यानवे में आया... तीन साल में, दो सौ निन्यानवे!"
+    },
+    "S03": {
+      "line": "Console purana, toh *sasta*. Par ab… *ulta* ho raha hai!",
+      "say": "कंसोल पुराना, तो सस्ता. पर अब... उल्टा हो रहा है!"
+    },
+    "S04": {
+      "line": "Launch se ab tak, *PS5* $150 mehnga. *Series X* pure $300! Aur *Switch 2* bhi $50 upar.",
+      "say": "लॉन्च से अब तक, पी एस फ़ाइव, डेढ़ सौ डॉलर महंगा. सीरीज़ एक्स, पूरे तीन सौ! और स्विच टू भी... पचास डॉलर ऊपर."
+    },
+    "S05": {
+      "line": "Toh purana console mehnga *kyun*?",
+      "say": "तो पुराना कंसोल महंगा... क्यों?"
+    },
+    "S06": {
+      "line": "Pehla reason: *memory*. Chip makers ka focus *AI servers* pe, gaming ki memory tight.",
+      "say": "पहला रीज़न: मेमोरी! चिप मेकर्स का फ़ोकस ए आई सर्वर्स पे, गेमिंग की मेमोरी टाइट."
+    },
+    "S07": {
+      "line": "*Microsoft* ke hisaab se memory aur storage ke daam *2.5 guna* se zyada!",
+      "say": "माइक्रोसॉफ़्ट के हिसाब से, मेमोरी और स्टोरेज के दाम... ढाई गुना से ज़्यादा!"
+    },
+    "S08": {
+      "line": "Aur 2027 tak yeh *phir double* ho sakte hain.",
+      "say": "और दो हज़ार सत्ताईस तक, ये फिर डबल हो सकते हैं!"
+    },
+    "S09": {
+      "line": "Doosra reason: *tariffs*. February mein *US Supreme Court* ne kuch tariffs radd kiye…",
+      "say": "दूसरा रीज़न: टैरिफ़्स! फ़रवरी में, यू एस सुप्रीम कोर्ट ने कुछ टैरिफ़्स रद्द किए..."
+    },
+    "S10": {
+      "line": "Par naye tariffs aa gaye. Aur console prices *ruke nahi*.",
+      "say": "पर नए टैरिफ़्स आ गए. और कंसोल प्राइसेस... रुके नहीं!"
+    },
+    "S11": {
+      "line": "*Nintendo* ne memory aur tariffs, dono ka naam liya. *Sony* ne koi specific reason nahi bataya.",
+      "say": "निंटेंडो ने मेमोरी और टैरिफ़्स, दोनों का नाम लिया. सोनी ने कोई स्पेसिफ़िक रीज़न नहीं बताया."
+    },
+    "S12": {
+      "line": "Asar? August mein US mein console sales, *2013* ke baad sabse kam!",
+      "say": "असर? अगस्त में यू एस में कंसोल सेल्स... दो हज़ार तेरह के बाद, सबसे कम!"
+    },
+    "S13": {
+      "line": "Analysts ko purana pattern *wapas* aata nahi dikhta. Price cut kam, *bundles* zyada.",
+      "say": "एनालिस्ट्स को पुराना पैटर्न वापस आता नहीं दिखता. प्राइस कट कम, बंडल्स ज़्यादा."
+    },
+    "S14": {
+      "line": "Toh lene se pehle, aaj ka *street price* check karo. Lenge, ya *wait* karenge? *Comment* karo!",
+      "say": "तो लेने से पहले, आज का स्ट्रीट प्राइस चेक करो. लेंगे, या वेट करेंगे? कमेंट करो!"
+    }
+  }
+}

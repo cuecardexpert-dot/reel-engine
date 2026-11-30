@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-20T15:03:35.378Z",
+      "file": "projects/reel-021/renders/v1-newsprint.mp4",
+      "overall": 4.6,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 4,
+        "story": 5,
+        "visuals": 5,
+        "pacing": 4,
+        "clarity": 5,
+        "polish": 5
+      },
+      "notes": {
+        "hook": "S01 opens on a half-faded '26 crore' card. The line is an abstract dilemma with no question and no viewer stake. Few would stop scrolling.",
+        "story": "The 'free-offer trap' only pays off in the last 6 s. 'So how?' (S05) is answered at once, and 60 s of 2016 history goes by before the viewer's own bill appears.",
+        "visuals": "Real proof cards (₹0 ticket, ₹345 pack, Q3 results) work. But the bottom half is empty in most frames (0:04–0:28, 0:37–0:40, 0:52), and the text is tiny.",
+        "pacing": "The same 26 crore card holds 0:00–0:09 and '90 days' holds 0:25–0:30. At 91 s it is padded with legal detail (S05–S06).",
+        "clarity": "The TRAI/TDSAT back-and-forth (S06) and the tiny S10 diagram lose a cold viewer. Sources are unreadably small. '26 crore customers' is never explained as Airtel's base.",
+        "polish": "Captions split mid-phrase ('crore customers.', 'to try Jio'), so emphasis lands on random words. 'SAME OFFER' is clipped at 0:34. Body text in cards is too small to read on a phone."
+      },
+      "best": [
+        "Real artefact cards: Jio ₹0 Welcome ticket (S02), Airtel ₹345 pack (S08), Q3 FY17 profit −55% (S11)",
+        "Ending turns history into a viewer checklist (S15) and ties back to today's ₹239→₹299 hike (S14)"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:09",
+          "problem": "The hook is an abstract Airtel dilemma, faded in on frame 1, with no stake for the viewer and no question. One card holds for 9 s.",
+          "fix": "Open on S14's ₹239→₹299 (+25%) card at full opacity: 'Your ₹299 recharge started with a free Jio SIM in 2016. Who won?' Then cut to the Jio ₹0 ticket by 0:03."
+        },
+        {
+          "where": "S04–S06 / 0:20–0:36",
+          "problem": "The 4GB→1GB cap and the TRAI 90-day/TDSAT legal detour are dead weight. 'So how?' is resolved within seconds, and '90 days' sits static for 5 s.",
+          "fix": "Merge into one 8 s beat ('Jio stretched free to March with a new offer; Airtel cried foul'). Cut S04. Target a 65–70 s runtime."
+        },
+        {
+          "where": "Most graphics: 0:04, 0:16–0:28, 0:37–0:40, 0:52, 1:25",
+          "problem": "Cards sit in the top third. The lower half is blank paper, and body text and sources are too small to read on a phone.",
+          "fix": "Scale the cards to fill ~70% of the frame height and double the body and source font sizes. Put the caption directly under the card, and add a punch-in or secondary element in the empty space."
+        }
+      ],
+      "oneLine": "Solid research and real receipts, buried under a confusing hook, half-empty frames and 20 seconds of TRAI paperwork nobody asked for.",
+      "costUsd": 0.2494898,
+      "frames": "projects/reel-021/review/v1/frames.jpg"
+    }
+  ]
+}

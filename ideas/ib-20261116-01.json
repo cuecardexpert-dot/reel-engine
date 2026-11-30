@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261116-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "MeitY questions in-home camera recordings used to train physical AI by home-services platforms",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Regulation / AI Privacy",
+    "hook": "Ghar mein cleaning ke liye worker bulaya... lekin uske camera se AI robots train ho rahe hain? Ab MeitY ne sawaal uthaye.",
+    "mystery": "Why would an app providing household help record work inside homes to train future robots—and who owns that data?",
+    "viral": "Privacy shock + familiar home services + worker consent + future robotics",
+    "why": "Home-service users and gig workers face privacy and consent risks from first-person video collection.",
+    "angle": "Physical AI needs real-world movement data; collection economics collide with household privacy, worker rights and data sovereignty.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Home doorway → wearable camera POV → AI robot training dataset → consent and data-flow diagram",
+    "source1": "https://entrackr.com/news/meity-examines-data-collection-by-home-services-platforms-for-physical-ai-training-12806000",
+    "source2": "https://entrackr.com/news/pronto-widens-ai-camera-rollout-in-homes-with-verified-offering-12192910",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "68cb9f8786c4",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.972Z",
+  "sheet": {
+    "id": "IB-20261116-01",
+    "row": 21
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 22 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

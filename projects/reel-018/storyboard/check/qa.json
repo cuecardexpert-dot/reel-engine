@@ -1,0 +1,15 @@
+{
+  "at": "2026-11-20T12:32:25.430Z",
+  "theme": "newsprint",
+  "errors": [
+    "story.md missing: write the story spine first (viewer stake in India, hook, tension, escalation, twist, mechanism, payoff)",
+    "S07: no visual change for 6.5s (keep a beat every 2–5 s: build, swap, zoom, counter)",
+    "S10: no visual change for 5.7s (keep a beat every 2–5 s: build, swap, zoom, counter)"
+  ],
+  "warnings": [
+    "logo for \"Britannia\" shows as text (no logo file)",
+    "S05: frame mostly empty (content fills 36% of the frame height)",
+    "S06: frame mostly empty (content fills 18% of the frame height)",
+    "S13: frame mostly empty (content fills 35% of the frame height)"
+  ]
+}

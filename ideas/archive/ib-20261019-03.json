@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261019-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-19",
+    "story": "India's E20 petrol programme just stopped using sugar because food prices and fuel policy collided",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Business Mystery / Ethanol & Food",
+    "hook": "India petrol mein 20% ethanol blend karta hai to reduce oil imports. Lekin 2026-27 tender mein sugarcane juice aur sugar syrup se ethanol ka diversion zero kar diya gaya. Fuel policy suddenly kitchen sugar se kyun takra gayi?",
+    "mystery": "India wants ethanol in petrol to reduce oil imports—but what happens when the crop used to make fuel is also needed to keep sugar affordable?",
+    "viral": "Petrol + sugar + farmers + climate + food-vs-fuel contradiction + E20 relevance",
+    "why": "State oil companies' 2026-27 tender seeks about 11 billion litres of ethanol but excludes sugarcane juice, sugar syrup and B-heavy molasses after poor rainfall and high sugar prices; grain-based sources remain eligible.",
+    "angle": "Energy security and food security compete for the same agricultural feedstock. When crop supply tightens, the 'green fuel' system must shift inputs rather than blindly maximise blending from one source.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Petrol pump E20 → sugarcane field → sugar bowl price ↑ → tender says zero diversion → maize/rice ethanol arrows",
+    "source1": "",
+    "source2": "",
+    "caveats": "Ethanol blending continues; only specified sugar-based feedstocks are excluded from this tender. Do not say E20 has been cancelled.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "777685bc4bfe",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.116Z",
+  "sheet": {
+    "id": "IB-20261019-03",
+    "row": 61,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 38 words"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261023-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-23",
+    "story": "India restricted silver imports to protect the rupee—then suddenly authorised about 6,500 tonnes while demand is weak",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Precious Metals & Currency",
+    "hook": "India ne May-June mein silver imports restrict kiye to protect forex reserves. Ab around 6,500 tonnes import permits issue hue—even while dealers say demand weak hai. Policy suddenly reverse kyun lag rahi hai?",
+    "mystery": "Why would India restrict silver imports to protect foreign-exchange reserves and then permit far more silver than dealers think the country may need over the next six months?",
+    "viral": "Silver/jewellery familiarity + 6,500-tonne surprise + rupee tension + festive season + policy reversal mystery",
+    "why": "India has authorised around 6,500 metric tonnes of silver imports over six months after restricting most silver imports in May-June. India imports more than 80% of its silver needs; domestic premiums fell sharply after the permits, while dealers say current jewellery/investment demand remains weak.",
+    "angle": "Import controls create a three-way trade-off: support the rupee and reserves, keep domestic metal available at reasonable premiums, and avoid starving jewellery/industrial users. Tight controls can themselves create scarcity premiums that later force policy relief.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Silver bar → import gate closes → domestic premium spikes → 6,500t permit → premium collapses → rupee/forex scale",
+    "source1": "",
+    "source2": "",
+    "caveats": "Permits were reported by four bullion dealers; do not imply government has reversed the entire import-control regime. Demand outlook is dealer assessment.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "10b832d314b7",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.143Z",
+  "sheet": {
+    "id": "IB-20261023-03",
+    "row": 83,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 33 words"
+    ]
+  }
+}

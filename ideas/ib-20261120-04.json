@@ -1,0 +1,47 @@
+{
+  "id": "ib-20261120-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Four firms including Coal India win initial approval under ₹7,280 crore rare-earth magnet scheme",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Critical Minerals",
+    "hook": "₹7,280 crore magnet scheme mein Coal India bhi select hua; coal company electric vehicles ke magnets kyun banayegi?",
+    "mystery": "Why is a coal producer entering a strategic manufacturing supply chain for electric vehicles?",
+    "viral": "Unexpected company pivot + China dependence + EV supply chain",
+    "why": "EV makers and manufacturers need reliable magnet supplies beyond imports.",
+    "angle": "The scarce industrial capability is not just mineral reserves but converting them into high-performance finished magnets.",
+    "numbers": "₹7,280 crore scheme outlay (approved Nov 2025); 4 firms awarded LoIs (Nov 19 2026); 6,000 tonnes/year planned magnet capacity (scheme target)",
+    "companies": "Coal India, ReNew, Prozeal Green Energy, Midwest Energy",
+    "visual": "Coal mine to rare-earth processing to EV motor chain",
+    "source1": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/coal-india-renew-among-four-firms-selected-for-rs-7280-crore-rare-earth-magnet-scheme/articleshow/135989280.cms",
+    "source2": "https://www.livemint.com/news/india/coal-india-renew-incentives-for-rare-earth-magnet-manufacturing-11795089127289.html",
+    "caveats": "FOLLOW-UP: Four specific recipients got letters of intent, a new implementation milestone; no operating plants or achieved output yet.",
+    "notes": "",
+    "followUpOf": "IB-20261015-05",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T02:55:07.752Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261120-04",
+    "row": 33
+  },
+  "hash": "dcb1652f0d14",
+  "importedAt": "2026-11-20T02:55:07.752Z",
+  "updatedAt": "2026-11-22T11:43:19.998Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

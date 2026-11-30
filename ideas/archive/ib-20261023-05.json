@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261023-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-23",
+    "story": "Pirelli will put its brand on up to 800,000 tyres made by India's BKT before potentially building a joint factory",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Strategic Bet / Manufacturing Partnership",
+    "hook": "Pirelli India mein factory build karke start nahi kar raha. Pehle BKT up to 8 lakh Pirelli-branded tyres manufacture karega. Uske baad 50:50 plant possible hai. Global brand pehle kisi aur ki factory kyun use karega?",
+    "mystery": "Why would a premium Italian tyre brand use an Indian manufacturer's factories first instead of immediately spending years building its own plant?",
+    "viral": "Global brand + Made-in-India + asset-light market entry + 800k tyres + JV escalation",
+    "why": "Pirelli and Balkrishna Industries agreed that BKT will produce up to 800,000 Pirelli-branded tyres in India by 2030, with a second phase contemplating a 50:50 joint venture and local plant for high-value car tyres.",
+    "angle": "Contract manufacturing can be a low-risk bridge into local production: a foreign brand can test demand, localise supply and learn the market before committing capital to a dedicated factory; the Indian manufacturer moves up the value chain at the same time.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Pirelli tyre → BKT factory → 800,000 counter → India market → 50:50 JV factory blueprint",
+    "source1": "",
+    "source2": "",
+    "caveats": "Second-phase JV is contemplated, not guaranteed. Do not imply 800,000 tyres are annual production; agreement says up to 800,000 by 2030.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d59636a28b4f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.146Z",
+  "sheet": {
+    "id": "IB-20261023-05",
+    "row": 85,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

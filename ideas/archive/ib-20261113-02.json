@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261113-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-13",
+    "story": "India's inflation breaches RBI's 6% ceiling even as growth outlook improves",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Business Mystery / Economy",
+    "hook": "India ki economy 7% grow kar sakti hai—Moody's optimistic hai. Lekin October inflation 6.09% pahunch gayi, RBI ki limit se upar. Growth strong hai toh aam aadmi par pressure kyun?",
+    "mystery": "How can growth expectations improve while food inflation pushes prices beyond the RBI tolerance band?",
+    "viral": "Macro contradiction + grocery bills + interest-rate consequence",
+    "why": "Households face higher food bills while borrowers may face higher rates despite robust headline GDP growth.",
+    "angle": "Headline GDP growth and household purchasing power can diverge; inflation may force monetary tightening that slows future demand.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Grocery basket → CPI 6.09% → RBI 6% ceiling → loan EMI → GDP 7% forecast",
+    "source1": "https://www.reuters.com/world/india/view-indias-october-retail-inflation-609-on-year-2026-11-12/",
+    "source2": "https://www.reuters.com/world/india/moodys-lifts-india-growth-forecast-sees-economy-well-positioned-sustain-near-7-2026-11-11/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "f29bc74bc220",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.284Z",
+  "sheet": {
+    "id": "IB-20261113-02",
+    "row": 183,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  }
+}

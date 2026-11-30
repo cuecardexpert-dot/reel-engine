@@ -1,0 +1,55 @@
+{
+  "id": "ib-20261029-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-29",
+    "story": "India imports millions of shipping containers even though its exports depend on them—now it is spending ₹10,000 crore to make the box itself",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Logistics Manufacturing",
+    "hook": "India duniya ko cars, chemicals, textiles aur machinery export karta hai. But jis steel box mein ye goods travel karte hain—shipping container—uske liye India heavily imports par dependent hai. China makes about 95% of global containers. Ab India ₹10,000 crore sirf box banane par kyun spend kar raha hai?",
+    "mystery": "How can a country with giant ports and export ambitions still depend heavily on imported steel boxes to move its own goods?",
+    "viral": "Invisible object + 95% China dominance + ₹10,000cr scheme + export/shipping-crisis relatability + supply-chain reveal",
+    "why": "The Union Cabinet approved a ₹10,000 crore Container Manufacturing Promotion Scheme through FY40, aiming to expand domestic capacity nearly tenfold to 7.5 lakh TEUs annually. India imports nearly 2 million containers a year, while China produces about 95% of global supply.",
+    "angle": "Trade resilience can depend on mundane infrastructure. A shortage of empty containers can disrupt exports even when factories, ports and ships are available; manufacturing sovereignty therefore extends to standardised logistics equipment and its components.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Export factory → cargo reaches port → no container → China 95% map → ₹10,000cr scheme → Indian container factory → ship sails",
+    "source1": "",
+    "source2": "",
+    "caveats": "Capacity target is 7.5 lakh TEUs annually, not enough to replace all current imports immediately; China share is global production, not India's exact import share.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "92fff62b107c",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.192Z",
+  "sheet": {
+    "id": "IB-20261029-01",
+    "row": 117,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 49 words",
+      "Story is 23 words"
+    ]
+  }
+}

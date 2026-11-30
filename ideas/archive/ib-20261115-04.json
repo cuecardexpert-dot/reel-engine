@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261115-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-15",
+    "story": "Costco says some AI projects boost productivity 60% while shifting tech work in-house in Hyderabad",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "explainer",
+    "category": "Industry Shift / GCC / AI",
+    "hook": "AI ne Costco ke kuch tech projects mein productivity 60% tak badhai. Phir bhi Hyderabad mein apni tech team expand kyun kar raha hai?",
+    "mystery": "If AI improves tech productivity by up to 60%, why does Costco want more permanent technology employees?",
+    "viral": "AI versus hiring contradiction + GCC relevance + outsourcing shift + Indian IT careers",
+    "why": "Costco's Hyderabad GCC has over 70 staff and plans several hundred in coming years; some projects show up to 60% AI productivity gains.",
+    "angle": "AI may change the mix of work, while firms bring strategic product and data capabilities in-house instead of relying heavily on contractors.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Costco store → Hyderabad GCC → 60% productivity label → 50:50 to 75:25 employee-contractor mix",
+    "source1": "https://www.costco.com/",
+    "source2": "https://www.reuters.com/world/india/costco-eyes-broader-india-tech-footprint-ai-bets-grow-2026-11-12/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ef1a6c878b1d",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.298Z",
+  "sheet": {
+    "id": "IB-20261115-04",
+    "row": 194,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 24 words"
+    ]
+  }
+}

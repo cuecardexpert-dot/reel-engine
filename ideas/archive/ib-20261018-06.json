@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261018-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-18",
+    "story": "India wants to replace imported aerospace metals—but qualifying the metal can be harder than making it",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 91,
+    "type": "explainer",
+    "category": "Strategic Bet / Aerospace Materials",
+    "hook": "Aircraft ka metal sirf 'metal' nahi hota. India alloy bana bhi le, customer use tab tak aircraft mein nahi lagayega jab tak years-long qualification pass na ho. Yahi hidden bottleneck ab Indian companies attack kar rahi hain.",
+    "mystery": "Why can India build aircraft and defence systems yet still depend on a small set of highly qualified imported metals and alloys?",
+    "viral": "Hidden component + defence/aviation + import substitution + qualification moat + India manufacturing",
+    "why": "Indian suppliers including MIDHANI, PTC Industries and Hindalco-linked operations are expanding aerospace-grade titanium, nickel-alloy and aluminium capabilities; MIDHANI has secured GE Aerospace S400 testing approval while PTC has agreements with global aerospace suppliers.",
+    "angle": "Advanced manufacturing moats often sit in certification and repeatable quality rather than factory capacity alone; once qualified, suppliers can enter long-duration global aerospace programmes with high switching costs.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Aircraft → zoom into turbine/metal → Indian alloy plant → qualification checklist → GE/Airbus supplier chain",
+    "source1": "",
+    "source2": "",
+    "caveats": "Strong strategic story but lower consumer relatability; verify individual qualification/order claims from company disclosures before scripting.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e34e4b30b805",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.113Z",
+  "sheet": {
+    "id": "IB-20261018-06",
+    "row": 58,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

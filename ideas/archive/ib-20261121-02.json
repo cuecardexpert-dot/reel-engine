@@ -1,0 +1,370 @@
+{
+  "id": "ib-20261121-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "Voltas and Atomberg commit ₹200 crore to Indian AC compressor venture",
+    "verdict": "MAKE",
+    "priority": "RECORD NEXT",
+    "score": 96,
+    "type": "story",
+    "category": "Strategic Bet / Manufacturing",
+    "hook": "Voltas aur Atomberg ₹200 crore compressors par laga rahe hain; AC ka asli control kis component mein hai?",
+    "mystery": "Why do an established AC maker and a fan startup join forces on compressors?",
+    "viral": "Unexpected appliance alliance",
+    "why": "Indian AC pricing and manufacturing depend on critical components.",
+    "angle": "The competition may shift from finished appliances to compressor supply and technology.",
+    "numbers": "Nov 2026: ₹100 crore Voltas commitment; Nov 2026: ₹100 crore Atomberg commitment; Nov 2026: 50% Voltas equity stake",
+    "companies": "Voltas, Atomberg Innovation, Atomberg Airtech",
+    "visual": "Exploded AC highlights compressor and investment split",
+    "source1": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-coal-india-ashoka-buildcon-signature-global-voltas-paytm-dilip-buildcon-atul-iifl-capital-services-in-focus-on-20-november-14085227.html",
+    "source2": "",
+    "caveats": "Venture agreed; future output and import substitution not yet established.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "script-ready",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-21T17:09:37.320Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-21T17:11:42.728Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-21T17:12:58.906Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-21T17:13:47.568Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-21T17:14:13.008Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-22T05:38:08.458Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-02",
+    "row": 230,
+    "missing": true
+  },
+  "hash": "65748f789222",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.335Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-21T17:09:37.320Z",
+    "event": "On 19 Nov 2026 Voltas told the stock exchanges that it had signed a definitive joint venture agreement with Atomberg Innovation Pvt Ltd (AIPL), Atomberg's B2B subsidiary. Under it Voltas will buy 50% of Atomberg Airtech Pvt Ltd (AAPL), which will make room AC compressors and their parts in India, and each partner has a funding commitment of up to ₹100 crore. This follows a binding term sheet that Voltas announced on 14 Aug 2026 alongside its Q1 FY27 results. Closing still depends on conditions precedent.",
+    "eventDate": "2026-11-19",
+    "premise": {
+      "holds": "partly",
+      "note": "The core holds: a 50:50 compressor JV with up to ₹100 crore from each side. Three framing fixes are needed. (1) ₹200 crore is the combined maximum commitment, invested over time as the JV board decides; it is not money already committed or spent. (2) Atomberg is more than a fan startup. It already supplies motors and electronics to Voltas, Godrej and Blue Star and brings BLDC motor and drive technology as the technology partner. (3) Voltas reportedly gets board control and AAPL becomes its subsidiary, so this is not an equal-control partnership. Atomberg's first compressor prototype only came in March 2026 and is largely untested, so output and import substitution are still in the future."
+    },
+    "mechanism": "This is about backward integration into the most import-dependent, highest-cost part of an AC, and reducing exposure to China. The compressor is roughly 20–30% of a room AC's cost, and India's supply depends heavily on two Chinese makers, Highly and GMCC. Voltas tried to set up a JV with Highly in 2022, and it fell through because of government restrictions on Chinese investment. Atomberg offers a non-Chinese technology partner with in-house motor and drive skills. Voltas offers guaranteed volume as anchor customer. The JV can also sell to rival AC brands, so the contest could move from finished ACs to who controls compressor supply. Local value addition also matters for PLI-style incentives and margins.",
+    "claims": [
+      {
+        "claim": "Voltas executed a definitive JV agreement with Atomberg Innovation Pvt Ltd on 19 Nov 2026 to acquire 50% of Atomberg Airtech Pvt Ltd",
+        "kind": "verified",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "Business Upturn says its report is based on Voltas's NSE filing. Sahi and Multibagg match. I did not open the NSE filing itself."
+      },
+      {
+        "claim": "Each partner has a maximum funding commitment of ₹100 crore (₹200 crore combined)",
+        "kind": "verified",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "It is a ceiling ('up to'), invested over time as the JV board decides, not a lump sum. Sahi reports the same figure."
+      },
+      {
+        "claim": "A binding term sheet was approved and announced on 14 Aug 2026 with Voltas's Q1 FY27 results",
+        "kind": "verified",
+        "source": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/",
+        "note": "Upstox cites a separate regulatory filing and Inc42 reports the same. One Sahi line calls it 'non-binding', which goes against the other sources."
+      },
+      {
+        "claim": "Voltas will be the anchor customer and Atomberg the technology partner; the JV may also supply other room AC brands in India",
+        "kind": "company-claim",
+        "source": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/",
+        "note": "This comes from Voltas's statement and filing language, also reported by Inc42 and Sahi."
+      },
+      {
+        "claim": "Voltas can nominate 4 of the 5 directors and controls the board, making AAPL a Voltas subsidiary",
+        "kind": "company-claim",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "This is from the November filing as reported. Reports of the August term sheet said 3 of 5 for Voltas and 2 for Atomberg. Treat 4:1 as the latest terms, but check the NSE filing first."
+      },
+      {
+        "claim": "Annual capacity of about 2.8 million room AC compressors",
+        "kind": "unverified",
+        "source": "https://www.sahi.com/blogs/voltas-atomberg-ac-compressor-plant-chennai-jv",
+        "note": "This appears only on Sahi and Multibagg. The Ken quotes Voltas MD Mukundan Menon on the Q1 call saying the plant would start with 'just a million units'. Use ~1 million initial capacity, or leave the number out."
+      },
+      {
+        "claim": "The plant will be in Chennai",
+        "kind": "unverified",
+        "source": "https://www.sahi.com/blogs/voltas-atomberg-ac-compressor-plant-chennai-jv",
+        "note": "Only the Sahi blog says this. I did not see it in the filing coverage."
+      },
+      {
+        "claim": "The compressor makes up a large share of AC cost (Ken: 'a fifth'; Sahi: 'roughly 30%')",
+        "kind": "unverified",
+        "source": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/",
+        "note": "The two outlets give different figures. Say 'about 20–30%' or 'the single most expensive part', and attribute it."
+      },
+      {
+        "claim": "India's AC compressor supply depends almost entirely on two Chinese players, Highly and GMCC",
+        "kind": "unverified",
+        "source": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/",
+        "note": "This is The Ken's reporting (paywalled; I saw it in the visible text). No industry data source. Attribute it to The Ken."
+      },
+      {
+        "claim": "A 2022 Voltas–Highly International JV fell through over restrictions on Chinese investment",
+        "kind": "unverified",
+        "source": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/",
+        "note": "This is a single-source claim. It is strong for the story, but confirm it before putting it on screen."
+      },
+      {
+        "claim": "Atomberg's first AC compressor prototype came in March 2026 and is largely untested",
+        "kind": "unverified",
+        "source": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/",
+        "note": "This is The Ken's reporting, partly based on Atomberg's draft IPO papers."
+      },
+      {
+        "claim": "The JV will replace compressor imports and change AC pricing",
+        "kind": "forecast",
+        "note": "No output has started and no timeline has been disclosed. Present it only as what to watch."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "up to ₹100 crore",
+        "what": "Voltas maximum funding commitment to the JV",
+        "period": "JVA signed 19 Nov 2026",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/"
+      },
+      {
+        "value": "up to ₹100 crore",
+        "what": "Atomberg Innovation (AIPL) maximum funding commitment",
+        "period": "JVA signed 19 Nov 2026",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/"
+      },
+      {
+        "value": "50%",
+        "what": "Voltas equity stake in Atomberg Airtech Pvt Ltd on closing (50:50 JV)",
+        "period": "on closing, after 19 Nov 2026 JVA",
+        "source": "https://www.sahi.com/news/voltas-executes-jv-agreement-with-atomberg-to-acquire-50-stake-for-100-crore-investment"
+      },
+      {
+        "value": "4 of 5",
+        "what": "Board directors Voltas can nominate",
+        "period": "per Nov 2026 JVA (August reports said 3 of 5)",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/"
+      },
+      {
+        "value": "~1 million units",
+        "what": "Initial compressor capacity per Voltas MD on the earnings call",
+        "period": "Q1 FY27 call, Aug 2026",
+        "source": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/"
+      },
+      {
+        "value": "~2.8 million units/year",
+        "what": "Reported compressor capacity (conflicts with ~1 million)",
+        "period": "reported Aug–Oct 2026",
+        "source": "https://www.sahi.com/blogs/voltas-atomberg-ac-compressor-plant-chennai-jv"
+      },
+      {
+        "value": "about 20–30%",
+        "what": "Compressor share of room AC cost (sources differ)",
+        "period": "industry estimate, 2026",
+        "source": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/"
+      },
+      {
+        "value": "14 Aug 2026",
+        "what": "Binding term sheet approved by Voltas board",
+        "period": "Q1 FY27 results day",
+        "source": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/"
+      }
+    ],
+    "companies": [
+      "Voltas",
+      "Atomberg Technologies",
+      "Atomberg Innovation Pvt Ltd",
+      "Atomberg Airtech Pvt Ltd",
+      "GMCC",
+      "Highly"
+    ],
+    "sources": [
+      {
+        "url": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "title": "Voltas secures joint venture with Atomberg Innovation India for ₹100 crores (Business Upturn, 19 Nov 2026, based on NSE filing)",
+        "primary": false
+      },
+      {
+        "url": "https://www.sahi.com/news/voltas-executes-jv-agreement-with-atomberg-to-acquire-50-stake-for-100-crore-investment",
+        "title": "Voltas Executes JV Agreement With Atomberg To Acquire 50% Stake For ₹100 Crore Investment (Sahi)",
+        "primary": false
+      },
+      {
+        "url": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/",
+        "title": "Voltas Q1 FY27 results; firm forms JV with Atomberg Innovation (Upstox, 14 Aug 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://inc42.com/buzz/atomberg-to-form-jv-with-voltas-to-manufacture-ac-compressors/",
+        "title": "Atomberg To Form JV With Voltas To Manufacture AC Compressors (Inc42, 15 Aug 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/",
+        "title": "72-year-old Voltas turns to 14-year-old Atomberg for help (The Ken, 28 Aug 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.sahi.com/blogs/voltas-atomberg-ac-compressor-plant-chennai-jv",
+        "title": "Voltas, Atomberg to Set Up AC Compressor Plant in Chennai (Sahi blog)",
+        "primary": false
+      },
+      {
+        "url": "https://www.multibagg.ai/market-pulse/articles/voltas-compressor-board-control-announcement-cmwnnd6fo00492lktje4byvy8",
+        "title": "Voltas gains board control in 50:50 compressor joint venture (Multibagg)",
+        "primary": false
+      },
+      {
+        "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-coal-india-ashoka-buildcon-signature-global-voltas-paytm-dilip-buildcon-atul-iifl-capital-services-in-focus-on-20-november-14085227.html",
+        "title": "Stocks to watch today, 20 November (Moneycontrol; sheet source, could not be fetched)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "I did not open the NSE/BSE filing itself, so all filing terms come from secondary reports. Get the Voltas filing of 19 Nov 2026 before putting the board split or funding on screen.",
+      "Board split: 4:1 (Nov JVA reports) or 3:2 (August term-sheet reports)?",
+      "Capacity: about 1 million initial units (MD on the earnings call) or 2.8 million/year (Sahi/Multibagg)?",
+      "Plant location (Chennai) and start-of-production timeline are not in the filing coverage.",
+      "Compressor share of AC cost: sources say a fifth or about 30%.",
+      "Whether Atomberg's compressor technology works at scale, since the prototype only arrived in March 2026.",
+      "The Chinese duopoly (Highly, GMCC) and the failed 2022 Voltas–Highly JV each come from one source (The Ken).",
+      "Closing is subject to conditions precedent, and the money will be invested in tranches over time.",
+      "No Ministry or PLI data checked on India's compressor imports or local makers (e.g. LG, Daikin, Rechi local plants)."
+    ],
+    "verdict": "go",
+    "verdictNote": "The JV, its 50:50 structure and the up-to-₹100 crore commitment from each side are consistent across filing-based reports from August and November 2026. The China-dependence and failed-Highly-JV angle gives a real second-order story. Frame ₹200 crore as a ceiling, not cash spent, use ~1 million initial capacity (or leave capacity out), and attribute The Ken's claims.",
+    "model": "default",
+    "doneAt": "2026-11-21T17:11:42.727Z",
+    "basedOn": "65748f789222"
+  },
+  "draft": {
+    "title": "Voltas and Atomberg's ₹200 crore bet on the part inside your AC",
+    "hooks": [
+      "Voltas and Atomberg could put up to ₹200 crore into one part of your AC. Why that part?",
+      "Voltas sells ACs, Atomberg is known for fans. Why are they teaming up on compressors?",
+      "Up to ₹100 crore each from Voltas and Atomberg, and it all goes into the part that cools your room. Why?"
+    ],
+    "hook": 0,
+    "script": "Voltas and Atomberg could put up to ₹200 crore into one part of your AC. Why that part? Voltas makes air conditioners. Most people know Atomberg for fans. So why does the AC company need the fan company? In August it was only a term sheet. On 19 November, Voltas told the exchanges it had signed the final deal. Voltas buys 50% of Atomberg Airtech, a company that will make room AC compressors in India. Each side puts in up to ₹100 crore. So it's fifty-fifty? Not quite. Voltas says it will control the board, which makes the venture a Voltas subsidiary. So what does Atomberg bring? The companies say it brings the technology, and Voltas brings the demand as the anchor customer. Here's the twist. The venture may also sell compressors to rival AC brands. The fight could move from who sells your AC to who makes the part inside it. But nothing has been built yet, and the deal hasn't closed. So next time you buy an AC, check who made its compressor.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "Up to ₹200 crore combined (up to ₹100 crore from each side)",
+        "status": "verified",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "Rests on C2. Said as 'up to' and 'could put' because it is a maximum commitment paid over time, not money already spent"
+      },
+      {
+        "claim": "In August it was only a term sheet",
+        "status": "verified",
+        "source": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/",
+        "note": "Rests on C3: binding term sheet announced 14 Aug 2026 with the Q1 FY27 results"
+      },
+      {
+        "claim": "On 19 November, Voltas told the exchanges it had signed the final deal",
+        "status": "verified",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "Rests on C1: definitive JV agreement signed 19 Nov 2026. The filing itself was not opened, so this comes from secondary reports"
+      },
+      {
+        "claim": "Voltas buys 50% of Atomberg Airtech",
+        "status": "verified",
+        "source": "https://www.sahi.com/news/voltas-executes-jv-agreement-with-atomberg-to-acquire-50-stake-for-100-crore-investment",
+        "note": "Rests on C1 and the 50% number. The stake comes on closing, and the script says the deal hasn't closed"
+      },
+      {
+        "claim": "Atomberg Airtech will make room AC compressors in India",
+        "status": "verified",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "Rests on C1 and the dossier event (the JV will make room AC compressors and their parts in India). Said as future, no output claimed"
+      },
+      {
+        "claim": "Voltas says it will control the board, which makes the venture a Voltas subsidiary",
+        "status": "verified",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "Company claim C5, attributed ('Voltas says'). The 4-of-5 vs 3-of-5 board split is unresolved, so the script gives no number"
+      },
+      {
+        "claim": "The companies say Atomberg brings the technology and Voltas is the anchor customer",
+        "status": "verified",
+        "source": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/",
+        "note": "Company claim C4, attributed ('The companies say')"
+      },
+      {
+        "claim": "The venture may also sell compressors to rival AC brands",
+        "status": "verified",
+        "source": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/",
+        "note": "Company claim C4, said as 'may'"
+      },
+      {
+        "claim": "The fight could move from who sells your AC to who makes the part inside it",
+        "status": "verified",
+        "source": "https://upstox.com/news/market-news/earnings/voltas-q1-fy-27-results-net-profit-grows-53-yo-y-firm-forms-jv-with-atomberg-innovation/article-198696/",
+        "note": "Labelled forecast ('could') drawn from the idea's hidden angle and C4. It is not stated as fact"
+      },
+      {
+        "claim": "Nothing has been built yet, and the deal hasn't closed",
+        "status": "verified",
+        "source": "https://businessupturn.com/business/voltas-secures-joint-venture-with-atomberg-innovation-india-for-rs100-crores/",
+        "note": "Dossier event: closing depends on conditions precedent. Caveat: output and import substitution are not yet established"
+      },
+      {
+        "claim": "Most people know Atomberg for fans; Voltas makes air conditioners",
+        "status": "unclear",
+        "note": "Framing for the mystery, from the idea brief. The dossier doesn't list it as a claim. It is general brand context, not a number. Atomberg's technology role (C4) is credited in the script so it isn't reduced to 'a fan startup'"
+      },
+      {
+        "claim": "Removed: compressor cost share (20–30%), Chinese suppliers Highly and GMCC, the failed 2022 Voltas–Highly JV, the March 2026 prototype, capacity (1M vs 2.8M), Chennai plant, AC price impact",
+        "status": "unclear",
+        "source": "https://the-ken.com/story/72-year-old-voltas-turns-to-14-year-old-atomberg-for-help/",
+        "note": "C6–C11 are unverified and C12 is only a forecast, so all of these were left out of the script"
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-21T17:12:58.906Z",
+    "writtenAt": "2026-11-21T17:13:47.568Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-22T05:11:44.767Z",
+    "scriptHash": "71fac2dae602",
+    "researchVersion": 1,
+    "override": "context"
+  }
+}

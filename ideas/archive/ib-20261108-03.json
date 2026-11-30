@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261108-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-08",
+    "story": "Titan profit more than doubles but one-time gain masks underlying growth",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "explainer",
+    "category": "Business Mystery / Earnings Quality",
+    "hook": "Titan ka profit more than double. But ₹671 crore one-time gain hatao toh picture badal jaati hai. Aur India mein jewellery volume 20% down. Real growth kitni?",
+    "mystery": "How can Titan report more than double profit when underlying profit rose only 54%, while India's gold jewellery volumes fell?",
+    "viral": "Tanishq familiarity + accounting reveal + gold demand paradox",
+    "why": "Titan Q2 profit ₹2,393cr included ₹671cr one-time liability revaluation; adjusted profit ₹1,722cr (+54%).",
+    "angle": "Headline profit can mix operating performance with one-off accounting gains; higher gold prices shift value vs volume and product mix.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Tanishq jewellery → 2x profit → subtract one-time ₹671cr → adjusted result → volume chart",
+    "source1": "https://www.reuters.com/world/india/indias-titan-beats-second-quarter-profit-estimates-2026-11-05/",
+    "source2": "https://www.reuters.com/world/india/indias-gold-demand-picks-up-diwali-coincides-with-price-dip-2026-11-06/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "36cd5c7ed64a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.266Z",
+  "sheet": {
+    "id": "IB-20261108-03",
+    "row": 169,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 27 words"
+    ]
+  }
+}

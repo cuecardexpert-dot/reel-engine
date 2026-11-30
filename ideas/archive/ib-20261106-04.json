@@ -1,0 +1,51 @@
+{
+  "id": "ib-20261106-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-06",
+    "story": "Jockey licensee adds stores while online sales share rises",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Apparel",
+    "hook": "Jockey 125-150 stores annually aur online 30%? Dono kyun?",
+    "mystery": "Why add stores when online share could reach 30%?",
+    "viral": "Online-offline paradox",
+    "why": "Consumer apparel distribution",
+    "angle": "Stores enable fit and discovery; online reorders",
+    "numbers": "",
+    "companies": "",
+    "visual": "Store to smartphone",
+    "source1": "https://www.reuters.com/world/india/jockey-licensee-page-industries-eyes-new-plant-india-expansion-2026-11-04/",
+    "source2": "https://www.jockey.in/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8ea1489d0086",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.252Z",
+  "sheet": {
+    "id": "IB-20261106-04",
+    "row": 160,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

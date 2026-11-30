@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261116-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "Hindalco-owned Novelis exits two Chinese aluminium businesses for $265m despite their $376m annual sales",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 93,
+    "type": "explainer",
+    "category": "Strategic Bet / Global Manufacturing",
+    "hook": "Hindalco ki global company Novelis China ke do businesses $265 million mein bech rahi hai. Inki annual sales $376 million thi. Itni sales wale business se exit kyun?",
+    "mystery": "Why sell Chinese factories generating $376m in annual sales for $265m, and what is being optimised?",
+    "viral": "Unexpected exit + sales versus sale price puzzle + China competition",
+    "why": "An Indian conglomerate's global manufacturing footprint is being reshaped amid competition and supply-chain shifts.",
+    "angle": "Sale price cannot be compared directly with annual sales to infer a loss; strategic footprint, margins and capital allocation matter.",
+    "numbers": "",
+    "companies": "",
+    "visual": "China map → aluminium plant → $376m sales vs $265m transaction → global manufacturing map",
+    "source1": "https://www.reuters.com/world/china/hindalcos-novelis-sell-two-china-units-265-million-2026-11-15/",
+    "source2": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/hindalcos-novelis-pares-china-presence-with-265-million-sale-of-two-units/articleshow/135850290.cms",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "79981dee841b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.302Z",
+  "sheet": {
+    "id": "IB-20261116-04",
+    "row": 199,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ib-20261111-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-11",
+    "story": "Indian garment exporter cuts US sales share from 84% to below 10% after tariffs",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Strategic Bet / Exports",
+    "hook": "Ek Indian garment exporter ki 84% sales America se aati thi. Ab US share 10% se bhi kam. Tariffs ke baad company ne apna market hi badal diya. Ek factory apne customers ko itni jaldi kaise replace karti hai?",
+    "mystery": "How can a garment exporter survive when its biggest export market suddenly becomes economically unattractive?",
+    "viral": "84-to-under-10 reversal + tariffs + jobs + factory relocation",
+    "why": "Indian textile jobs and export competitiveness are exposed to concentrated overseas demand and tariff policy.",
+    "angle": "Orient Craft diversified to UK, Europe and India; US-bound textile exports down 9.8% Apr-Aug while other destinations rose 3.7%; diversification has execution costs.",
+    "numbers": "",
+    "companies": "",
+    "visual": "84% US pie → tariff wall → <10% → UK/EU/India arrows → factory floor",
+    "source1": "https://www.reuters.com/world/india/india-garment-makers-rethink-reliance-on-us-after-tariff-shock-2026-11-11/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "36facaff36e4",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.963Z",
+  "sheet": {
+    "id": "IB-20261111-02",
+    "row": 14
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 39 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

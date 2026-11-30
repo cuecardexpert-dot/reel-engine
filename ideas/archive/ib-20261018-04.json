@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261018-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-18",
+    "story": "Nearly two-thirds of tracked Indian startups were profitable in FY26—but loss-makers still burned more than twice the winners' combined profits",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "story",
+    "category": "Industry Shift / Startup Economics",
+    "hook": "Indian startups ke baare mein image hai—growth pehle, profit baad mein. But FY26 tracker mein 102 companies mein se 65 profitable thi. Strange part? Winners ka combined profit ₹14,512 crore, loss-makers ka loss ₹30,951 crore. Ecosystem profitable hua… ya sirf divide zyada clear hua?",
+    "mystery": "Has India's startup ecosystem finally moved from growth-at-any-cost to profitability—or do a smaller set of giant losses still dominate the economics?",
+    "viral": "Startup myth reversal + 65-vs-37 split + ₹14.5kcr-vs-₹31kcr contradiction + IPO maturity",
+    "why": "Inc42's FY26 tracker of 102 startups found 65 profitable companies with cumulative profit of ₹14,511.8 crore, while 37 loss-making companies posted cumulative losses of ₹30,950.8 crore; combined operating revenue rose 34.6% to ₹4.75 lakh crore.",
+    "angle": "The ecosystem may be bifurcating: mature businesses are proving profitability and accessing public markets, while capital-intensive category creators can still produce losses large enough to outweigh the profitable majority.",
+    "numbers": "",
+    "companies": "",
+    "visual": "102 startup logos → 65 green / 37 red → ₹14.5kcr profit pile vs ₹31kcr loss pit → IPO bell",
+    "source1": "",
+    "source2": "",
+    "caveats": "Tracker sample is 102 startups, not the entire Indian startup universe; avoid generalising the exact percentages to every startup.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "6fbc0ad9c054",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.110Z",
+  "sheet": {
+    "id": "IB-20261018-04",
+    "row": 56,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 44 words"
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "id": "ib-20261017-08",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "India is keeping diesel prices below market while state fuel retailers absorb roughly ₹20 per litre",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Fuel Economics",
+    "hook": "Global diesel prices record highs ke paas hain. Lekin India ke state-run pumps par price May se largely unchanged. Reuters ke according retailers roughly ₹20 per litre ka hit le rahe hain. Toh aapka fuel bill actually subsidise kaun kar raha hai?",
+    "mystery": "If global diesel prices have surged, why has the price at many Indian state-run pumps barely moved—and who is absorbing the difference?",
+    "viral": "Petrol-pump universality + hidden ₹20/litre loss + Diwali demand + geopolitics-to-wallet chain + public-vs-private pricing",
+    "why": "Reuters reports state-run retailers sold 3.65 million tonnes of diesel in Oct 1-15, up 25.4% YoY, while keeping pump prices unchanged since May and absorbing around ₹20/litre versus market economics; private retailers have raised prices/exported more.",
+    "angle": "Stable consumer fuel prices can shift global oil shocks from households onto state-owned company balance sheets; that protection has a cost and can change competition between public and private fuel retailers.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Global oil price ↑ → Indian pump price flat → ₹20/litre hidden gap → PSU oil-company balance sheet → Diwali trucks/farmers",
+    "source1": "",
+    "source2": "",
+    "caveats": "₹20/litre is an ICRA estimate cited by Reuters; avoid calling it a government subsidy unless evidence establishes an explicit subsidy.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T14:53:28.281Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T14:56:21.972Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T14:56:35.901Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T14:57:27.996Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-20T14:59:59.000Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c984202224d9",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.092Z",
+  "sheet": {
+    "id": "IB-20261017-08",
+    "row": 44,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 42 words"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-20T14:53:28.281Z",
+    "event": "Preliminary industry data reported by Reuters in mid-October 2026 showed that state-run Indian Oil, BPCL and HPCL sold 3.65 million tonnes of diesel in 1–15 October 2026, up about 25.4% year on year. Their pump prices had stayed unchanged since a run of hikes in May 2026. ICRA's Prashant Vasisht estimated they were absorbing a loss of around ₹20 per litre on diesel. Private retailers Nayara and Reliance (Jio-bp) priced closer to the market and leaned on exports. By September, bulk diesel cost up to ₹40 a litre more than pump diesel, which pushed bulk buyers to the pumps and led private retailers to cap diesel sales.",
+    "eventDate": "2026-10",
+    "premise": {
+      "holds": "partly",
+      "note": "The core premise holds. As of 3 Nov (ThePrint) petrol and diesel prices were still unchanged, and Jefferies still put diesel losses at ₹27/L on 13 Nov. Three parts of the pitch need correcting. (1) '₹20/L' is one ICRA estimate from mid-October. ICRA later put the October average at about ₹12/L, Jefferies at ₹28/L, and some reports at ₹30/L, so give a range and name the estimator. (2) 'Prices unchanged since May' is true only after the May 2026 hikes (₹3/L on 15 May plus later revisions, the first in about 4 years). Prices did not stay flat all year. (3) 'Global diesel near record highs' is not verified. What is reported is an Indian crude basket of about $120/bbl in October 2026 (now about $97) and diesel cracks rising to about $71/bbl in Q2. There is no explicit government subsidy on petr"
+    },
+    "mechanism": "There is no explicit government subsidy, yet pump prices are held flat. Integrated refiner-marketer PSUs take a marketing loss (under-recovery) on every litre sold. They offset it with high refining margins on the same barrel: diesel cracks rose to about $71/bbl, and IOC, BPCL and HPCL made a combined ₹30,106 crore profit in Q2 FY27. So the oil shock moves from household fuel bills onto PSU balance sheets, and through them onto the government as majority shareholder (lower profits and dividends, possible later compensation). Private retailers carry no such mandate and price at market or export instead. That pushes demand onto PSU pumps (diesel sales up 25.4% YoY in 1–15 Oct) and opens a retail-versus-bulk arbitrage of up to ₹40/L, which led Jio-bp and Nayara to ration diesel sales. The cheaper the PSUs keep prices, the more volume they take on, and the bigger their loss gets.",
+    "claims": [
+      {
+        "claim": "State-run retailers sold 3.65 million tonnes of diesel in 1–15 Oct 2026, up 25.4% YoY",
+        "kind": "verified",
+        "source": "https://digg.com/world-business/ed4kyfoi",
+        "note": "Reuters report of preliminary industry data, carried by several outlets (Businessworld, Business Recorder, Digg summary of the ET/Reuters story). I could not open the Reuters original. NewsBytes headline says 26.4%, which is the month-on-month figure versus Sept 1–15."
+      },
+      {
+        "claim": "State retailers have kept pump prices unchanged since May 2026",
+        "kind": "verified",
+        "source": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/",
+        "note": "ThePrint (3 Nov) says prices remain unchanged. The 'since May' wording comes from Reuters and the September bulk-diesel reports. The last change was after the May 2026 hikes."
+      },
+      {
+        "claim": "Retailers absorb about ₹20 per litre on diesel",
+        "kind": "forecast",
+        "source": "https://www.businessworld.in/article/diesel-sales-jump-25-as-festive-demand-lifts-fuel-use-629104",
+        "note": "ICRA estimate (Prashant Vasisht) quoted by Reuters in mid-October. Other estimates differ widely: ICRA's October average about ₹12/L, Jefferies ₹28/L in October and ₹27/L by 13 Nov, Emkay about ₹16.7/L for the quarter, Nuvama ₹24.5/L. Present it as an estimate, ideally as a range."
+      },
+      {
+        "claim": "This is a government subsidy",
+        "kind": "unverified",
+        "source": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/",
+        "note": "No explicit petrol or diesel subsidy found. The only government compensation found is ₹30,000 crore for LPG (approved Aug 2025). Say 'PSU companies absorb the loss', not 'subsidy'."
+      },
+      {
+        "claim": "Global diesel prices near record highs",
+        "kind": "unverified",
+        "source": "https://www.tribuneindia.com/news/business/omcs-losses-narrow-as-crude-cools-but-still-stand-at-rs-12-l-on-petrol-and-rs-27-l-on-diesel-jefferies",
+        "note": "Supported: Indian crude basket about $120/bbl in Oct 2026 (Jefferies), easing to about $97. No source found for a 'record high' claim. Avoid it."
+      },
+      {
+        "claim": "Private retailers (Nayara, Reliance) raised prices and exported more",
+        "kind": "unverified",
+        "source": "https://www.businessworld.in/article/diesel-sales-jump-25-as-festive-demand-lifts-fuel-use-629104",
+        "note": "Reported by Reuters-based coverage in search snippets. I did not read the full article or see a company statement."
+      },
+      {
+        "claim": "Bulk diesel cost up to ₹40/L more than pump diesel, and Jio-bp/Nayara capped diesel sales per customer",
+        "kind": "verified",
+        "source": "https://psuwatch.com/newsupdates/jio-bp-nayara-cap-bulk-diesel-sales-psu-omcs-may-follow",
+        "note": "Widely reported in late September 2026 (PSU Watch, Deccan Chronicle, ETV Bharat, Hans India). Caps: Jio-bp 50 L/day, Nayara 70–200 L. Both companies said supplies were maintained. Reports that PSUs would follow cite unnamed sources."
+      },
+      {
+        "claim": "PSU OMCs returned to profit in Q2 FY27 despite fuel losses, helped by refining margins",
+        "kind": "verified",
+        "source": "https://www.venturasecurities.com/news/stocks/oil-psus-report-profit-of-30106-cr-in-q2-up-68-yoy/",
+        "note": "Combined profit of about ₹30,106 crore. IOC standalone profit ₹21,630 crore (ThePrint). Company filings not opened directly."
+      },
+      {
+        "claim": "May 2026 hikes were the first fuel price increase in about 4 years (₹3/L on 15 May)",
+        "kind": "verified",
+        "source": "https://www.theweek.in/news/biz-tech/2026/05/15/fuel-price-hike-india-inflation.html",
+        "note": "Later revisions on 19 and 23 May. Cumulative diesel increase reported as ₹4.82/L in one source. A single source claims a 25 May hike to ₹95.20 in Delhi, so check the Delhi price on PPAC."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "3.65 million tonnes",
+        "what": "diesel sales by state-run retailers",
+        "period": "1–15 Oct 2026",
+        "source": "https://digg.com/world-business/ed4kyfoi"
+      },
+      {
+        "value": "+25.4% YoY",
+        "what": "growth in state-retailer diesel sales",
+        "period": "1–15 Oct 2026 vs 1–15 Oct 2025",
+        "source": "https://www.businessworld.in/article/diesel-sales-jump-25-as-festive-demand-lifts-fuel-use-629104"
+      },
+      {
+        "value": "~₹20/litre",
+        "what": "ICRA estimate of diesel loss absorbed by IOC/BPCL/HPCL",
+        "period": "mid-Oct 2026",
+        "source": "https://www.businessworld.in/article/diesel-sales-jump-25-as-festive-demand-lifts-fuel-use-629104"
+      },
+      {
+        "value": "~₹12/litre diesel, ~₹9/litre petrol",
+        "what": "ICRA average marketing loss",
+        "period": "October 2026",
+        "source": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/"
+      },
+      {
+        "value": "~₹570 crore/day",
+        "what": "OMC losses on fuel sales",
+        "period": "October 2026",
+        "source": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/"
+      },
+      {
+        "value": "₹28/L diesel (Oct), ₹27/L diesel (latest 15-day avg)",
+        "what": "Jefferies estimate of diesel marketing loss",
+        "period": "Oct 2026 / as of 13 Nov 2026",
+        "source": "https://www.tribuneindia.com/news/business/omcs-losses-narrow-as-crude-cools-but-still-stand-at-rs-12-l-on-petrol-and-rs-27-l-on-diesel-jefferies"
+      },
+      {
+        "value": "$120/bbl → $97/bbl",
+        "what": "Indian crude basket",
+        "period": "Oct 2026 → mid-Nov 2026",
+        "source": "https://www.tribuneindia.com/news/business/omcs-losses-narrow-as-crude-cools-but-still-stand-at-rs-12-l-on-petrol-and-rs-27-l-on-diesel-jefferies"
+      },
+      {
+        "value": "up to ₹40/litre",
+        "what": "gap between bulk and retail diesel prices",
+        "period": "late Sept 2026",
+        "source": "https://psuwatch.com/newsupdates/jio-bp-nayara-cap-bulk-diesel-sales-psu-omcs-may-follow"
+      },
+      {
+        "value": "₹30,106 crore (+68% YoY)",
+        "what": "combined net profit of IOC, BPCL, HPCL",
+        "period": "Q2 FY27 (Jul–Sep 2026)",
+        "source": "https://www.venturasecurities.com/news/stocks/oil-psus-report-profit-of-30106-cr-in-q2-up-68-yoy/"
+      },
+      {
+        "value": "$71/bbl (from $52)",
+        "what": "diesel crack spread",
+        "period": "Q2 FY27",
+        "source": "https://www.tribuneindia.com/news/brent-crude/lower-crude-prices-higher-diesel-cracks-restore-profitability-of-oil-marketing-companies-in-q2fy27-report"
+      },
+      {
+        "value": "₹3/litre",
+        "what": "first petrol/diesel price hike in about 4 years",
+        "period": "15 May 2026",
+        "source": "https://www.theweek.in/news/biz-tech/2026/05/15/fuel-price-hike-india-inflation.html"
+      },
+      {
+        "value": "8.51 million tonnes (+11.7%)",
+        "what": "India total diesel consumption (PPAC provisional)",
+        "period": "October 2026",
+        "source": "https://www.constructionworld.in/energy-infrastructure/oil-and-gas/diesel-consumption-rises-11.69-in-october/99892"
+      }
+    ],
+    "companies": [
+      "Indian Oil Corporation",
+      "Bharat Petroleum",
+      "Hindustan Petroleum",
+      "Nayara Energy",
+      "Reliance Industries",
+      "Jio-bp",
+      "ICRA"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businessworld.in/article/diesel-sales-jump-25-as-festive-demand-lifts-fuel-use-629104",
+        "title": "India's Diesel Sales Jump 25% as Festive Demand Lifts Fuel Use - BW Businessworld",
+        "primary": false
+      },
+      {
+        "url": "https://www.brecorder.com/news/40444545/festive-demand-drives-indias-diesel-sales-in-october-data-shows",
+        "title": "Festive demand drives India's diesel sales in October, data shows - Business Recorder (Reuters)",
+        "primary": false
+      },
+      {
+        "url": "https://digg.com/world-business/ed4kyfoi",
+        "title": "India's state-run diesel sales rose 25.4% year over year in early October 2026",
+        "primary": false
+      },
+      {
+        "url": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/",
+        "title": "OMCs see Rs 570 cr daily losses on fuel sales in October despite strong refining profits - ThePrint",
+        "primary": false
+      },
+      {
+        "url": "https://www.tribuneindia.com/news/business/omcs-losses-narrow-as-crude-cools-but-still-stand-at-rs-12-l-on-petrol-and-rs-27-l-on-diesel-jefferies",
+        "title": "OMCs' losses narrow as crude cools, but still stand at Rs 12/L on Petrol and Rs 27/L on Diesel: Jefferies - The Tribune (ANI)",
+        "primary": false
+      },
+      {
+        "url": "https://www.business-standard.com/economy/news/omcs-face-530-crore-daily-fuel-losses-as-crude-prices-surge-icra-126092300717_1.html",
+        "title": "OMCs face ₹530 crore daily fuel losses as crude prices surge: Icra - Business Standard",
+        "primary": false
+      },
+      {
+        "url": "https://psuwatch.com/newsupdates/jio-bp-nayara-cap-bulk-diesel-sales-psu-omcs-may-follow",
+        "title": "Jio-bp, Nayara cap bulk diesel sales; PSU OMCs may follow - PSU Watch",
+        "primary": false
+      },
+      {
+        "url": "https://www.deccanchronicle.com/nation/current-affairs/jio-bp-nayara-energy-impose-limits-on-diesel-purchases-psus-to-follow-as-industrial-buyers-shift-to-cheaper-retail-fuel-1991632",
+        "title": "Jio-BP, Nayara Energy Impose Limits On Diesel Purchases - Deccan Chronicle",
+        "primary": false
+      },
+      {
+        "url": "https://www.venturasecurities.com/news/stocks/oil-psus-report-profit-of-30106-cr-in-q2-up-68-yoy/",
+        "title": "Oil PSUs Q2 Results: IOC, BPCL and HPCL Profit Rises 68% to ₹30,106 Crore",
+        "primary": false
+      },
+      {
+        "url": "https://www.tribuneindia.com/news/brent-crude/lower-crude-prices-higher-diesel-cracks-restore-profitability-of-oil-marketing-companies-in-q2fy27-report",
+        "title": "Lower crude prices, higher diesel cracks restore profitability of OMCs in Q2FY27 - The Tribune",
+        "primary": false
+      },
+      {
+        "url": "https://www.theweek.in/news/biz-tech/2026/05/15/fuel-price-hike-india-inflation.html",
+        "title": "First petrol-diesel price hike in four years might just be the beginning - The Week",
+        "primary": false
+      },
+      {
+        "url": "https://www.constructionworld.in/energy-infrastructure/oil-and-gas/diesel-consumption-rises-11.69-in-october/99892",
+        "title": "Diesel Consumption Rises 11.69% in October - Construction World (PPAC data)",
+        "primary": false
+      },
+      {
+        "url": "https://ppac.gov.in/index.php/d/RSP_of_Diesel_in_Delhi/NzQ=",
+        "title": "PPAC - Retail Selling Price of Diesel in Delhi",
+        "primary": true
+      }
+    ],
+    "uncertainties": [
+      "The Reuters original was not opened, and Business Recorder and Businessworld would not load. The 3.65 MT / 25.4% / ₹20 figures come from secondary copies and search snippets.",
+      "The diesel loss per litre is an analyst estimate and varies widely by firm and period: ₹12 (ICRA October average) up to ₹30. No company or ministry has disclosed a per-litre figure.",
+      "The current Delhi diesel retail price after the May 2026 hikes (₹90.67 after the first hike, possibly ₹95.20 after 25 May) is not confirmed. Check the PPAC page.",
+      "No primary source found for whether the government ordered or informally asked for the freeze, or plans compensation, an excise cut or another hike.",
+      "Reliance and Nayara price hikes and exports in October are from Reuters-based snippets only, with no company confirmation.",
+      "The 'global diesel near record highs' framing is not sourced. Use the crude basket ($120 → $97/bbl) and the diesel crack ($71/bbl) instead.",
+      "Q2 FY27 company filings were not opened directly. Profit figures are from secondary reports, and ANI's 20 Nov forward-looking report returned 403.",
+      "Losses may now be shrinking as crude eases ($97/bbl, mid-Nov), which could weaken the 'hidden cost' angle by the time the reel goes out."
+    ],
+    "verdict": "go",
+    "verdictNote": "The core story holds as of mid-November 2026, with multi-outlet reporting: pump prices frozen since May, PSU retailers absorbing large per-litre diesel losses, demand surging to PSU pumps, and private retailers rationing diesel. The reel must present the loss as an analyst range rather than a flat ₹20, avoid calling it a subsidy or a record-high diesel price, and can use the Q2 refining-profit offset as its twist.",
+    "model": "default",
+    "doneAt": "2026-11-20T14:56:21.972Z",
+    "basedOn": "c984202224d9"
+  },
+  "draft": {
+    "title": "Your Diesel Price Is Frozen. Who's Paying for It?",
+    "hooks": [
+      "Your diesel price hasn't moved since May. ICRA says state pumps lose about ₹20 a litre. Why?",
+      "Indian Oil, BPCL and HPCL sold 25% more diesel this October, at a loss. Why keep selling?",
+      "Bulk diesel cost up to ₹40 a litre more than your local pump. So who's paying?"
+    ],
+    "hook": 0,
+    "script": "Your diesel price hasn't moved since May. ICRA says state pumps lose about ₹20 a litre. So why keep selling? It gets stranger. In the first half of October, Indian Oil, BPCL and HPCL sold 3.65 million tonnes of diesel. That's up 25.4% on last year. Why the rush? By September, bulk diesel cost up to ₹40 a litre more than pump diesel. So bulk buyers came straight to the pumps. Private players Jio-bp and Nayara capped their diesel sales. The state companies kept selling. More litres, more loss. October estimates run from ₹12 to ₹28 a litre. And yet from July to September, these three made a combined ₹30,106 crore profit. Here's the trick. They also run refineries. Diesel refining margins jumped to about $71 a barrel. The refinery earns what the pump gives away. So the oil shock didn't vanish. It moved off your fuel bill and onto their balance sheets. Now watch crude. Near $97, the gap shrinks. If it climbs again, the bill grows.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "Your diesel price hasn't moved since May (i.e. since the May 2026 hikes)",
+        "status": "verified",
+        "source": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/",
+        "note": "rests on C2; 'since May' covers the period after the May 2026 hikes (C9), not the whole year. Put 'after the May 2026 hikes' on screen"
+      },
+      {
+        "claim": "ICRA says state pumps lose about ₹20 a litre",
+        "status": "verified",
+        "source": "https://www.businessworld.in/article/diesel-sales-jump-25-as-festive-demand-lifts-fuel-use-629104",
+        "note": "rests on C3, which is an estimate, so it is credited to ICRA by name (Prashant Vasisht, mid-Oct 2026). It is a diesel estimate and is not called a subsidy. Label it 'ICRA estimate, mid-Oct' on screen"
+      },
+      {
+        "claim": "Indian Oil, BPCL and HPCL sold 3.65 million tonnes of diesel in the first half of October",
+        "status": "verified",
+        "source": "https://digg.com/world-business/ed4kyfoi",
+        "note": "rests on C1 (1–15 Oct 2026). The figures come from secondary copies of Reuters, so show 'preliminary industry data, via Reuters'"
+      },
+      {
+        "claim": "up 25.4% on last year",
+        "status": "verified",
+        "source": "https://www.businessworld.in/article/diesel-sales-jump-25-as-festive-demand-lifts-fuel-use-629104",
+        "note": "rests on C1 (1–15 Oct 2026 vs 1–15 Oct 2025)"
+      },
+      {
+        "claim": "By September, bulk diesel cost up to ₹40 a litre more than pump diesel, so bulk buyers came to the pumps",
+        "status": "verified",
+        "source": "https://psuwatch.com/newsupdates/jio-bp-nayara-cap-bulk-diesel-sales-psu-omcs-may-follow",
+        "note": "rests on C7 (late Sept 2026); the dossier event says this pushed bulk buyers to the pumps"
+      },
+      {
+        "claim": "Jio-bp and Nayara capped their diesel sales",
+        "status": "verified",
+        "source": "https://psuwatch.com/newsupdates/jio-bp-nayara-cap-bulk-diesel-sales-psu-omcs-may-follow",
+        "note": "rests on C7. The unverified C6 (private retailers raised prices and exported more) is left out of the script"
+      },
+      {
+        "claim": "October estimates run from ₹12 to ₹28 a litre",
+        "status": "verified",
+        "source": "https://www.tribuneindia.com/news/business/omcs-losses-narrow-as-crude-cools-but-still-stand-at-rs-12-l-on-petrol-and-rs-27-l-on-diesel-jefferies",
+        "note": "analyst estimates, framed as estimates: ₹12/L is ICRA's October average for diesel (ThePrint) and ₹28/L is Jefferies' October figure for diesel (Tribune). Name both estimators on screen"
+      },
+      {
+        "claim": "More litres, more loss",
+        "status": "verified",
+        "source": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/",
+        "note": "rests on the dossier mechanism (per-litre under-recovery times higher volume) and the reported October losses of about ₹570 crore/day"
+      },
+      {
+        "claim": "From July to September, these three made a combined ₹30,106 crore profit",
+        "status": "verified",
+        "source": "https://www.venturasecurities.com/news/stocks/oil-psus-report-profit-of-30106-cr-in-q2-up-68-yoy/",
+        "note": "rests on C8 (Q2 FY27, Jul–Sep 2026). The filings weren't opened directly, so add 'as reported' on screen"
+      },
+      {
+        "claim": "Diesel refining margins jumped to about $71 a barrel",
+        "status": "verified",
+        "source": "https://www.tribuneindia.com/news/brent-crude/lower-crude-prices-higher-diesel-cracks-restore-profitability-of-oil-marketing-companies-in-q2fy27-report",
+        "note": "dossier number: the diesel crack spread rose from $52 to $71/bbl in Q2 FY27. C8 backs refining margins as the reason PSUs returned to profit"
+      },
+      {
+        "claim": "The oil shock moved off your fuel bill and onto their balance sheets",
+        "status": "verified",
+        "source": "https://theprint.in/economy/omcs-see-rs-570-cr-daily-losses-on-fuel-sales-in-october-despite-strong-refining-profits-in-last-quarter/3089340/",
+        "note": "an interpretation drawn from the dossier mechanism plus C2 and C8. The script doesn't call it a government subsidy (C4 is unverified) and doesn't say who ordered the freeze"
+      },
+      {
+        "claim": "Crude near $97",
+        "status": "verified",
+        "source": "https://www.tribuneindia.com/news/business/omcs-losses-narrow-as-crude-cools-but-still-stand-at-rs-12-l-on-petrol-and-rs-27-l-on-diesel-jefferies",
+        "note": "dossier number: the Indian crude basket fell from $120/bbl (Oct 2026) to $97/bbl (mid-Nov 2026). Date-stamp it 'Indian basket, mid-Nov 2026'. The unverified 'global diesel near record highs' (C5) is not used"
+      },
+      {
+        "claim": "Near $97 the gap shrinks; if crude climbs, the bill grows",
+        "status": "verified",
+        "source": "https://www.tribuneindia.com/news/business/omcs-losses-narrow-as-crude-cools-but-still-stand-at-rs-12-l-on-petrol-and-rs-27-l-on-diesel-jefferies",
+        "note": "framed as what to watch, not a forecast. Jefferies reports losses narrowing as crude cools (diesel ₹28/L in Oct to ₹27/L as of 13 Nov)"
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T14:56:35.901Z",
+    "writtenAt": "2026-11-20T14:57:27.996Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-20T14:59:49.228Z",
+    "scriptHash": "2db5325c8364",
+    "researchVersion": 1
+  },
+  "jobId": "j20261120-202958"
+}

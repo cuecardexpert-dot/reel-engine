@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261027-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-27",
+    "story": "Ather made its first quarterly profit while demand is already outrunning its factories",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / EV Economics",
+    "hook": "Ather ek saal pehle quarter mein ₹154 crore loss mein tha. Ab first-ever quarterly profit: roughly ₹1.3 crore. But bigger surprise? Hosur plant 98% utilisation par hai and company says demand production se aage hai. EV problem demand thi—or factory scale?",
+    "mystery": "How did Ather swing from a ₹154 crore quarterly loss to a tiny profit while simultaneously saying it cannot build enough scooters for the demand it sees?",
+    "viral": "EV familiarity + ₹154cr loss-to-profit flip + 98% factory utilisation + demand exceeds capacity + tiny-profit tension",
+    "why": "Ather reported its first quarterly profit, about ₹1.3 crore, versus a ₹154 crore loss a year earlier; revenue rose about 63%, vehicle sales 42%, and its Hosur plant was running at 98% utilisation.",
+    "angle": "The EV challenge can flip from demand creation to manufacturing execution. Product mix, pricing and scale can improve margins, but capacity shortages can cap growth just as economics begin to work.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹154cr loss → ₹1.3cr profit → 93k scooters → factory gauge 98% → 1.8 lakh pre-orders → capacity expansion",
+    "source1": "",
+    "source2": "",
+    "caveats": "Profit is very small; do not imply durable profitability from one quarter. Enquiry/pre-order figures are company-reported and not equivalent to completed sales.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "808619f4d535",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.176Z",
+  "sheet": {
+    "id": "IB-20261027-02",
+    "row": 107,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 41 words"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261017-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-17",
+    "story": "BharatPe is putting an AI agent inside the merchant app—not just a chatbot",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 90,
+    "type": "story",
+    "category": "Strategic Bet / Merchant AI",
+    "hook": "AI chatbot question ka answer deta hai. BharatPe ka new bet hai merchant ko chatbot nahi—aisa agent do jo request samjhe, action initiate kare aur follow-up bhi kare.",
+    "mystery": "Can AI become useful to a small merchant only when it can actually initiate tasks instead of merely answering questions?",
+    "viral": "AI hype translated into kirana/merchant workflow + BharatPe familiarity + agent-vs-chatbot distinction",
+    "why": "BharatPe launched Agentic AI in its Business app using Google Cloud's Gemini Enterprise Agent Platform, supporting voice/chat and multiple Indian-language interactions while initiating actions and follow-ups across connected systems.",
+    "angle": "The real enterprise-AI battle may be distribution into existing workflows: merchants may adopt agents not as standalone AI products but as invisible functionality inside apps they already use daily.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Merchant counter → BharatPe app → chatbot bubble → task executes → follow-up notification",
+    "source1": "",
+    "source2": "",
+    "caveats": "Product-launch claims; deeper independent evidence on adoption/impact will be needed before a definitive performance script.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "6dbbc177e5db",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.091Z",
+  "sheet": {
+    "id": "IB-20261017-07",
+    "row": 43,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

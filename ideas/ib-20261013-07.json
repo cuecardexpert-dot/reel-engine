@@ -1,0 +1,61 @@
+{
+  "id": "ib-20261013-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "Nirma vs Hindustan Lever: Operation STING and the Wheel counterattack",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 79,
+    "type": "versus",
+    "category": "Business Wars / FMCG",
+    "hook": "Nirma ko rokne ke liye Surf banane wali company ne Operation STING shuru kiya.",
+    "mystery": "Why did Hindustan Lever build a separate operation instead of cutting Surf's price?",
+    "viral": "Unexpected operation name, incumbent dilemma, separate-brand reveal; editorial potential.",
+    "why": "Shows how a premium incumbent can respond to low-price competition.",
+    "angle": "Premium brand protection required a different mass-market brand and operating setup.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Soap → affordable powder; Surf dilemma; Wheel reveal; Mumbai vs Chandigarh operations.",
+    "source1": "https://www.hul.co.in/files/457e09be-ea32-4046-801c-47870714344a/hul-75-years-special-issue.pdf",
+    "source2": "https://economictimes.indiatimes.com/the-wheel-of-fortune/articleshow/4432792.cms",
+    "caveats": "Retrospective accounts are valuable but not perfect; avoid presenting every detail as contemporaneously documented fact.; Evergreen historical case; do not conflate original Wheel bar and later powder response. CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "HISTORICAL"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8695f49a3f08",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.942Z",
+  "sheet": {
+    "id": "IB-20261013-07",
+    "row": 4
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "id": "ib-20261122-08",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-22",
+    "story": "Indian Express documents NAD+ anti-ageing IV treatments priced ₹7,000–₹60,000 per session despite limited longevity evidence",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "explainer",
+    "category": "Consumer Behaviour / Wellness",
+    "hook": "Anti-ageing IV drip ₹60,000 tak bik raha hai; log proven science khareed rahe hain ya hope?",
+    "mystery": "Why are Indians buying expensive anti-ageing infusions when claims of longer life lack strong clinical proof?",
+    "viral": "High price + youth and ageing anxiety + science versus marketing contrast",
+    "why": "Young wellness consumers increasingly encounter premium health claims that blur proven treatment and experimental longevity marketing.",
+    "angle": "Uncertainty and aspiration can be monetised through high-priced wellness experiences even when evidence for lifespan benefits remains limited.",
+    "numbers": "₹7,000 lower reported NAD+ IV session price (Nov 2026); ₹60,000 upper reported NAD+ IV session price (Nov 2026)",
+    "companies": "Indian longevity and wellness clinics",
+    "visual": "₹60,000 drip price tag -> biological-age marketing -> scientific evidence scale -> what is known versus unknown",
+    "source1": "https://indianexpress.com/article/express-sunday-eye/explained-longevity-biohacking-iv-drips-anti-ageing-india-10973341/",
+    "source2": "https://mumbaimirror.indiatimes.com/you/the-longevity-menu/articleshow/133246372.html",
+    "caveats": "Prices are reported examples, not universal market prices. Limited anti-ageing clinical evidence does not establish that every infusion is harmful or that all clinically indicated IV therapies lack value. Avoid making medical treatment recommendations.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "script-ready",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T05:36:47.235Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-23T08:52:53.057Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-23T08:56:20.543Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-23T08:57:49.734Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-23T08:57:51.399Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-23T08:58:44.507Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-23T08:58:47.861Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-23T08:59:08.741Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-23T08:59:12.061Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-23T09:09:38.885Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-23T09:18:05.737Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-23T09:20:54.974Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-23T09:21:28.857Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-23T09:26:25.838Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-08",
+    "row": 37
+  },
+  "hash": "323665912253",
+  "importedAt": "2026-11-22T05:36:47.235Z",
+  "updatedAt": "2026-11-23T09:26:25.838Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-23T08:52:53.057Z",
+    "event": "In November 2026 (per the sheet) the Indian Express Sunday Eye ran a feature on longevity and biohacking IV drips in India, reportedly listing NAD+ sessions at ₹7,000–₹60,000. Neither that article nor the Mumbai Mirror piece could be opened. They block automated fetching, and search snippets didn't show their wording, so the price range is unverified. Independent reporting does confirm the trend: Open Magazine (updated 3 Aug 2026) found a ₹40,000+tax NAD+ drip at a Bengaluru clinic and premium longevity memberships of about ₹1 lakh a month. A Feb 2026 systematic review found the anti-ageing evidence inconclusive, and CDSCO said in May 2026 that cosmetics cannot be injected.",
+    "eventDate": "2026-11",
+    "premise": {
+      "holds": "partly",
+      "note": "The broad premise is supported by sources I could read: Indian clinics sell expensive NAD+ drips while the evidence for anti-ageing benefit is weak. The exact ₹7,000–₹60,000 range, the Indian Express article and the Mumbai Mirror article could not be checked. The only verified rupee price is one Bengaluru clinic's ₹40,000 plus taxes, reported by Open Magazine."
+    },
+    "mechanism": "Hope plus a regulatory gap. A doctor administers the drip, so it feels like medicine, but it is sold for wellness or anti-ageing reasons that are not clinically accepted indications. That lets clinics charge premium, membership-style prices without outcome trials. CDSCO's May 2026 advisory targets injectable 'cosmetics' such as glutathione 'glow drips'. One dermatologist (an opinion piece) argues that NAD+ drips are not explicitly covered and run without clear oversight.",
+    "claims": [
+      {
+        "claim": "Indian Express reported NAD+ anti-ageing IV sessions priced ₹7,000–₹60,000 in India",
+        "kind": "unverified",
+        "source": "https://indianexpress.com/article/express-sunday-eye/explained-longevity-biohacking-iv-drips-anti-ageing-india-10973341/",
+        "primary": false,
+        "note": "The article blocks automated fetching and the range did not appear in any search snippet. The figure comes from the sheet only. Do not put it on screen until someone reads the article."
+      },
+      {
+        "claim": "A Bengaluru (Indiranagar) clinic charges ₹40,000 plus taxes for an NAD+ drip",
+        "kind": "unverified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "It costs ₹40,000 plus taxes, and it is supposed to reach the cell and slow the clock.",
+        "primary": false,
+        "note": "Reported by one reliable outlet (Open, V Shoba); the clinic is not named. The page renders ₹ as a backtick. It is a single example, not a market price."
+      },
+      {
+        "claim": "Clinical reviews have found no good evidence that NAD+ works for anti-ageing or wellness",
+        "kind": "verified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "recent clinical reviews that found no legitimate evidence of NAD+ for anti-ageing or wellness.",
+        "primary": false,
+        "note": "Backed by the Gallagher & Emmanuel review (C4), described by Science-Based Medicine."
+      },
+      {
+        "claim": "A 2026 systematic review (Gallagher & Emmanuel, Ageing Research Reviews, Feb 2026; 33 human and 80 rodent studies) found anti-ageing and wellness benefits inconclusive, with no controlled outcome trials of IV, IM or subcutaneous NAD+",
+        "kind": "verified",
+        "source": "https://sciencebasedmedicine.org/science-vs-hype-the-unproven-promise-of-nad-iv-therapy/",
+        "date": "2026-07-16",
+        "excerpt": "evidence for clinically meaningful anti-aging or wellness benefits remains heterogeneous and inconclusive across outcome domains.",
+        "primary": false,
+        "disputed": "Science-Based Medicine notes the review was not registered and has a declared conflict of interest.",
+        "note": "This is the review's own wording as quoted by SBM. I couldn't open the paper (sciencedirect S1568163726000498; PubMed blocked). 'No eligible controlled outcome trials of IV NAD' is SBM's paraphrase."
+      },
+      {
+        "claim": "CDSCO issued an advisory in May 2026 that injectable products do not count as cosmetics and are not permitted for consumers, professionals or aesthetic clinics",
+        "kind": "verified",
+        "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "date": "2026-05-24",
+        "excerpt": "A recent advisory by the Central Drugs Standard Control Organisation (CDSCO) has clarified that cosmetic products supplied in injectable form do not fall under the definition of cosmetics and are not permitted for use by consumers, professionals, or aesthetic clinics.",
+        "primary": false,
+        "note": "Also in a Business Standard headline seen in search results, 'Injectable cosmetics not allowed under law, says drug regulator CDSCO' (URL suggests 21 May 2026, page returned 403). A search summary dated the notice 18 May 2026, unconfirmed. The CDSCO notice itself was not opened."
+      },
+      {
+        "claim": "The CDSCO advisory names injectable glutathione, while NAD+ and other IV drips continue to be widely used without clear regulatory oversight",
+        "kind": "unverified",
+        "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "date": "2026-05-24",
+        "excerpt": "while the CDSCO advisory specifically mentions injectable glutathione, many other IV agents such as NAD+, Vitamin C, collagen peptides, acetylcysteine, multivitamin drips, and various “skin glow” cocktails continue to be widely used without clear regulatory oversight.",
+        "primary": false,
+        "note": "Opinion piece by dermatologist Dr Deepali Bhardwaj (Max Hospital, Saket). Interpretation, not a regulator statement."
+      },
+      {
+        "claim": "Anti-ageing and urban-pollution 'detox' are not clinically accepted indications for IV drips",
+        "kind": "unverified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "anti-ageing and urban-pollution \"detox\" are not clinically accepted indications.",
+        "primary": false,
+        "note": "The journalist's own statement. Consistent with C3/C4."
+      },
+      {
+        "claim": "The Wellness Co membership costs about ₹1 lakh a month and includes a set number of IV drips; the company has 13 centres across seven cities",
+        "kind": "company-claim",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "approximately ₹1 lakh a month",
+        "primary": false,
+        "note": "As reported by Open. Only the short phrase was captured verbatim. Exact sentence not available."
+      },
+      {
+        "claim": "Biopeak (Bengaluru) clients spend ₹80,000 to ₹1.2 lakh a year; CEO Rishi Pardal says prices will fall as scale grows",
+        "kind": "company-claim",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "prices will fall as scale goes up.",
+        "primary": false,
+        "note": "Management's statement. This is annual spend across Biopeak's services, not an NAD+ price."
+      },
+      {
+        "claim": "The Wellness Co co-founder Rishabh Jain says longevity treatment has gone mainstream",
+        "kind": "company-claim",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "Now it has become part of mainstream culture,",
+        "primary": false,
+        "note": "Quote from the company."
+      },
+      {
+        "claim": "Mumbai functional-medicine practitioner Tanya Malik Chawla says ageing well comes from metabolic and hormonal health, not quick fixes",
+        "kind": "verified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "Ageing well comes from fixing your metabolic and hormonal health, not from getting a hyperbaric oxygen fix,",
+        "primary": false,
+        "note": "A direct quote, accurate as reported. It's her opinion."
+      },
+      {
+        "claim": "IV vitamins mostly pass out in urine unless the patient is deficient",
+        "kind": "unverified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "date": "2026-08-03",
+        "excerpt": "Intravenous vitamins, unless you are woefully deficient, mostly enrich your urine.",
+        "primary": false,
+        "note": "The journalist's line. About IV vitamins generally, not NAD+ specifically."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "₹7,000–₹60,000",
+        "what": "reported NAD+ IV price per session (UNVERIFIED, from the sheet)",
+        "period": "Nov 2026",
+        "source": "https://indianexpress.com/article/express-sunday-eye/explained-longevity-biohacking-iv-drips-anti-ageing-india-10973341/"
+      },
+      {
+        "value": "₹40,000 plus taxes",
+        "what": "NAD+ drip at one Bengaluru (Indiranagar) clinic",
+        "period": "as reported Aug 2026",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race"
+      },
+      {
+        "value": "≈₹1 lakh a month",
+        "what": "The Wellness Co membership (includes a set number of IV drips)",
+        "period": "as reported Aug 2026",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race"
+      },
+      {
+        "value": "₹80,000–₹1.2 lakh a year",
+        "what": "Biopeak client spend",
+        "period": "as reported Aug 2026",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race"
+      },
+      {
+        "value": "33 human + 80 rodent studies",
+        "what": "studies in the Gallagher & Emmanuel systematic review",
+        "period": "Feb 2026",
+        "source": "https://sciencebasedmedicine.org/science-vs-hype-the-unproven-promise-of-nad-iv-therapy/"
+      }
+    ],
+    "companies": [
+      "The Wellness Co",
+      "Biopeak",
+      "Ultrahuman (Performance Lab, Bengaluru)",
+      "CDSCO (regulator)"
+    ],
+    "sources": [
+      {
+        "url": "https://indianexpress.com/article/express-sunday-eye/explained-longevity-biohacking-iv-drips-anti-ageing-india-10973341/",
+        "title": "Indian Express Sunday Eye explainer on longevity biohacking IV drips (not opened: blocked)",
+        "primary": false
+      },
+      {
+        "url": "https://mumbaimirror.indiatimes.com/you/the-longevity-menu/articleshow/133246372.html",
+        "title": "Mumbai Mirror, The longevity menu (not opened: blocked)",
+        "primary": false
+      },
+      {
+        "url": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "title": "Longevity Inc.: India Joins the Immortality Race (Open, V Shoba)",
+        "primary": false
+      },
+      {
+        "url": "https://sciencebasedmedicine.org/science-vs-hype-the-unproven-promise-of-nad-iv-therapy/",
+        "title": "Science vs. Hype: The Unproven Promise of NAD+ IV Therapy (Science-Based Medicine)",
+        "primary": false
+      },
+      {
+        "url": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "title": "6 ways India can strengthen oversight around IV glutathione and injectable cosmetics (ThePrint opinion)",
+        "primary": false
+      },
+      {
+        "url": "https://www.business-standard.com/health/injectable-cosmetics-not-allowed-under-law-says-drug-regulator-cdsco-126052100384_1.html",
+        "title": "Injectable cosmetics not allowed under law, says drug regulator CDSCO (Business Standard; search result only)",
+        "primary": false
+      },
+      {
+        "url": "https://theprint.in/opinion/nad-iv-drip-memory-energy-fights-wrinkles/2674050",
+        "title": "NAD+ IV drip is the ultimate recharger… (ThePrint opinion, a dermatologist promoting it, June 2025)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "The ₹7,000–₹60,000 range and the Indian Express / Mumbai Mirror contents are unverified: both sites block fetching.",
+      "The exact date of the Indian Express article is unknown (the sheet says Nov 2026).",
+      "The CDSCO advisory text was not opened. Its date (18 or 21 May 2026) and whether it covers NAD+ at all are unconfirmed.",
+      "There is no market-size or customer-volume figure for India's IV drip or longevity clinics. The 'billion-dollar' wording appears only in Open's page title.",
+      "The systematic review was read through Science-Based Medicine, not the paper. The reviewers declared a conflict of interest.",
+      "No named Indian clinic's NAD+ price list was verified. The ₹40,000 clinic is unnamed.",
+      "No NMC or state drug-controller action on NAD+ drips was found."
+    ],
+    "story": {
+      "twists": [
+        {
+          "fact": "The drug regulator acted against 'glow drips' in May 2026, yet NAD+ anti-ageing drips are reportedly not covered and are still sold without clear oversight.",
+          "why": "Viewers assume a ₹40,000 drip given in a clinic is approved for what it's sold for.",
+          "claim": "C6",
+          "surprise": 7
+        },
+        {
+          "fact": "A 2026 review of 113 studies found no controlled outcome trials of IV NAD+ for anti-ageing, yet the drip costs more than oral supplements.",
+          "why": "The most expensive form, the IV, is the one with the least outcome evidence.",
+          "claim": "C4",
+          "surprise": 6
+        },
+        {
+          "fact": "Clinics sell it as a membership (about ₹1 lakh a month at The Wellness Co, with drips included), like a gym, not a one-off treatment.",
+          "why": "It shows the business model is recurring revenue built on belief, not on a cure.",
+          "claim": "C8",
+          "surprise": 6
+        }
+      ],
+      "names": [
+        {
+          "name": "NAD+ (nicotinamide adenine dinucleotide) IV drip",
+          "what": "the anti-ageing infusion being sold",
+          "claim": "C2"
+        },
+        {
+          "name": "The Wellness Co (co-founder Rishabh Jain)",
+          "what": "longevity chain, 13 centres in seven cities, membership about ₹1 lakh a month",
+          "claim": "C8"
+        },
+        {
+          "name": "Biopeak, Indiranagar, Bengaluru (CEO Rishi Pardal)",
+          "what": "longevity clinic; clients spend ₹80,000–₹1.2 lakh a year",
+          "claim": "C9"
+        },
+        {
+          "name": "CDSCO",
+          "what": "drug regulator; May 2026 advisory on injectable cosmetics",
+          "claim": "C5"
+        },
+        {
+          "name": "Ageing Research Reviews (Gallagher & Emmanuel, Feb 2026)",
+          "what": "systematic review finding the evidence inconclusive",
+          "claim": "C4"
+        }
+      ],
+      "winners": [
+        {
+          "who": "Premium longevity clinics and membership chains",
+          "gain": "₹40,000+tax per drip (one reported example); memberships about ₹1 lakh a month"
+        }
+      ],
+      "losers": [
+        {
+          "who": "Urban wellness buyers",
+          "loss": "tens of thousands of rupees per session for anti-ageing benefits not shown in outcome trials"
+        }
+      ],
+      "viewerStake": "Anyone in their 30s–40s seeing longevity ads or influencer posts could spend ₹40,000 or more on one drip whose anti-ageing claim is not a clinically accepted indication. It's a needle in a vein for a benefit nobody has proven. The stake is limited to affluent urban buyers, not most viewers.",
+      "human": {
+        "who": "Bengaluru longevity-clinic clients in their 40s",
+        "detail": "Open quotes an unnamed 47-year-old interior designer who says preventive therapies need belief and patience. No named customer is available.",
+        "claim": "C2"
+      },
+      "why": {
+        "text": "The drip is given by a doctor in a clinic, so it looks like medicine, but it's sold for non-medical 'anti-ageing'. That puts it outside approved treatments and, reportedly, outside the May 2026 crackdown on glow drips.",
+        "claim": "C6"
+      },
+      "obvious": "Rich people waste money on wellness fads.",
+      "causes": [
+        {
+          "cause": "Wellness-led, mainstreamed longevity culture among affluent urban Indians",
+          "status": "contributing",
+          "claim": "C10"
+        },
+        {
+          "cause": "Membership and recurring pricing models that bundle drips",
+          "status": "contributing",
+          "claim": "C8"
+        },
+        {
+          "cause": "Regulatory gap: the CDSCO advisory names glutathione, not NAD+",
+          "status": "interpretation",
+          "claim": "C6"
+        },
+        {
+          "cause": "No outcome trials to disprove marketing claims either way",
+          "status": "contributing",
+          "claim": "C4"
+        }
+      ],
+      "unknowns": [
+        "How many Indians take NAD+ drips and how big the market is",
+        "Whether CDSCO or the NMC will extend scrutiny to NAD+ drips",
+        "The real price spread across clinics (the ₹60,000 top end is unconfirmed)"
+      ],
+      "structure": "model",
+      "timeline": [
+        {
+          "date": "2025-06",
+          "what": "A Delhi dermatologist's ThePrint column promotes the NAD+ IV drip as 'the ultimate recharger'",
+          "claim": "C3"
+        },
+        {
+          "date": "2026-02",
+          "what": "Ageing Research Reviews systematic review: NAD+ anti-ageing benefits 'inconclusive'",
+          "claim": "C4"
+        },
+        {
+          "date": "2026-05",
+          "what": "CDSCO advisory: injectable products are not cosmetics and not permitted for aesthetic clinics",
+          "claim": "C5"
+        },
+        {
+          "date": "2026-05",
+          "what": "ThePrint opinion: NAD+ and other drips continue without clear oversight",
+          "claim": "C6"
+        },
+        {
+          "date": "2026-08",
+          "what": "Open reports ₹40,000+tax NAD+ drips in Bengaluru and memberships of about ₹1 lakh a month",
+          "claim": "C2"
+        },
+        {
+          "date": "2026-11",
+          "what": "Indian Express feature on NAD+ drips at ₹7,000–₹60,000 (unverified)",
+          "claim": "C1"
+        }
+      ],
+      "companySays": "Biopeak's CEO says 'prices will fall as scale goes up'. The Wellness Co's co-founder says longevity 'has become part of mainstream culture'. CDSCO's stated position covers injectable cosmetics such as glutathione, not NAD+ specifically.",
+      "disagreements": [
+        "A dermatologist's 2025 ThePrint column calls NAD+ 'safe to use without any serious side effects', while the 2026 review and Open say the anti-ageing evidence is inconclusive or absent.",
+        "Science-Based Medicine flags the review's lack of registration and its conflict of interest."
+      ],
+      "watch": [
+        {
+          "what": "Whether CDSCO or the NMC extends its May 2026 injectable-cosmetics advisory to NAD+ and other 'wellness' drips",
+          "when": "no date announced",
+          "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/"
+        }
+      ],
+      "proof": [
+        {
+          "kind": "headline",
+          "outlet": "Business Standard",
+          "date": "2026-05",
+          "text": "Injectable cosmetics not allowed under law, says drug regulator CDSCO",
+          "url": "https://www.business-standard.com/health/injectable-cosmetics-not-allowed-under-law-says-drug-regulator-cdsco-126052100384_1.html"
+        },
+        {
+          "kind": "quote",
+          "outlet": "Open Magazine",
+          "date": "2026-08-03",
+          "text": "It costs ₹40,000 plus taxes, and it is supposed to reach the cell and slow the clock.",
+          "url": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race"
+        },
+        {
+          "kind": "quote",
+          "outlet": "Science-Based Medicine (quoting Ageing Research Reviews)",
+          "date": "2026-07-16",
+          "text": "evidence for clinically meaningful anti-aging or wellness benefits remains heterogeneous and inconclusive across outcome domains.",
+          "url": "https://sciencebasedmedicine.org/science-vs-hype-the-unproven-promise-of-nad-iv-therapy/"
+        },
+        {
+          "kind": "headline",
+          "outlet": "ThePrint",
+          "date": "2025-06-29",
+          "text": "NAD+ IV drip is the ultimate recharger. It boosts your memory, energy & fights wrinkles",
+          "url": "https://theprint.in/opinion/nad-iv-drip-memory-energy-fights-wrinkles/2674050"
+        }
+      ],
+      "photos": [
+        "IV drip bag and stand in a clinic",
+        "Indiranagar, Bengaluru street",
+        "CDSCO building / FDA Bhawan, New Delhi",
+        "NAD+ molecule diagram (Wikimedia)"
+      ],
+      "strength": 5,
+      "strengthNote": "There's a real contradiction (a premium price with no outcome evidence) and a possible regulatory-gap twist. But the headline ₹7,000–₹60,000 range is unverified, the gap twist rests on one opinion piece, there's no named customer, and the stake reaches only affluent buyers. It's also a sensitive health story without a verified primary source."
+    },
+    "verdict": "weak",
+    "verdictNote": "The trend and the weak-evidence point are verified, but the pitch's headline numbers come from two articles that couldn't be opened. The strongest twist (NAD+ outside the CDSCO crackdown) is one dermatologist's opinion, not a regulator statement. Before scripting this health story, it needs the Indian Express text (pasted by hand) and the CDSCO advisory itself.",
+    "depth": {
+      "ready": false,
+      "missing": [
+        "sensitive story (court / fraud / health) with no verified primary source"
+      ]
+    },
+    "model": "default",
+    "doneAt": "2026-11-23T08:56:20.542Z",
+    "basedOn": "323665912253"
+  },
+  "draft": {
+    "title": "NAD+ anti-ageing drips: who is checking the claim?",
+    "hooks": [
+      "Injectable cosmetics aren't allowed in India. Are NAD+ anti-ageing drips covered?",
+      "Anti-ageing drips aren't sold once. Some clinics sell them like gyms.",
+      "NAD+ drips promise slower ageing. A 2026 review found no outcome trials.",
+      "Forty thousand rupees for one anti-ageing drip. India's drug regulator stopped 'glow drips' in May. Was this one even named?"
+    ],
+    "hook": 0,
+    "script": "Injectable cosmetics aren't allowed in India. Are NAD+ anti-ageing drips covered? Per Open Magazine, one Bengaluru clinic reportedly charges forty thousand rupees plus tax per NAD+ drip, 'supposed to reach the cell and slow the clock.' Some clinics don't sell drips once. They sell them like a gym. Per Open, The Wellness Co's membership, about one lakh rupees a month, includes a set number of IV drips. The proof? A 2026 review of 113 studies, 80 in rodents, found no controlled outcome trials of the IV drip itself. So what did the regulator do? CDSCO's May 2026 advisory reportedly named glutathione glow drips. One dermatologist in ThePrint argues NAD+ wasn't covered, and runs without clear oversight. If so, buyers get a needle in the vein, sometimes a monthly bill, for a benefit no outcome trial has shown. Until CDSCO clarifies, clinics may keep writing the claim, and the price.",
+    "format": "explainer",
+    "structure": "model",
+    "map": [
+      {
+        "beat": "0–4 s",
+        "knows": "Anti-ageing drips are sold in wellness clinics, and India has rules on cosmetics.",
+        "development": "India's drug regulator says injectable cosmetics aren't permitted, yet NAD+ drips are sold to slow ageing.",
+        "question": "Does that rule cover NAD+ anti-ageing drips?"
+      },
+      {
+        "beat": "5–12 s",
+        "knows": "There may be a rule, and there is a drip.",
+        "development": "Per Open Magazine, one Bengaluru clinic reportedly charges ₹40,000 plus tax per NAD+ drip, sold to 'slow the clock'.",
+        "question": "Who pays that much, and how often?"
+      },
+      {
+        "beat": "13–22 s",
+        "knows": "One drip is expensive.",
+        "development": "The hidden model: some clinics sell drips as a gym-style membership. The Wellness Co's costs about ₹1 lakh a month and includes a set number of IV drips.",
+        "question": "Recurring money needs proof behind it. What is the proof?"
+      },
+      {
+        "beat": "23–34 s",
+        "knows": "It is sold as an ongoing treatment.",
+        "development": "A 2026 review of 113 studies (80 of them in rodents) found no controlled outcome trials of IV NAD+.",
+        "question": "With no outcome trials, why hasn't the regulator stepped in?"
+      },
+      {
+        "beat": "35–46 s",
+        "knows": "No outcome trials, but the drip is still sold.",
+        "development": "The CDSCO advisory reportedly named glutathione glow drips. A dermatologist in ThePrint argues NAD+ wasn't covered and runs without clear oversight.",
+        "question": "If so, what does the buyer get?"
+      },
+      {
+        "beat": "47–55 s",
+        "knows": "There may be a regulatory gap.",
+        "development": "Consequence: buyers pay for a needle in the vein, sometimes a monthly bill, for a benefit no outcome trial has shown. Until CDSCO clarifies, clinics may keep setting both the claim and the price.",
+        "question": "Will CDSCO extend the advisory to NAD+? (no date announced)"
+      }
+    ],
+    "factChecks": [
+      {
+        "claim": "Injectable cosmetics aren't allowed in India.",
+        "status": "verified",
+        "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "note": "Rests on C5 (CDSCO advisory: injectable products aren't cosmetics and aren't permitted for consumers, professionals or aesthetic clinics). The advisory text itself wasn't opened."
+      },
+      {
+        "claim": "Are NAD+ anti-ageing drips covered?",
+        "status": "verified",
+        "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "note": "Asked as a question, not stated as fact. It is answered later only as an attributed opinion (C6)."
+      },
+      {
+        "claim": "Per Open Magazine, one Bengaluru clinic reportedly charges forty thousand rupees plus tax per NAD+ drip, 'supposed to reach the cell and slow the clock.'",
+        "status": "unclear",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "note": "Rests on C2, which is unverified, so it's attributed to Open and said as 'reportedly'. Kept out of the hook. The clinic is unnamed. The ₹7,000–₹60,000 range (C1, unverified) was left out."
+      },
+      {
+        "claim": "Some clinics don't sell drips once. They sell them like a gym.",
+        "status": "verified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "note": "Rests on C8 (a membership that includes IV drips). Scoped to 'some clinics' and 'drips', not NAD+ in general."
+      },
+      {
+        "claim": "Per Open, The Wellness Co's membership, about one lakh rupees a month, includes a set number of IV drips.",
+        "status": "verified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "note": "Company claim (C8), attributed through Open. The script doesn't say these drips are NAD+."
+      },
+      {
+        "claim": "A 2026 review of 113 studies, 80 in rodents, found no controlled outcome trials of the IV drip itself.",
+        "status": "verified",
+        "source": "https://sciencebasedmedicine.org/science-vs-hype-the-unproven-promise-of-nad-iv-therapy/",
+        "note": "Rests on C4 (Gallagher & Emmanuel, Ageing Research Reviews, Feb 2026: 33 human + 80 rodent studies; no controlled outcome trials of IV/IM/subcutaneous NAD+). Disputed: the review wasn't registered and its authors declared a conflict of interest."
+      },
+      {
+        "claim": "CDSCO's May 2026 advisory reportedly named glutathione glow drips.",
+        "status": "unclear",
+        "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "note": "Rests on C6, which is unverified and comes from an opinion piece, so it's said as 'reportedly'. The advisory's exact date (18 or 21 May) is unconfirmed, so only 'May 2026' is used."
+      },
+      {
+        "claim": "One dermatologist in ThePrint argues NAD+ wasn't covered, and runs without clear oversight.",
+        "status": "unclear",
+        "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "note": "C6 (unverified, opinion), attributed as one dermatologist's argument. The dossier marks this cause as interpretation."
+      },
+      {
+        "claim": "If so, buyers get a needle in the vein, sometimes a monthly bill, for a benefit no outcome trial has shown.",
+        "status": "verified",
+        "source": "https://openthemagazine.com/india/longevity-inc-india-joins-the-immortality-race",
+        "note": "Conditional on C6 ('If so'). 'No outcome trial has shown' rests on C3 and C4 (both verified). 'Sometimes a monthly bill' rests on C8 (company claim). No medical advice and no claim that the drip is harmful."
+      },
+      {
+        "claim": "Until CDSCO clarifies, clinics may keep writing the claim, and the price.",
+        "status": "verified",
+        "source": "https://theprint.in/opinion/india-oversight-iv-glutathione-injectable-cosmetics/2939844/",
+        "note": "Said as a possibility, not a fact. Rests on the dossier's watch item: no date has been announced for CDSCO or the NMC to extend scrutiny to NAD+."
+      }
+    ],
+    "review": {
+      "scores": {
+        "hook": 7,
+        "story": 6,
+        "clarity": 7
+      },
+      "verdict": "revise",
+      "score": 6.6,
+      "words": 149,
+      "oneLine": "A sound hidden-model story with a real regulator twist, but the hook spends the 'no trial' fact early. That leaves about 2.5 real developments, and the opening question ('who is selling it?') has an obvious answer: clinics.",
+      "notes": {
+        "hook": "The shock number plus the contradiction ('no trial') works, and it is specific. Three things hold it at 7. 'Plus tax' is clunky in the first 2 seconds. The question 'who is selling it as medicine?' answers itself (clinics), so the open loop is weak. Viewer stake is thin, because most Indian viewers won't buy a ₹40,000 drip. The strongest tension in the brief is the regulator gap (glow drips were stopped, this one wasn't named), and it should be the open loop.",
+        "story": "Only two clean developments: the membership model and the advisory naming glutathione, not NAD+. The review in S03 repeats the hook's 'no trial' claim. The 'monthly bill for drips' line at about 30 s restates S03 and S04 together. The payoff, a regulatory gap, does beat the obvious guess, because the regulator did act, just on a different drip. But it lands as 'there may be a gap' with no consequence for real people. The structure follows hidden-model logic: price → no proof → how it keeps selling → why it isn't stopped. That holds together.",
+        "clarity": "Attribution is honest: 'Per Open Magazine', 'one unnamed clinic', 'argues'. There are two problems. (1) The Wellness Co membership covers IV drips generally, and the brief never says they are NAD+. The next line, 'A monthly bill for drips, when NAD+ itself has no outcome trial', welds the two together and suggests the membership is NAD+. (2) 'Forty thousand' sits in the hook and then returns as 'charges that'. A viewer who missed the hook loses the unit and scope there. The rodent detail is a good, clear touch."
+      },
+      "fixes": [
+        {
+          "where": "S01 hook (first three sentences)",
+          "problem": "The opening question has an obvious answer (clinics), and the hook uses up the 'no trial' fact, which makes S03 a repeat. The strongest tension, the regulator gap, is held back until 38 s.",
+          "fix": "Forty thousand rupees for one anti-ageing drip. India's drug regulator stopped 'glow drips' in May. Was this one even named?"
+        },
+        {
+          "where": "S02 line 'Per Open Magazine, one unnamed Bengaluru clinic charges that per NAD+ drip…'",
+          "problem": "'Charges that' depends on the hook for its number and unit.",
+          "fix": "Open Magazine found one unnamed Bengaluru clinic charging forty thousand rupees plus tax per NAD+ drip, 'supposed to reach the cell and slow the clock.'"
+        },
+        {
+          "where": "S03 review line",
+          "problem": "With 'no trial' moved out of the hook, this becomes a real reveal. It needs a sharper turn.",
+          "fix": "The science? A 2026 review of 113 studies, 80 of them in rodents, found not one controlled outcome trial of the drip itself."
+        },
+        {
+          "where": "S04 'A monthly bill for drips, when NAD+ itself has no outcome trial behind it.'",
+          "problem": "It repeats S03, and it implies the ₹1 lakh membership is NAD+, which the brief doesn't support.",
+          "fix": "Cut this line. Make the Wellness Co line: 'At The Wellness Co, a membership of about one lakh rupees a month includes a set number of IV drips, the company says.' (Don't say NAD+ here.)"
+        },
+        {
+          "where": "Ending 'Until CDSCO clarifies, clinics may keep writing the claim, and the price.'",
+          "problem": "It is earned, but it is soft and never names what to watch.",
+          "fix": "Watch whether CDSCO names NAD+. Until it does, the clinic writes the claim, and the bill."
+        }
+      ],
+      "rounds": [
+        {
+          "at": "2026-11-23T09:23:10.536Z",
+          "kind": "drafts",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 6,
+              "clarity": 7
+            }
+          ],
+          "picked": 1
+        },
+        {
+          "at": "2026-11-23T09:24:28.994Z",
+          "kind": "rewrite 1",
+          "scores": [
+            {
+              "hook": 6,
+              "story": 6,
+              "clarity": 7
+            }
+          ],
+          "kept": false
+        }
+      ],
+      "structure": "model",
+      "developments": [
+        "S02 / ~7 s: the product gets a name (NAD+) and a pitch ('reach the cell and slow the clock'). This is mostly colour, not a change in the question.",
+        "S03 / ~15 s: a 2026 review of 113 studies, 80 of them in rodents, found no controlled outcome trials. This is weakened because the hook already said 'no controlled trial shows it works', so it mostly confirms a fact the viewer already has.",
+        "S04 / ~25 s: the hidden model is a membership sold like a gym, about ₹1 lakh a month for a set number of drips. This is a real development: one-off spending becomes recurring revenue.",
+        "S05 / ~38 s: the regulator did act in May 2026, but a dermatologist argues its advisory named glutathione glow drips, not NAD+. This is a real development that reverses 'nobody acted'.",
+        "S06 / ~50 s: NAD+ may sit in an oversight gap, so the clinics set the claim and the price. This answers the question, but it follows straight from S05 and adds little new."
+      ],
+      "obvious": "Clinics are cashing in on rich people's fear of ageing, and the regulator hasn't caught up.",
+      "payoffBeatsObvious": true,
+      "audit": {
+        "pass": false,
+        "problems": [
+          {
+            "line": "One dermatologist in ThePrint argues NAD+ wasn't covered, and runs without clear oversight.",
+            "claim": "The dermatologist says the CDSCO advisory did not cover NAD+ drips.",
+            "issue": "unsupported",
+            "evidence": "C6 (unverified opinion) says only that the advisory 'specifically mentions injectable glutathione', while NAD+ and other IV agents 'continue to be widely used without clear regulatory oversight'. The record also says it is unconfirmed whether the advisory covers NAD+ at all. The column says NAD+ wasn't named, not that it wasn't covered.",
+            "fix": "One dermatologist in ThePrint notes the advisory names glutathione, not NAD+, and says NAD+ drips are still widely used without clear oversight."
+          }
+        ]
+      }
+    },
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-23T09:21:28.857Z",
+    "writtenAt": "2026-11-23T09:26:25.838Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-23T09:20:22.436Z",
+    "scriptHash": "7619be76eb3b",
+    "researchVersion": 1,
+    "override": "anyway",
+    "overridden": [
+      "Research verdict is \"weak\", not \"go\"",
+      "Evidence gaps: sensitive story (court / fraud / health) with no verified primary source",
+      "3 script claims are not verified",
+      "The fact auditor flagged 2 lines the research doesn't support"
+    ]
+  },
+  "jobId": "j20261123-145054"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261121-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "DCGpac earns ₹208.5 crore FY26 revenue but only ₹60 lakh EBITDA",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "explainer",
+    "category": "Business Model / Packaging",
+    "hook": "₹208 crore ki packaging sales, EBITDA sirf ₹60 lakh; online delivery boxes mein profit kahaan gaya?",
+    "mystery": "Why are operating margins so thin for an e-commerce packaging supplier?",
+    "viral": "Hidden cost of online deliveries",
+    "why": "Every delivery needs packaging but suppliers may capture little value.",
+    "angle": "Material costs absorb most revenue even as ecommerce demand expands.",
+    "numbers": "FY26 revenue ₹208.5 crore; FY26 materials cost ₹173.2 crore; FY26 EBITDA ₹0.60 crore; FY26 net loss ₹3.15 crore",
+    "companies": "DCGpac, Blinkit, Delhivery",
+    "visual": "Packaging revenue waterfall",
+    "source1": "https://entrackr.com/fintrackr/dcgpacs-fy26-revenue-rises-35-to-rs-208-cr-remains-ebitda-positive-12822148",
+    "source2": "",
+    "caveats": "EBITDA positive is not net profitable; customer list reported from company website.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-06",
+    "row": 234,
+    "missing": true
+  },
+  "hash": "ebad52ee3a95",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.345Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

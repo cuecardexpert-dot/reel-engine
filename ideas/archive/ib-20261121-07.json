@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261121-07",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Delta Electronics targets tripling India revenue in 4–5 years amid AI data-centre expansion",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 90,
+    "type": "story",
+    "category": "Industry Shift / Data Centres",
+    "hook": "Delta India revenue 4–5 saal mein triple chahta hai; AI servers ka invisible power supplier kaun hai?",
+    "mystery": "Why does a power-electronics maker benefit from AI without selling GPUs?",
+    "viral": "AI boom's invisible suppliers",
+    "why": "AI infrastructure needs electricity conversion and cooling beyond processors.",
+    "angle": "Power infrastructure may be an overlooked AI bottleneck.",
+    "numbers": "FY2025 India revenue ₹37.61 billion; FY2025 India net profit ₹1.37 billion; next 4–5 years: revenue tripling target; 2029: data-centre capacity expected to more than triple",
+    "companies": "Delta Electronics",
+    "visual": "GPU racks reveal power and cooling equipment",
+    "source1": "https://www.reuters.com/world/asia-pacific/taiwans-delta-electronics-looks-triple-india-revenue-4-5-years-ai-boom-2026-11-19/",
+    "source2": "",
+    "caveats": "Management target and industry forecast are not realised outcomes.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-07",
+    "row": 235,
+    "missing": true
+  },
+  "hash": "6b27a7585f68",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.347Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

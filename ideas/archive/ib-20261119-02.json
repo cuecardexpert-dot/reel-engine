@@ -1,0 +1,325 @@
+{
+  "id": "ib-20261119-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Bosch considers selling part of India tech operations to TCS, potentially shifting 3,000 engineers",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Industry Shift / IT Services",
+    "hook": "Bosch ke India tech centre se 3,000 engineers TCS mein ja sakte hain. Company apni hi engineering team kyun bechna chahegi?",
+    "mystery": "Why would Bosch sell its own Indian engineering capability to an outsourcing provider?",
+    "viral": "Jobs + familiar brands + surprising GCC reversal + outsourcing economics",
+    "why": "Signals how multinational GCC ownership and Indian IT-service delivery models may shift.",
+    "angle": "Captive engineering costs can become outsourced contracts; IT vendors gain specialist staff and potentially long-term work.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Bosch R&D centre → 3,000 employees → TCS → captive vs outsourced cost diagram",
+    "source1": "https://www.livemint.com/companies/bosch-india-stake-sale-tata-consultancy-services-tcs/amp-11794817675799.html",
+    "source2": "https://www.moneycontrol.com/news/business/tcs-in-race-for-bosch-s-india-tech-operations-in-potential-3-000-employee-deal-report-14083041.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "script-ready",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-21T18:41:38.723Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-21T18:43:00.773Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-21T18:43:15.945Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-21T18:43:54.060Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8cd2b6d7746b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.311Z",
+  "sheet": {
+    "id": "IB-20261119-02",
+    "row": 215,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 21 words"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-21T18:41:38.723Z",
+    "event": "On 18 Nov 2026 Mint reported, citing unnamed sources, that Robert Bosch GmbH is in early talks to sell part of its Indian technology and product-development operations to TCS. Up to 3,000 employees could move to TCS, and board-level discussions are expected the following month (December 2026). No deal has been announced and no value has been reported. Bosch Group in India said it does not comment on market speculation.",
+    "eventDate": "2026-11-18",
+    "premise": {
+      "holds": "partly",
+      "note": "The premise matches what Mint reported, but it is only a report of early talks. Every other outlet we read repeats Mint. Bosch declined to comment, TCS has not commented, and the scope ('up to' 3,000) is not final. The sheet's word 'considers' is fair. A reel must not say 'Bosch is selling' or 'TCS is acquiring'. The parent, Robert Bosch GmbH, would be the seller, not listed Bosch Ltd (the auto-components company)."
+    },
+    "mechanism": "This is a GCC-to-vendor transfer, sometimes called 'reverse build-operate-transfer'. A multinational turns a fixed in-house engineering cost (its captive centre's salaries, offices and attrition) into a flexible multi-year outsourcing contract. The vendor takes over the people and the domain knowledge and gets a locked-in client. Bosch's reported motive is cost reduction. TCS gets automotive and embedded engineering talent as interest in physical AI grows. The precedent is verified: on 1 Oct 2026 TCS announced it would take over Best Buy's India GCC under a multi-year deal. The second-order point is that India's 'GCC boom' may partly reverse into IT-services deals. For employees that means a vendor employer and possibly a different pay structure. Analysts quoted in reports say absorbing staff from higher-paying captive centres could squeeze TCS's margins at first.",
+    "claims": [
+      {
+        "claim": "Bosch is in early-stage talks with TCS to sell part of its India technology and product-development operations",
+        "kind": "unverified",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "Single original source (Mint, anonymous sources). Free Press Journal, Deccan Chronicle, PeopleMatters and HRKatha all repeat it. Not confirmed by either company."
+      },
+      {
+        "claim": "Up to 3,000 Bosch employees could transfer to TCS",
+        "kind": "unverified",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "note": "This is an upper bound. The report says the final scope is not decided. On screen, say 'up to 3,000, per Mint report'."
+      },
+      {
+        "claim": "Board-level discussions are expected next month",
+        "kind": "unverified",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "'Next month' relative to 18 Nov 2026, so December 2026. No date given."
+      },
+      {
+        "claim": "Bosch's motive is reducing operating costs",
+        "kind": "unverified",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "note": "This is reporters' attribution, not a Bosch statement."
+      },
+      {
+        "claim": "Bosch Group in India 'does not comment on market speculations or unverified statements'",
+        "kind": "company-claim",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "Bosch's only response. Show it on screen for fairness."
+      },
+      {
+        "claim": "Bosch's India tech presence began in Bengaluru in 1997 through Bosch Global Software Technologies (BGSW) and expanded to Hyderabad, Pune and Coimbatore",
+        "kind": "verified",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "Background fact, consistent across multiple outlets and Bosch's Hyderabad launch coverage."
+      },
+      {
+        "claim": "The sale would not involve listed Bosch Ltd",
+        "kind": "unverified",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "Report says Bosch Ltd does not oversee the GCC operations. Matters if share prices are shown. No exchange filing seen."
+      },
+      {
+        "claim": "TCS agreed to take over Best Buy's India GCC under a multi-year deal",
+        "kind": "verified",
+        "source": "https://www.tcs.com/who-we-are/newsroom/press-release/best-buys-global-capability-center-india-transition-tcs",
+        "note": "Primary source: TCS press release, 1 Oct 2026. Financial terms not disclosed. This is the precedent that proves the pattern."
+      },
+      {
+        "claim": "TCS bought Porsche's consulting unit MHP for $373 million and won a $1.45 billion five-year Porsche IT contract",
+        "kind": "unverified",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "note": "Seen only in the FPJ article. Check against TCS or Porsche releases before using."
+      },
+      {
+        "claim": "Absorbing staff from higher-paying captive centres could hurt TCS's margins at first",
+        "kind": "forecast",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "note": "Unnamed analysts."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "up to 3,000",
+        "what": "Bosch employees who could move to TCS",
+        "period": "reported 18 Nov 2026, proposal not final",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report"
+      },
+      {
+        "value": "28,900",
+        "what": "Bosch GCC headcount. Deccan Chronicle calls it the India GCC network; FPJ calls it the global GCC workforce",
+        "period": "as reported Nov 2026",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483"
+      },
+      {
+        "value": "~80% (four-fifths)",
+        "what": "India's share of Bosch's global GCC workforce",
+        "period": "as reported Nov 2026",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report"
+      },
+      {
+        "value": "~half",
+        "what": "share of that headcount based in Bengaluru",
+        "period": "as reported Nov 2026",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483"
+      },
+      {
+        "value": "1997",
+        "what": "year Bosch set up its Bengaluru software centre (BGSW)",
+        "period": "historical",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483"
+      },
+      {
+        "value": "$373 million",
+        "what": "TCS acquisition of Porsche's MHP (unconfirmed)",
+        "period": "Aug 2026 per FPJ",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report"
+      }
+    ],
+    "companies": [
+      "Robert Bosch GmbH",
+      "Bosch Global Software Technologies",
+      "Bosch Ltd",
+      "Tata Consultancy Services",
+      "Best Buy",
+      "Porsche"
+    ],
+    "sources": [
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/best-buys-global-capability-center-india-transition-tcs",
+        "title": "TCS press release: Best Buy's Global Capability Center in India to transition to TCS (1 Oct 2026)",
+        "primary": true
+      },
+      {
+        "url": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "title": "Deccan Chronicle: Robert Bosch in early talks with TCS to sell part of Indian tech operations (18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "title": "Free Press Journal: Bosch in talks to sell India tech operations to TCS, up to 3,000 employees may be transferred (18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.peoplematters.in/news/business/tcs-in-talks-to-acquire-bosch-india-tech-operations-up-to-3000-employees-may-move-53438",
+        "title": "PeopleMatters: TCS in talks to acquire Bosch India tech operations (search result, not opened)",
+        "primary": false
+      },
+      {
+        "url": "https://www.hrkatha.com/news/tcs-in-talks-to-acquire-boschs-india-tech-operations-potentially-absorbing-3000-employees/",
+        "title": "HRKatha: TCS in talks to acquire Bosch's India tech operations (search result, not opened)",
+        "primary": false
+      },
+      {
+        "url": "https://www.livemint.com/companies/bosch-india-stake-sale-tata-consultancy-services-tcs/amp-11794817675799.html",
+        "title": "Mint: original report (could not be fetched)",
+        "primary": false
+      },
+      {
+        "url": "https://www.moneycontrol.com/news/business/tcs-in-race-for-bosch-s-india-tech-operations-in-potential-3-000-employee-deal-report-14083041.html",
+        "title": "Moneycontrol: TCS in race for Bosch's India tech operations (could not be fetched)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "Whether talks exist at all beyond Mint's anonymous sources. No confirmation from Bosch or TCS, and every other outlet repeats Mint.",
+      "Which units and cities are in scope. 3,000 is an 'up to' figure, out of a much larger BGSW/GCC workforce.",
+      "Deal value and structure: an outright sale, or a transfer of people plus a multi-year services contract like Best Buy.",
+      "Whether the 28,900 headcount means the India GCC network or Bosch's global GCC workforce. Outlets disagree.",
+      "Outcome of the December 2026 board discussions. The deal could die.",
+      "Whether employees keep their pay and benefits after a transfer.",
+      "TCS's Porsche/MHP deal figures are unconfirmed (FPJ only)."
+    ],
+    "verdict": "weak",
+    "verdictNote": "The story traces to one Mint report of early talks. Bosch won't comment and nothing has been announced, so the core claim cannot be verified yet. It could still work as an Industry Shift explainer framed as 'reported talks', anchored on the verified TCS–Best Buy GCC precedent. Otherwise wait for confirmation after Bosch's December board discussions.",
+    "model": "default",
+    "doneAt": "2026-11-21T18:43:00.772Z",
+    "basedOn": "8cd2b6d7746b"
+  },
+  "draft": {
+    "title": "Why Bosch may hand up to 3,000 India engineers to TCS",
+    "hooks": [
+      "Up to 3,000 Bosch engineers in India could become TCS employees. Why would Bosch let them go?",
+      "Bosch built its own Bengaluru tech centre in 1997. Why might it now hand part of it to TCS?",
+      "3,000 Bosch engineers, one TCS deal in talks, and a question every GCC employee in India should ask."
+    ],
+    "hook": 0,
+    "script": "Up to 3,000 Bosch engineers in India could become TCS employees. Why would Bosch let them go? That is what Mint reported on 18 November, citing unnamed sources. Early talks. No deal. No price. Bosch says it does not comment on market speculation. But here is the strange part. Bosch built its India tech team itself. Bengaluru, 1997. Then Hyderabad, Pune and Coimbatore. So why spend nearly three decades building your own engineers, then hand some of them to an outsourcer? According to the report, the reason is cost. Here is how it works. An in-house centre is a fixed cost: salaries, offices, people leaving. Move those people to a vendor, and that cost becomes a flexible multi-year contract. The vendor gets specialist talent and a client that is locked in. TCS has done this before. In October, it agreed to take over Best Buy's India centre. So part of India's GCC boom may turn into IT-services deals. If you work at a global capability centre, watch December. That is when board talks are reportedly expected. And nobody has answered this yet: does your pay move with you?",
+    "format": "explainer",
+    "factChecks": [
+      {
+        "claim": "Up to 3,000 Bosch engineers in India could become TCS employees",
+        "status": "unclear",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "note": "Rests on C2, which is unverified. The script says 'could' and 'up to' and credits it to the Mint report in the next line. The on-screen text must say 'as reported' and 'not final'."
+      },
+      {
+        "claim": "Mint reported on 18 November, citing unnamed sources, early talks",
+        "status": "unclear",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "Rests on C1, which is unverified. The script presents it as a report from anonymous sources, never as fact. It never says 'Bosch is selling' or 'TCS is acquiring'."
+      },
+      {
+        "claim": "No deal. No price.",
+        "status": "verified",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "Dossier event: no deal has been announced and no value has been reported."
+      },
+      {
+        "claim": "Bosch says it does not comment on market speculation",
+        "status": "verified",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "C5, a company claim, credited to Bosch."
+      },
+      {
+        "claim": "Bosch built its India tech team itself. Bengaluru, 1997. Then Hyderabad, Pune and Coimbatore.",
+        "status": "verified",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "C6, verified. The team is BGSW. 'Nearly three decades' (1997 to 2026) is worked out from C6."
+      },
+      {
+        "claim": "According to the report, the reason is cost",
+        "status": "unclear",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "note": "Rests on C4, which is unverified. The script credits it to the report."
+      },
+      {
+        "claim": "In-house centre fixed cost becomes a flexible multi-year contract; the vendor gets specialist talent and a locked-in client",
+        "status": "verified",
+        "source": "https://www.tcs.com/who-we-are/newsroom/press-release/best-buys-global-capability-center-india-transition-tcs",
+        "note": "A general explanation of how GCC-to-vendor transfers work, taken from the dossier's mechanism section. It says nothing specific about the Bosch deal terms."
+      },
+      {
+        "claim": "In October, TCS agreed to take over Best Buy's India centre",
+        "status": "verified",
+        "source": "https://www.tcs.com/who-we-are/newsroom/press-release/best-buys-global-capability-center-india-transition-tcs",
+        "note": "C8, verified. TCS announced it on 1 Oct 2026 as a multi-year deal."
+      },
+      {
+        "claim": "Part of India's GCC boom may turn into IT-services deals",
+        "status": "verified",
+        "source": "https://www.tcs.com/who-we-are/newsroom/press-release/best-buys-global-capability-center-india-transition-tcs",
+        "note": "Framed as 'may', which makes it analysis, not fact. It is the dossier's second-order point."
+      },
+      {
+        "claim": "Board talks are reportedly expected in December",
+        "status": "unclear",
+        "source": "https://www.deccanchronicle.com/business/robert-bosch-in-early-talks-with-tcs-to-sell-part-of-indian-tech-operations-2005483",
+        "note": "Rests on C3, which is unverified. The script says 'reportedly'. The report said 'next month', counted from 18 Nov 2026."
+      },
+      {
+        "claim": "Nobody has answered yet: does your pay move with you?",
+        "status": "verified",
+        "source": "https://www.freepressjournal.in/business/bosch-in-talks-to-sell-india-tech-operations-to-tcs-up-to-3000-employees-may-be-transferred-report",
+        "note": "The dossier lists this as uncertain: it is unknown whether employees keep their pay and benefits after a transfer. The script presents it as an open question."
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-21T18:43:15.945Z",
+    "writtenAt": "2026-11-21T18:43:54.059Z",
+    "researchVersion": 1
+  }
+}

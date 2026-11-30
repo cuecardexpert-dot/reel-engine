@@ -1,0 +1,49 @@
+{
+  "id": "nodate-eternal-dark-ai-private-chat-claims",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Eternal Dark.ai private chat claims",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Consumer AI / Privacy",
+    "hook": "AI company khud aapki chats nahi padh sakti?",
+    "mystery": "Can an AI service genuinely keep chats unreadable even to its operator?",
+    "viral": "Privacy + bold claim",
+    "why": "Private AI chat trust is relevant",
+    "angle": "Encryption and provider access must be distinguished",
+    "numbers": "",
+    "companies": "",
+    "visual": "Chat → encryption",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "04fa5865591d",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

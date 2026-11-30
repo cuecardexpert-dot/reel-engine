@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261031-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-31",
+    "story": "Indian Oil's profit nearly tripled partly because the government paid it back for keeping LPG affordable",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Business Mystery / Fuel Pricing",
+    "hook": "Indian Oil ka standalone quarterly profit ₹21,630 crore—almost 3x. But hidden reason sirf better refinery margin nahi hai: government compensation for domestic LPG losses bhi major boost tha. Agar cylinder consumer ko market price se cheaper milta hai, difference finally kis balance sheet par jaata hai?",
+    "mystery": "If an LPG cylinder price looks stable to households, who absorbs the loss when the underlying fuel economics turn against the retailer?",
+    "viral": "LPG-cylinder universality + ₹21,630cr profit + hidden compensation + consumer-price-vs-company-economics reveal",
+    "why": "Indian Oil reported standalone Q2 profit of ₹21,630 crore, up 184% YoY, helped by stronger refining/marketing economics and government compensation for losses on domestic LPG despite high crude prices.",
+    "angle": "A stable administered consumer price does not erase commodity inflation; it shifts the cost through the system. Oil marketers can absorb losses temporarily and later receive government compensation, moving the burden from today's cylinder bill to company/government finances.",
+    "numbers": "",
+    "companies": "",
+    "visual": "LPG cylinder price → crude/import cost ↑ → IOC absorbs gap → loss ledger → government compensation → profit jumps",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "a860be41a706",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.208Z",
+  "sheet": {
+    "id": "IB-20261031-04",
+    "row": 130,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 46 words"
+    ]
+  }
+}

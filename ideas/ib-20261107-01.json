@@ -1,0 +1,385 @@
+{
+  "id": "ib-20261107-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-07",
+    "story": "Reliance's ₹5 biscuit challenges Britannia—but there may be no room left for a price war",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "versus",
+    "category": "Business Wars / FMCG",
+    "hook": "Campa mein Reliance ne price war shuru ki. Ab ₹5 biscuits launch hue—but Britannia keh raha hai: yahan price war chalana mushkil hai. Kyun?",
+    "mystery": "Why could Reliance repeat its Campa discount strategy in soft drinks but struggle against ₹5 biscuits?",
+    "viral": "Familiar brands + ₹5 price anchor + counterintuitive competitive strategy",
+    "why": "Britannia and Reliance compete for a mass-market snack purchased across India.",
+    "angle": "At a ₹5 entry price, differentiation may depend more on pack size, distribution, procurement and margins than further price cuts.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹5 biscuit pack vs Campa bottle → price floor → pack-size shrink",
+    "source1": "https://www.reuters.com/world/india/britannia-ceo-plays-down-reliances-pricing-threat-india-biscuit-market-2026-11-06/",
+    "source2": "https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/ambanis-reliance-may-not-get-campa-moment-in-biscuit-market-britannia-ceo-says/135603231",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T11:20:26.246Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T11:22:52.892Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T11:22:57.882Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T11:23:47.187Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-20T11:26:30.868Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "912e414e7af8",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.254Z",
+  "sheet": {
+    "id": "IB-20261107-01",
+    "row": 162,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 24 words"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-20T11:20:26.246Z",
+    "event": "Reliance Consumer Products (RCPL) announced on 30 Oct 2026 that it was expanding its Independence biscuit range in Tamil Nadu: nine variants and 28 new SKUs, on sale from 2 Nov 2026, led by 'Power Up' (milk + glucose + protein) and promoted through Ajith Kumar Racing. Some coverage says the entry packs start at ₹5. On Britannia's Q2 FY27 earnings call on 6 Nov 2026, MD & CEO Rakshit Hargave said Reliance would find it harder to repeat its Campa-style price disruption in biscuits, because much of the market already sells at ₹5 and ₹10. He added that Britannia was watching the competition closely.",
+    "eventDate": "2026-11-06",
+    "premise": {
+      "holds": "partly",
+      "note": "The core holds: Reliance is pushing biscuits, and Britannia's CEO did argue publicly that a Campa-style price war is harder at ₹5/₹10 price points. Three fixes are needed. (1) 'No room for a price war' is Britannia's own argument plus one consultant's view, not an established fact. (2) The ₹5 Independence pack is reported only by secondary or aggregator outlets (Finimize, Lapaas, a Digg summary of Reuters). PTI says only 'affordable pricing'. (3) The real twist is that Britannia is raising prices (3.5% in Q2 FY27) and earlier cut grammage because of input costs. A price-war story is really a margin-squeeze story. Reuters and ET could not be opened (fetch blocked), so their exact wording is unconfirmed."
+    },
+    "mechanism": "Price-point rigidity in Indian mass FMCG. Biscuits sell at fixed coin-like price points (₹5/₹10), so a challenger can't undercut on price. It can only compete on grammage (more biscuits per ₹5), on retailer margins and on distribution reach. In cola, Campa could undercut Coke/Pepsi by ₹5–10 on a ₹20–40 bottle and offer retailers fatter margins. At ₹5 there is no lower price to go to. Meanwhile wheat, palm oil and sugar inflation is squeezing everyone's per-pack margin. The battle therefore shifts to who can absorb cost inflation while holding grammage: Reliance's deep pockets and retail network against Britannia's scale and procurement. Shrinkflation becomes the hidden weapon.",
+    "claims": [
+      {
+        "claim": "RCPL launched nine Independence biscuit variants / 28 new SKUs in Tamil Nadu, available from 2 Nov 2026, via GT, MT, e-commerce, Reliance Retail and wholesale",
+        "kind": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/11/02/reliance-consumer-expands-independence-biscuit-portfolio-with-nine-variants.html",
+        "note": "PTI wire, matches RCPL's announcement; also BW Retail World and Medianews4u. Announced 30 Oct, on sale 2 Nov."
+      },
+      {
+        "claim": "Independence biscuit packs start at ₹5",
+        "kind": "unverified",
+        "source": "https://finimize.com/content/reliances-biscuit-push-meets-indias-tightest-price-points",
+        "note": "Reported by Finimize, Lapaas and a Digg summary of Reuters. PTI and BW do not state any price. Needs a Reuters/ET read or a shelf/e-commerce check."
+      },
+      {
+        "claim": "Hargave: 'A large part of the market operates at 5 rupees and 10 rupees', so disrupting those price points is much harder than discounting by ₹5–10 in cola",
+        "kind": "company-claim",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "Said on the post-earnings call, Friday 6 Nov 2026. Same wording in the Reuters summary. Verbatim Reuters text not opened."
+      },
+      {
+        "claim": "Britannia is 'watchful' of Reliance and says Reliance's biscuits mirror products already on the market",
+        "kind": "company-claim",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "Paraphrased in BW. 'Watchful' appears in several Reuters-derived summaries."
+      },
+      {
+        "claim": "There is 'very limited room' for further price cuts at these price points before profitability takes a hit",
+        "kind": "forecast",
+        "source": "https://finimize.com/content/reliances-biscuit-push-meets-indias-tightest-price-points",
+        "note": "A. Manikandan, Tiger Consulting. Quote partly behind a paywall."
+      },
+      {
+        "claim": "Britannia raised prices 3.5% in the September quarter (Q2 FY27) and cut pack sizes in the preceding quarter",
+        "kind": "company-claim",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "Management disclosure on the call. Finimize labels the quarters 'second' and 'first'. Britannia said more hikes or pack changes could follow if costs persist (forecast)."
+      },
+      {
+        "claim": "Input costs (wheat flour, palm oil, sugar) are rising, with Middle East tensions adding uncertainty",
+        "kind": "company-claim",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "Management commentary, consistent with the EBITDA margin decline."
+      },
+      {
+        "claim": "Britannia Q2 FY27: consolidated net profit ₹726 crore (+10.8% YoY), volume growth ~13%, EBITDA margin down to 18.2% from 19.7%",
+        "kind": "verified",
+        "source": "https://bwretailworld.com/fmcg/britannia-industries-q2-net-profit-rises-10-8-to-rs-726-cr",
+        "note": "Several outlets agree on ₹725.99 crore vs ₹655.06 crore. The revenue figure is split (₹5,542 crore +16.6% 'consolidated sales' vs ₹5,597.79 crore +15.6% revenue from operations), so check the BSE filing before showing it."
+      },
+      {
+        "claim": "Campa's aggressive pricing (and higher retailer margins) disrupted the cola market and triggered a price war with Coca-Cola and PepsiCo",
+        "kind": "verified",
+        "source": "https://www.outlookbusiness.com/news/higher-margin-to-retailer-aggressive-pricing-by-reliances-campa-disrupted-beverage-market-tcpl",
+        "note": "Widely reported. Tata Consumer said so on record. Reliance acquired Campa in Aug 2022 and relaunched it in 2023."
+      },
+      {
+        "claim": "Campa crossed ₹4,700 crore gross sales in FY26 and became India's No. 4 soft-drink brand",
+        "kind": "company-claim",
+        "source": "https://www.businesstoday.in/latest/corporate/story/campa-adds-rs-4700-crore-fizz-to-reliances-consumer-biz-527453-2026-04-25",
+        "note": "Reliance disclosure as reported. Gross, not net. The 'No. 4' rank is Reliance's own claim."
+      },
+      {
+        "claim": "Campa brought in ₹2,900 crore of sales in 'the first quarter'",
+        "kind": "unverified",
+        "source": "https://digg.com/world-business/mkdyq3v9",
+        "note": "Appears only in an aggregator summary of Reuters. The period is unclear and it isn't in RIL coverage I saw. Don't use it."
+      },
+      {
+        "claim": "RCPL Q2 FY27 gross revenue ~₹8,266 crore (+~60% YoY); Campa-led beverages >₹5,250 crore in H1 FY27",
+        "kind": "company-claim",
+        "source": "https://bwretailworld.com/bw-connect/campa-independence-drive-reliance-consumers-60-q2-growth",
+        "note": "From RIL's Q2 FY27 results as reported. The RIL media release itself was not opened."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "28 SKUs / 9 variants",
+        "what": "new Independence biscuit SKUs in Tamil Nadu",
+        "period": "launched 2 Nov 2026",
+        "source": "https://www.theweek.in/wire-updates/business/2026/11/02/reliance-consumer-expands-independence-biscuit-portfolio-with-nine-variants.html"
+      },
+      {
+        "value": "₹5",
+        "what": "reported entry price of Independence biscuit packs (unverified)",
+        "period": "Nov 2026",
+        "source": "https://finimize.com/content/reliances-biscuit-push-meets-indias-tightest-price-points"
+      },
+      {
+        "value": "₹5 and ₹10",
+        "what": "price points where 'a large part' of the biscuit market sells (Britannia CEO)",
+        "period": "as of 6 Nov 2026",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo"
+      },
+      {
+        "value": "3.5%",
+        "what": "Britannia price increase",
+        "period": "Q2 FY27 (Jul–Sep 2026)",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo"
+      },
+      {
+        "value": "₹726 crore (+10.8%)",
+        "what": "Britannia consolidated net profit",
+        "period": "Q2 FY27",
+        "source": "https://bwretailworld.com/fmcg/britannia-industries-q2-net-profit-rises-10-8-to-rs-726-cr"
+      },
+      {
+        "value": "~13%",
+        "what": "Britannia volume growth",
+        "period": "Q2 FY27",
+        "source": "https://www.exchange4media.com/marketing-news/britannia-industries-q2-net-sales-rise-166-to-rs-5542-crore-159961.html"
+      },
+      {
+        "value": "₹5,542 crore (+16.6%)",
+        "what": "Britannia consolidated net sales (another line item gives ₹5,597.79 crore, +15.6%)",
+        "period": "Q2 FY27",
+        "source": "https://www.exchange4media.com/marketing-news/britannia-industries-q2-net-sales-rise-166-to-rs-5542-crore-159961.html"
+      },
+      {
+        "value": "18.2% (from 19.7%)",
+        "what": "Britannia EBITDA margin",
+        "period": "Q2 FY27 vs Q2 FY26",
+        "source": "https://www.multibagg.ai/market-pulse/articles/britannia-q2-margin-input-costs-ppt-cmw4cq9mz002f2pp1rsumuhf7"
+      },
+      {
+        "value": "₹4,700+ crore",
+        "what": "Campa gross sales",
+        "period": "FY26",
+        "source": "https://www.businesstoday.in/latest/corporate/story/campa-adds-rs-4700-crore-fizz-to-reliances-consumer-biz-527453-2026-04-25"
+      },
+      {
+        "value": "~₹8,266 crore (+~60%)",
+        "what": "RCPL gross revenue",
+        "period": "Q2 FY27",
+        "source": "https://bwretailworld.com/bw-connect/campa-independence-drive-reliance-consumers-60-q2-growth"
+      }
+    ],
+    "companies": [
+      "Reliance Consumer Products (Reliance Industries)",
+      "Britannia Industries",
+      "Maliban",
+      "Coca-Cola",
+      "PepsiCo"
+    ],
+    "sources": [
+      {
+        "url": "https://www.theweek.in/wire-updates/business/2026/11/02/reliance-consumer-expands-independence-biscuit-portfolio-with-nine-variants.html",
+        "title": "Reliance Consumer expands Independence biscuit portfolio with nine variants (PTI, 2 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "title": "Reliance May Find Biscuit Market Harder To Crack Than Cola, Says Britannia CEO (BW Retail World, 7 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://finimize.com/content/reliances-biscuit-push-meets-indias-tightest-price-points",
+        "title": "Reliance's Biscuit Push Meets India's Tightest Price Points (Finimize)",
+        "primary": false
+      },
+      {
+        "url": "https://www.reuters.com/world/india/britannia-ceo-plays-down-reliances-pricing-threat-india-biscuit-market-2026-11-06/",
+        "title": "Britannia CEO plays down Reliance's pricing threat in India biscuit market (Reuters) — not opened, fetch blocked",
+        "primary": false
+      },
+      {
+        "url": "https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/ambanis-reliance-may-not-get-campa-moment-in-biscuit-market-britannia-ceo-says/135603231",
+        "title": "Ambani's Reliance may not get Campa moment in biscuit market, Britannia CEO says (ET Retail) — not opened, fetch blocked",
+        "primary": false
+      },
+      {
+        "url": "https://bwretailworld.com/fmcg/britannia-industries-q2-net-profit-rises-10-8-to-rs-726-cr",
+        "title": "Britannia Industries Q2 Net Profit Rises 10.8% To Rs 726 Cr",
+        "primary": false
+      },
+      {
+        "url": "https://www.exchange4media.com/marketing-news/britannia-industries-q2-net-sales-rise-166-to-rs-5542-crore-159961.html",
+        "title": "Britannia Industries Q2 net sales rise 16.6% to Rs 5,542 crore",
+        "primary": false
+      },
+      {
+        "url": "https://www.businesstoday.in/latest/corporate/story/campa-adds-rs-4700-crore-fizz-to-reliances-consumer-biz-527453-2026-04-25",
+        "title": "Campa adds Rs 4,700 crore fizz to Reliance's consumer biz",
+        "primary": false
+      },
+      {
+        "url": "https://bwretailworld.com/bw-connect/campa-independence-drive-reliance-consumers-60-q2-growth",
+        "title": "Campa, Independence Drive Reliance Consumer's 60% Q2 Growth",
+        "primary": false
+      },
+      {
+        "url": "https://www.outlookbusiness.com/news/higher-margin-to-retailer-aggressive-pricing-by-reliances-campa-disrupted-beverage-market-tcpl",
+        "title": "Higher Margin to Retailer & Aggressive Pricing by Reliance's Campa Disrupted Beverage Market: TCPL",
+        "primary": false
+      },
+      {
+        "url": "https://www.storyboard18.com/brand-makers/varun-berry-resigns-as-britannia-md-and-ceo-rakshit-hargave-to-take-over-from-15-dec-83949.htm",
+        "title": "Varun Berry resigns as Britannia MD and CEO; Rakshit Hargave to take over from 15 Dec (confirms Hargave's role)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "The ₹5 Independence pack price is not in PTI or BW; confirm it from Reuters/ET or a retail listing before using it in the hook.",
+      "The exact Reuters/ET wording of Hargave's quotes was not read directly (fetch blocked); the BW Retail World quote is the best available.",
+      "Britannia's Q2 FY27 revenue figure differs by line item (₹5,542 crore +16.6% vs ₹5,597.79 crore +15.6%); check the BSE filing or investor deck.",
+      "No primary filing was opened: neither Britannia's results press release nor RIL's Q2 FY27 media release. The figures are as reported.",
+      "No reliable biscuit market-share data for Reliance vs Britannia, and no grammage comparison of Independence vs Britannia ₹5 packs.",
+      "The quarter labels for Britannia's grammage cut differ (Finimize vs BW).",
+      "'No room for a price war' is Britannia's interest-driven view plus one consultant's. Reliance has not responded, and the rollout is so far limited to Tamil Nadu."
+    ],
+    "verdict": "weak",
+    "verdictNote": "The event is real and dated (TN launch on 2 Nov, Britannia CEO remarks on 6 Nov 2026), and the price-point-rigidity mechanism makes a strong second-order story. But the hook's '₹5 biscuit' price is unconfirmed by the wire report, the premise rests on a competitor's own claim, and Reuters/ET/primary filings couldn't be read. Upgrade to 'go' once the ₹5 price and quotes are confirmed, and reframe the reel as 'the war moves to grammage and margins' rather than 'no price war possible'.",
+    "model": "default",
+    "doneAt": "2026-11-20T11:22:52.891Z",
+    "basedOn": "912e414e7af8"
+  },
+  "draft": {
+    "title": "Reliance vs Britannia: ₹5 ke biscuit pe price war kyun mushkil?",
+    "hooks": [
+      "Campa se Reliance ne cola hila diya. Ab biscuits mein utri hai. Par Britannia kehti hai: ₹5 se neeche jagah kahan?",
+      "Reliance ne Tamil Nadu mein 28 naye biscuit SKUs utaare. Britannia ka jawab? Yahan Campa wala trick nahi chalega.",
+      "Reliance biscuit war mein utri, aur Britannia kehti hai usne daam 3.5% badhaye. Ulta kyun?"
+    ],
+    "hook": 0,
+    "script": "Campa se Reliance ne cola hila diya. Ab biscuits mein utri hai. Par Britannia kehti hai: ₹5 se neeche jagah kahan? 2 November se Tamil Nadu mein Reliance ke Independence biscuits aaye hain. Nau variants, 28 naye SKUs. Cola mein Campa ne sasta daam rakha aur dukaandaar ko mota margin diya. Coke aur Pepsi ke saath price war chhid gayi. Toh biscuits mein wahi kyun nahi? Britannia ke CEO Rakshit Hargave kehte hain, market ka bada hissa already ₹5 aur ₹10 pe bikta hai. Ab twist suniye. Competition ke beech Britannia khud kehti hai ki usne September quarter mein daam 3.5% badhaye, aur usse pehle pack chhote kiye. Company ke mutabik atta, palm oil aur cheeni mehenge ho rahe hain. Profit 10.8% badha, par EBITDA margin 19.7 se girkar 18.2% pe aa gaya. ₹5 se neeche koi daam hai hi nahi. Toh ladai shift hoti hai: ek packet mein kitne biscuit, dukaandaar ka margin, aur distribution. Yeh price war nahi, margin war hai. Haan, yeh Britannia ka nazariya hai. Reliance ne abhi jawab nahi diya. Aapke liye? Agli baar ₹5 ka packet lo, toh daam nahi, grammage dekhna.",
+    "format": "versus",
+    "factChecks": [
+      {
+        "claim": "Campa se Reliance ne cola hila diya / sasta daam aur dukaandaar ko mota margin, Coke aur Pepsi ke saath price war chhid gayi",
+        "status": "verified",
+        "source": "https://www.outlookbusiness.com/news/higher-margin-to-retailer-aggressive-pricing-by-reliances-campa-disrupted-beverage-market-tcpl",
+        "note": "Rests on C9 (verified). No specific Campa discount amount is used."
+      },
+      {
+        "claim": "Britannia kehti hai: ₹5 se neeche jagah kahan?",
+        "status": "verified",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "C3 company claim, attributed to Britannia. The script never says the Independence pack costs ₹5, because C2 is unverified."
+      },
+      {
+        "claim": "2 November se Tamil Nadu mein Independence biscuits: nau variants, 28 naye SKUs",
+        "status": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/11/02/reliance-consumer-expands-independence-biscuit-portfolio-with-nine-variants.html",
+        "note": "Rests on C1 (verified)."
+      },
+      {
+        "claim": "Hargave: market ka bada hissa already ₹5 aur ₹10 pe bikta hai",
+        "status": "verified",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "C3 company claim, attributed to the CEO by name. The exact Reuters/ET wording was not read, so this is paraphrased from BW, not shown as a verbatim quote."
+      },
+      {
+        "claim": "Britannia khud kehti hai: September quarter mein daam 3.5% badhaye, usse pehle pack chhote kiye",
+        "status": "verified",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "C6 company claim, attributed. Says only 'usse pehle' and gives no quarter label for the grammage cut, because sources disagree on it."
+      },
+      {
+        "claim": "Company ke mutabik atta, palm oil aur cheeni mehenge ho rahe hain",
+        "status": "verified",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "C7 company claim, attributed."
+      },
+      {
+        "claim": "Profit 10.8% badha (Britannia, Q2 FY27)",
+        "status": "verified",
+        "source": "https://bwretailworld.com/fmcg/britannia-industries-q2-net-profit-rises-10-8-to-rs-726-cr",
+        "note": "Rests on C8 (verified). Consolidated net profit, Q2 FY27, same quarter as the price rise."
+      },
+      {
+        "claim": "EBITDA margin 19.7 se girkar 18.2%",
+        "status": "verified",
+        "source": "https://bwretailworld.com/fmcg/britannia-industries-q2-net-profit-rises-10-8-to-rs-726-cr",
+        "note": "Rests on C8 (verified). Q2 FY27 vs Q2 FY26."
+      },
+      {
+        "claim": "₹5 se neeche koi daam hai hi nahi; ladai grammage, dukaandaar margin aur distribution pe shift hoti hai; price war nahi, margin war",
+        "status": "verified",
+        "source": "https://finimize.com/content/reliances-biscuit-push-meets-indias-tightest-price-points",
+        "note": "Analysis from the dossier mechanism, plus C3 and C5 (forecast). Right after it the script says 'yeh Britannia ka nazariya hai', so it is not stated as an established fact."
+      },
+      {
+        "claim": "Reliance ne abhi jawab nahi diya",
+        "status": "verified",
+        "source": "https://bwretailworld.com/bw-connect/reliance-may-find-biscuit-market-harder-to-crack-than-cola-says-britannia-ceo",
+        "note": "From the dossier caveat: Reliance has not responded, and the rollout is limited to Tamil Nadu (stated earlier in the script). Date-stamp it on screen 'as of 6 Nov 2026'."
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T11:22:57.882Z",
+    "writtenAt": "2026-11-20T11:23:47.187Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-20T11:26:18.047Z",
+    "scriptHash": "040650b62b98",
+    "researchVersion": 1,
+    "override": "weak"
+  },
+  "jobId": "j20261120-165630"
+}

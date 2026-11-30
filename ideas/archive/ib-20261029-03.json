@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261029-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-29",
+    "story": "India's biggest solar-module maker is moving more production to America because exporting from India became less attractive",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "explainer",
+    "category": "Strategic Bet / Global Manufacturing",
+    "hook": "Waaree India ka largest solar-module maker hai. US demand boom kar rahi hai. Obvious strategy: India mein panels banao aur America export karo. But Waaree opposite direction mein ja raha hai—US capacity 1.6 GW se 4.8 GW. Why manufacture closer to the customer?",
+    "mystery": "If India is becoming a solar-manufacturing hub, why is its biggest module maker tripling US capacity instead of simply exporting more panels from India?",
+    "viral": "Make-in-India paradox + US data-centre power boom + tariffs/import rules + 3x capacity + globalisation strategy",
+    "why": "Waaree Energies plans to increase US module manufacturing capacity from 1.6 GW to 4.8 GW by fiscal year-end and localise more supplies there. It has more than 10 GW of US orders; management says import rules and duties make supplying America from India more expensive, while data-centre power demand supports solar growth.",
+    "angle": "Global manufacturing can shift from 'make cheaply in one country and export everywhere' toward 'manufacture inside the market you sell to' when tariffs, local-content rules and supply-chain risk outweigh labour-cost advantages.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Waaree India factory → export ship to US → tariff wall → US factory expands 1.6→4.8 GW → data centre electricity demand → 10GW order book",
+    "source1": "",
+    "source2": "",
+    "caveats": "Distinct from Oct 18/27 India solar upstream-import stories: this is overseas localisation driven by US trade rules and local demand, not India's cell/wafer dependence.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "22d843ca3cba",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.194Z",
+  "sheet": {
+    "id": "IB-20261029-03",
+    "row": 119,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 43 words"
+    ]
+  }
+}

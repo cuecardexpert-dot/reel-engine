@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261013-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "India has more registered factories—but nearly one in five is not operating",
+    "verdict": "MAKE",
+    "priority": "BACKLOG",
+    "score": 90,
+    "type": "explainer",
+    "category": "Business Mystery / Manufacturing Data",
+    "hook": "India mein registered factories badh rahi hain. Lekin ek strange number hai—lagbhag har 5 mein se 1 factory operate hi nahi kar rahi.",
+    "mystery": "If India keeps adding factories, why were about 18% of registered factories still non-operational in FY25?",
+    "viral": "Surprising statistic + Make-in-India tension + state comparison + hidden capacity problem",
+    "why": "Registered factories rose 14.5% from FY16 to FY25, yet 18.13% were non-operational in FY25; some leading industrial states also had above-average shares of idle factories.",
+    "angle": "Counting registered factories can overstate real industrial capacity; utilisation, productivity, demand, finance and business survival matter as much as new registrations.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Factory-count counter rising → dark/idle factories → India map → production/output comparison",
+    "source1": "",
+    "source2": "",
+    "caveats": "Strong statistic, but 'non-operational' requires precise definition or the Reel may overstate what the number means.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e83c50ffb89e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.053Z",
+  "sheet": {
+    "id": "IB-20261013-05",
+    "row": 11,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 23 words"
+    ]
+  }
+}

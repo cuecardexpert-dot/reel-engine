@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261101-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-01",
+    "story": "India is the world's second-largest cotton producer—yet it extended zero-duty imports because domestic cotton is still too expensive",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Textile Economics",
+    "hook": "India duniya ka second-largest cotton producer hai. Phir bhi government ne 11% import duty hata kar duty-free cotton imports December-end tak extend kar diye. Apna cotton hote hue mills ko foreign cotton cheaper kyun pad raha hai?",
+    "mystery": "Why does the world's second-largest cotton producer need duty-free foreign cotton just as its own new crop arrives?",
+    "viral": "Second-largest producer + import paradox + clothes/textile relatability + monsoon + 11% tariff reveal",
+    "why": "India extended the duty-free cotton import window through Dec 31 after domestic prices stayed firm despite the new-season crop; textile mills had sought relief as patchy monsoon rains threatened output.",
+    "angle": "Being a large producer does not guarantee cheap industrial inputs. Crop quality, yield, weather, domestic support prices and import tariffs can make imported raw material economically attractive even in a producer country.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Indian cotton field → #2 producer badge → textile mill cost meter → 11% duty crossed out → US/Brazil/Australia cotton ships → shirt price",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "430f2683a6f7",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.211Z",
+  "sheet": {
+    "id": "IB-20261101-01",
+    "row": 132,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 37 words"
+    ]
+  }
+}

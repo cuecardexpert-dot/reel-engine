@@ -1,0 +1,734 @@
+{
+  "id": "ib-20261116-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "India-UK trade pact promises cheaper Scotch but customs detains bulk shipments over 75% versus 150% tariff dispute",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 80,
+    "type": "versus",
+    "category": "Regulation / Trade",
+    "hook": "India-UK trade deal ke baad Scotch par duty 75% honi thi. Lekin port par containers ruk gaye—investigators 150% duty maang rahe hain. Ek agreement, do interpretations?",
+    "mystery": "How can two Indian government authorities read the same trade deal differently enough to hold imports at ports?",
+    "viral": "Trade pact contradiction + containers held + government disagreement",
+    "why": "Tariff interpretation affects imports, domestic bottling, business predictability and credibility of trade agreements.",
+    "angle": "Finished bottled Scotch and bulk spirits may fall under different interpretations; uncertainty in classification can undermine the practical value of tariff concessions.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Trade agreement handshake → port containers → 75% vs 150% → customs classification diagram",
+    "source1": "https://www.reuters.com/world/india/india-holds-pernod-diageo-scotch-shipments-investigators-seek-higher-tariff-2026-11-11/",
+    "source2": "",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-23T04:51:55.910Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-23T04:56:03.614Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-23T04:56:07.744Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-23T05:00:19.754Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-23T05:00:20.193Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "b4fb42b51d85",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-23T05:00:20.193Z",
+  "sheet": {
+    "id": "IB-20261116-05",
+    "row": 23
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ],
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-23T04:51:55.910Z",
+    "event": "Indian customs, acting on a 4 Nov 2026 Directorate of Revenue Intelligence (DRI) memo, held dozens of containers of bulk Scotch imported by Pernod Ricard, Diageo and Bacardi. Investigators classed the bulk spirit as 'compound alcoholic preparations', which attracts 150%, instead of Scotch whisky, which gets the 75% India-UK CETA rate. Reuters broke the story on 11 Nov 2026. By 18–19 Nov more than 80 containers were held, and release was offered only on an effective 162.5% duty and tax: 75% paid up front, the rest backed by bank guarantees.",
+    "eventDate": "2026-11-11",
+    "premise": {
+      "holds": "partly",
+      "note": "The core holds: the pact promised 75%, investigators demand 150% and containers are held. Two corrections. (1) This is not two readings of the deal text. It is a product-classification fight (HS heading 2208 whisky vs 2106 preparations) between the Commerce Ministry, which says India will honour the cut, and the Finance Ministry's DRI and customs, who say the bulk spirit isn't 'whisky as such'. (2) The effective levy on release terms is 162.5%, higher than the 150% charged before the deal. Still unresolved as of the latest reports (19–20 Nov); the 'resolved in days' promise of 13–17 Nov has not landed."
+    },
+    "mechanism": "Duty depends on how customs classifies the product, not on the headline concession. The CETA cut applies to 'Scotch whisky in containers holding more than two litres' (heading 2208). The DRI argues that 62–66% ABV bulk spirit, which is diluted and blended in India into IMFL, is a 'compound alcoholic preparation' (heading 2106), a line in force since 1 May that the deal never cut. About 80% of UK Scotch by volume arrives in bulk, so this one classification call decides whether most of the deal's whisky benefit exists in practice. Meanwhile the finished bottled imports keep the 75% rate.",
+    "claims": [
+      {
+        "claim": "Indian customs is holding containers of bulk Scotch imported by Pernod Ricard and Diageo while investigators seek a 150% tariff instead of the pact's 75%",
+        "kind": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Reuters exclusive, 11 Nov 2026; confirmed by ANI, PTI, Outlook Business and others"
+      },
+      {
+        "claim": "Pernod and Diageo each had more than 40 containers stuck; Bacardi had five",
+        "kind": "unverified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Anonymous industry sources to Reuters, as of 11 Nov; later reports say 'more than 80' in total (C11)"
+      },
+      {
+        "claim": "The India-UK CETA came into force on 15 July 2026, cutting duty on Scotch from 150% to 75%, with a phased cut to 40% over 10 years",
+        "kind": "verified",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "PTI and Outlook Business; the concession covers bulk Scotch 'in containers of more than two litres'. Reuters said only that the pact 'took effect in July'"
+      },
+      {
+        "claim": "A 4 Nov DRI memo told customs commissioners that importers were 'incorrectly' claiming pact benefits and that misclassification has 'substantial revenue implications'",
+        "kind": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Confidential memo reviewed by Reuters; not public; show as 'as reported by Reuters'"
+      },
+      {
+        "claim": "The 150% rate comes from a customs classification for 'compound alcoholic preparations' in effect since 1 May 2026",
+        "kind": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Reuters 11 Nov and the Reuters explainer (TimesLIVE, 18 Nov)"
+      },
+      {
+        "claim": "The Commerce Ministry assured senior executives on 2 Nov that it would honour the pact and resolve the dispute quickly",
+        "kind": "verified",
+        "source": "https://www.outlookbusiness.com/news/the-scotch-inside-indian-whisky-the-business-behind-the-india-uk-tariff-dispute",
+        "note": "Reuters and Outlook Business; Outlook says the assurance is 'not the same as a formal clarification'"
+      },
+      {
+        "claim": "Commerce Secretary Rajesh Agrawal said India 'will honour the duty concessions' and 'It is largely a classification issue'",
+        "kind": "verified",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "PTI and ANI; said on 13 Nov, speaking virtually from Kolkata"
+      },
+      {
+        "claim": "The dispute will be resolved 'in the next few days'",
+        "kind": "forecast",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "Agrawal, 13 Nov; still unresolved in reports dated 18–20 Nov"
+      },
+      {
+        "claim": "India is charging an effective 162.5% duty and tax on bulk Scotch: the 150% tariff plus a consumption tax",
+        "kind": "verified",
+        "source": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482",
+        "note": "Reuters 18–19 Nov and ANI (NewKerala). The tax rate itself isn't given. GTRI's illustration: a 5% levy on value plus duty"
+      },
+      {
+        "claim": "Containers can be released if importers commit to 162.5%, with 75% paid up front and the rest covered by bank guarantees",
+        "kind": "verified",
+        "source": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482",
+        "note": "Reuters and ANI; Pernod and Diageo moved to arrange guarantees; Bacardi 'still deciding'"
+      },
+      {
+        "claim": "More than 80 containers of Pernod Ricard, Diageo and Bacardi bulk Scotch were held at Indian ports",
+        "kind": "verified",
+        "source": "https://www.newkerala.com/news/a/bulk-scotch-imports-face-1625-pc-duty-tax-762.htm",
+        "note": "As of 18 Nov (Reuters, ANI); Aabkari Times says 'around 90'; no port named anywhere"
+      },
+      {
+        "claim": "About 80% of Scotch imports from Britain by volume arrive in bulk, mostly blended into Indian-Made Foreign Liquor (IMFL)",
+        "kind": "company-claim",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Industry estimate cited by Reuters, PTI and Moneycontrol; no official figure"
+      },
+      {
+        "claim": "Pernod's Blenders Pride is a blend of Indian grain spirit and imported Scotch malts from Chivas Brothers",
+        "kind": "company-claim",
+        "source": "https://www.timeslive.co.za/news/world/2026-11-18-explainer-why-is-indias-probe-of-scotch-imports-from-britain-rattling-liquor-majors/",
+        "note": "Pernod's own website, cited by the Reuters explainer; the only IMFL brand named in the coverage"
+      },
+      {
+        "claim": "The dispute is whether bulk Scotch falls under heading 2208 (whisky, HS 22083092, 75%) or 2106 (preparations, HS 21069051, 150%)",
+        "kind": "verified",
+        "source": "https://lapaasvoice.com/gtri-urges-india-to-reconsider-bulk-scotch-reclassification-to-protect-india-uk-trade-pact-gains",
+        "note": "The headings are confirmed by PTI (India Shipping News) and Outlook; the 8-digit codes come from the GTRI report only"
+      },
+      {
+        "claim": "DRI says the bulk concentrates arrive at 62–66% alcohol and are diluted, and that the inquiry 'does not amount to a fresh tariff increase and does not establish any violation by the companies'",
+        "kind": "verified",
+        "source": "https://www.newkerala.com/news/a/bulk-scotch-imports-face-1625-pc-duty-tax-762.htm",
+        "note": "Government position as reported by ANI; it doubles as the fairness line for the companies"
+      },
+      {
+        "claim": "CIABC said excluding bulk Scotch could favour finished-whisky imports over domestic production",
+        "kind": "company-claim",
+        "source": "https://www.timeslive.co.za/news/world/2026-11-18-explainer-why-is-indias-probe-of-scotch-imports-from-britain-rattling-liquor-majors/",
+        "note": "Industry body (Confederation of Indian Alcoholic Beverage Companies). ISWAI privately said the issue 'risks undermining' the pact's benefit"
+      },
+      {
+        "claim": "A UK government spokesperson said 'ministers are urgently working with the government of India to resolve this issue'",
+        "kind": "verified",
+        "source": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482",
+        "note": "Statement to Reuters, around 18 Nov; Scotland's First Minister John Swinney also raised the issue with India"
+      },
+      {
+        "claim": "Scotch exports to India totalled $335 million in 2024",
+        "kind": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Reuters and Aabkari Times; originally a Scotch Whisky Association figure"
+      },
+      {
+        "claim": "The Scotch Whisky Association forecasts the deal could add $1.34 billion to Scotch exports to India over five years",
+        "kind": "forecast",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Industry lobby forecast"
+      },
+      {
+        "claim": "Prices of several UK-origin brands in Uttar Pradesh had already fallen by around 5–15% after the cut",
+        "kind": "unverified",
+        "source": "https://www.outlookbusiness.com/news/the-scotch-inside-indian-whisky-the-business-behind-the-india-uk-tariff-dispute",
+        "note": "A single PTI line via Outlook (9 Nov); no state excise notice seen; Delhi excise revising costs"
+      },
+      {
+        "claim": "Think tank GTRI (founder Ajay Srivastava) urged customs to reconsider the reclassification and judge the product by its nature at the border",
+        "kind": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/11/19/customs-should-review-classification-of-bulk-scotch-whisky-imports-gtri.html",
+        "note": "Report released 19 Nov 2026; carried by PTI (The Week) and Lapaas Voice"
+      },
+      {
+        "claim": "Tax officials recently searched offices of several companies, including Pernod and Diageo, and questioned executives",
+        "kind": "unverified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "Reuters sources only; the companies did not comment"
+      },
+      {
+        "claim": "Indian-listed firms Radico Khaitan, Allied Blenders and Distillers and Tilaknagar Industries also import bulk Scotch and face scrutiny",
+        "kind": "unverified",
+        "source": "https://www.timeslive.co.za/news/world/2026-11-18-explainer-why-is-indias-probe-of-scotch-imports-from-britain-rattling-liquor-majors/",
+        "note": "Reuters only (the explainer and ESM). Allied Blenders' investor deck calls it 'one of the largest bulk Scotch importers'"
+      },
+      {
+        "claim": "The sheet's framing: 'two government authorities read the same trade deal differently'",
+        "kind": "wrong",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "Partly wrong: both sides accept the deal's 75% for Scotch. The split is over whether the bulk spirit is 'Scotch whisky' at all, a classification issue in Agrawal's words, and the DRI says it is no tariff increase"
+      }
+    ],
+    "numbers": [
+      {
+        "value": "75%",
+        "what": "CETA duty on Scotch whisky, cut from 150%",
+        "period": "from 15 Jul 2026",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/"
+      },
+      {
+        "value": "40%",
+        "what": "long-run CETA duty on Scotch after phased cuts",
+        "period": "over 10 years from 2026",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/"
+      },
+      {
+        "value": "150%",
+        "what": "tariff on 'compound alcoholic preparations', the class investigators apply to bulk Scotch, which was also the pre-deal Scotch rate",
+        "period": "line in force since 1 May 2026",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/"
+      },
+      {
+        "value": "162.5%",
+        "what": "effective duty plus consumption tax on bulk Scotch under the release terms",
+        "period": "as of 18 Nov 2026",
+        "source": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482"
+      },
+      {
+        "value": "more than 80 containers",
+        "what": "bulk Scotch of Pernod Ricard, Diageo and Bacardi held at Indian ports",
+        "period": "as of 18 Nov 2026",
+        "source": "https://www.newkerala.com/news/a/bulk-scotch-imports-face-1625-pc-duty-tax-762.htm"
+      },
+      {
+        "value": "~80%",
+        "what": "share of UK Scotch imports by volume that arrive in bulk (industry estimate)",
+        "period": "current",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/"
+      },
+      {
+        "value": "$335 million",
+        "what": "Scotch exports to India",
+        "period": "calendar 2024",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/"
+      },
+      {
+        "value": "$1.34 billion",
+        "what": "SWA forecast of added Scotch exports to India from the deal",
+        "period": "next five years",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/"
+      },
+      {
+        "value": "62–66%",
+        "what": "alcohol strength of the bulk concentrates as imported, per DRI",
+        "period": "current shipments",
+        "source": "https://www.newkerala.com/news/a/bulk-scotch-imports-face-1625-pc-duty-tax-762.htm"
+      },
+      {
+        "value": "5–15%",
+        "what": "fall in prices of several UK-origin brands in Uttar Pradesh (unverified, PTI)",
+        "period": "by early Nov 2026",
+        "source": "https://www.outlookbusiness.com/news/the-scotch-inside-indian-whisky-the-business-behind-the-india-uk-tariff-dispute"
+      }
+    ],
+    "companies": [
+      "Pernod Ricard (Chivas Brothers)",
+      "Diageo",
+      "Bacardi",
+      "Radico Khaitan",
+      "Allied Blenders and Distillers",
+      "Tilaknagar Industries",
+      "United Spirits"
+    ],
+    "sources": [
+      {
+        "url": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "title": "India holds Pernod, Diageo Scotch shipments as investigators seek higher tariff (Reuters via RTÉ, 11 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://live.euronext.com/en/financial-news/exclusive-india-holds-pernod-diageo-scotch-shipments-investigators-seek-higher",
+        "title": "Exclusive-India holds Pernod, Diageo Scotch shipments as investigators seek higher tariff (Reuters via Euronext)",
+        "primary": false
+      },
+      {
+        "url": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "title": "India will respect duty concessions on Scotch whisky imports from UK: Commerce Secretary (PTI, 17 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482",
+        "title": "India To Charge Bulk Scotch Imports 162.5% Duty And Tax Amid UK Pact Standoff (Reuters via ESM, 19 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.timeslive.co.za/news/world/2026-11-18-explainer-why-is-indias-probe-of-scotch-imports-from-britain-rattling-liquor-majors/",
+        "title": "EXPLAINER | Why is India's probe of Scotch imports from Britain rattling liquor majors? (Reuters via TimesLIVE, 18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.newkerala.com/news/a/bulk-scotch-imports-face-1625-pc-duty-tax-762.htm",
+        "title": "Bulk Scotch imports face 162.5 pc duty amid India-UK FTA dispute (ANI, 18 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.outlookbusiness.com/news/the-scotch-inside-indian-whisky-the-business-behind-the-india-uk-tariff-dispute",
+        "title": "The Scotch Inside Indian Whisky: The Business Behind The India-UK Tariff Dispute (Outlook Business, 9 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://lapaasvoice.com/gtri-urges-india-to-reconsider-bulk-scotch-reclassification-to-protect-india-uk-trade-pact-gains",
+        "title": "GTRI Urges India to Reconsider Bulk Scotch Reclassification (Lapaas Voice, 20 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://www.theweek.in/wire-updates/business/2026/11/19/customs-should-review-classification-of-bulk-scotch-whisky-imports-gtri.html",
+        "title": "Customs should review classification of bulk Scotch whisky imports: GTRI (PTI via The Week, 19 Nov 2026)",
+        "primary": false
+      },
+      {
+        "url": "https://aabkaritimes.com/2026/11/indias-scotch-whisky-tariff-dispute-continues-as-bulk-shipments-face-150/",
+        "title": "India's Scotch Whisky Tariff Dispute Continues as Bulk Shipments Face 150% Customs Duty (Aabkari Times)",
+        "primary": false
+      },
+      {
+        "url": "https://www.india-briefing.com/news/india-uk-ceta-scotch-whisky-other-alcohol-tariffs-46047.html",
+        "title": "Exporting Alcohol to India: A Guide to the India-UK CETA Tariff Schedules and MIP Rules (India Briefing; seen in search, not opened)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "No primary government document is public: the DRI memo and the release terms (162.5%, bank guarantees) are known only through Reuters and ANI sources; no CBIC circular or PIB release was found",
+      "How the 12.5 points above 150% are computed: 'a consumption tax', rate not stated; GTRI illustrates it as a 5% levy on value plus duty",
+      "Exact container count (more than 80 vs around 90) and which ports; no port is named in any report",
+      "Whether the dispute was settled after 20 Nov; Agrawal's 'next few days' (13 Nov) had not produced a reported resolution",
+      "Whether the 150% line applies retroactively to imports since 1 May, and how large any back-duty demand is; not reported",
+      "No reported effect yet on IMFL shelf prices; the UP 5–15% fall for bottled UK brands is a single PTI line",
+      "Whether Radico Khaitan, Allied Blenders and Tilaknagar consignments are actually held or only under scrutiny",
+      "The 8-digit HS codes (22083092 vs 21069051) come only from the GTRI report"
+    ],
+    "story": {
+      "twists": [
+        {
+          "fact": "The deal promised to halve Scotch duty from 150% to 75%. The bulk Scotch now being released is charged an effective 162.5%, more than it paid before the deal.",
+          "why": "Viewers expect a trade deal to make things cheaper. Here the product that makes up most of the trade ends up taxed above the pre-deal rate.",
+          "claim": "C9",
+          "surprise": 9
+        },
+        {
+          "fact": "The finished imported bottle (a Chivas or Johnnie Walker-type wholly imported Scotch) keeps the 75% rate. The Scotch that goes into Indian-bottled whisky like Blenders Pride is the part being charged 150%+.",
+          "why": "It cuts against 'Make in India': the deal, as customs reads it, favours importing ready bottles over blending and bottling here, a point the Indian industry body CIABC itself makes.",
+          "claim": "C16",
+          "surprise": 8
+        },
+        {
+          "fact": "The fight is inside the Indian government, not between India and the UK. The Commerce Ministry says 'we will honour the concessions'; the Finance Ministry's DRI tells customs to keep charging 150%, two days after Commerce's assurance.",
+          "why": "People assume a trade dispute is between two countries. Here the department that signed the deal and the department that collects the money disagree.",
+          "claim": "C4",
+          "surprise": 7
+        }
+      ],
+      "names": [
+        {
+          "name": "Pernod Ricard (Chivas Brothers)",
+          "what": "one of the two big importers with containers held",
+          "claim": "C1"
+        },
+        {
+          "name": "Diageo",
+          "what": "the other big importer with containers held",
+          "claim": "C1"
+        },
+        {
+          "name": "Bacardi",
+          "what": "a third importer with containers held",
+          "claim": "C11"
+        },
+        {
+          "name": "Blenders Pride",
+          "what": "Pernod's Indian whisky, blended from Indian grain spirit and imported Chivas Scotch malts",
+          "claim": "C13"
+        },
+        {
+          "name": "Rajesh Agrawal, Commerce Secretary",
+          "what": "said India 'will honour the duty concessions'; 'largely a classification issue'",
+          "claim": "C7"
+        },
+        {
+          "name": "Directorate of Revenue Intelligence (DRI), Finance Ministry",
+          "what": "its 4 Nov memo told customs to apply 150%",
+          "claim": "C4"
+        },
+        {
+          "name": "India-UK CETA",
+          "what": "the trade pact in force since 15 Jul 2026",
+          "claim": "C3"
+        },
+        {
+          "name": "GTRI / Ajay Srivastava",
+          "what": "think tank urging customs to rethink the classification",
+          "claim": "C21"
+        }
+      ],
+      "winners": [
+        {
+          "who": "Government revenue (Finance Ministry / customs)",
+          "gain": "Collects 150% + tax instead of 75% on about 80% of UK Scotch volume; the DRI cites 'substantial revenue implications' (no ₹ figure reported)"
+        },
+        {
+          "who": "Importers of finished bottled Scotch",
+          "gain": "Keep the 75% rate, so they gain a relative edge over bulk blending in India (CIABC's concern)"
+        }
+      ],
+      "losers": [
+        {
+          "who": "Pernod Ricard, Diageo, Bacardi",
+          "loss": "80+ containers held; release needs 75% paid up front plus bank guarantees for the rest of a 162.5% levy, which ties up working capital (no ₹ amount reported)"
+        },
+        {
+          "who": "Indian IMFL makers and bottlers (Radico Khaitan, Allied Blenders, Tilaknagar named as under scrutiny)",
+          "loss": "Uncertain input costs; guarantees count as contingent liabilities; the deal's planned margin gain is at risk"
+        },
+        {
+          "who": "UK Scotch exporters",
+          "loss": "The SWA's forecast $1.34 bn of extra exports over five years is at risk"
+        }
+      ],
+      "viewerStake": "Most Scotch in India isn't drunk as Scotch. About 80% arrives in bulk and is blended into Indian whiskies like Blenders Pride. The deal's cheaper-Scotch promise now reaches mainly the costly imported bottles (several UK brands down ~5–15% in UP, per PTI). The Scotch inside the bottle an ordinary buyer picks up is being taxed at 162.5%. If the classification sticks, the price cut you were promised on your everyday whisky doesn't arrive. No IMFL price rise has been reported yet.",
+      "human": {
+        "who": "Rajesh Agrawal, India's Commerce Secretary",
+        "detail": "Speaking virtually from Kolkata, he promised India 'will honour the duty concessions' and called it 'largely a classification issue', while the containers stayed at the ports.",
+        "claim": "C7"
+      },
+      "why": {
+        "text": "The cut was written for 'Scotch whisky'. Bulk Scotch lands at 62–66% alcohol and is diluted and blended in India, so the DRI says it isn't 'finished whisky as such' and puts it under a 150% 'compound alcoholic preparations' line that the deal never touched.",
+        "claim": "C15"
+      },
+      "watch": [
+        {
+          "what": "Finance and Commerce ministries' classification ruling on bulk Scotch (2208 vs 2106); Agrawal promised a fix 'in the next few days' on 13 Nov",
+          "when": "late Nov–Dec 2026 (no fixed da",
+          "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/"
+        },
+        {
+          "what": "Whether the 80+ held containers clear under bank guarantees, and what Bacardi decides",
+          "when": "2026-11",
+          "source": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482"
+        },
+        {
+          "what": "The next phased CETA cut toward 40% for Scotch",
+          "when": "over 10 years from Jul 2026",
+          "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/"
+        }
+      ],
+      "proof": [
+        {
+          "kind": "headline",
+          "outlet": "Reuters",
+          "date": "2026-11-11",
+          "text": "India holds Pernod, Diageo Scotch shipments as investigators seek higher tariff",
+          "url": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/"
+        },
+        {
+          "kind": "headline",
+          "outlet": "Reuters (via ESM Magazine)",
+          "date": "2026-11-19",
+          "text": "India To Charge Bulk Scotch Imports 162.5% Duty And Tax Amid UK Pact Standoff",
+          "url": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482"
+        },
+        {
+          "kind": "quote",
+          "outlet": "PTI (India Shipping News)",
+          "date": "2026-11-17",
+          "text": "It is largely a classification issue",
+          "url": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/"
+        },
+        {
+          "kind": "quote",
+          "outlet": "PTI (India Shipping News)",
+          "date": "2026-11-17",
+          "text": "we are very hopeful it will be resolved in the next few days",
+          "url": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/"
+        },
+        {
+          "kind": "filing",
+          "outlet": "DRI memo, as reported by Reuters",
+          "date": "2026-11-04",
+          "text": "substantial revenue implications",
+          "url": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/"
+        }
+      ],
+      "photos": [
+        "shipping containers at an Indian port (JNPT / Nhava Sheva, Mundra), labelled 'representative'",
+        "Scotch whisky casks or bulk tanker in a Scottish distillery warehouse",
+        "Chivas Brothers Strathisla distillery, Keith, Scotland",
+        "Blenders Pride bottle or retail liquor shop shelf in India",
+        "Indian customs house / Custom House Mumbai",
+        "Commerce Secretary Rajesh Agrawal (if a free photo exists)"
+      ],
+      "strength": 7,
+      "strengthNote": "A real reversal (a deal that was meant to halve duty ends at 162.5%, above the pre-deal 150%), named giants, a Make-in-India irony and a government-vs-government split. The viewer stake is real but indirect (no price rise reported yet), and there's no on-the-ground human, only an official, so it lands at 7, not 8+."
+    },
+    "verdict": "go",
+    "verdictNote": "The core facts are verified by Reuters, PTI and ANI: 150% sought, 80+ containers held, a 162.5% effective levy on release terms, and the Commerce Secretary promising a fix. The sheet's 'two readings of the deal' framing needs fixing: it's a classification fight inside the Indian government, and the reel should carry the DRI's line that 'no violation is established'.",
+    "model": "default",
+    "doneAt": "2026-11-23T04:56:03.613Z",
+    "basedOn": "b4fb42b51d85"
+  },
+  "draft": {
+    "title": "Imported bottle 75%, Indian-blended Scotch 162.5%: why?",
+    "hooks": [
+      "Imported Scotch bottle: 75% duty. Scotch blended in India: 162.5%. Why?",
+      "Your Blenders Pride has Scotch inside. It's taxed 162.5%. Why?",
+      "Pernod, Diageo containers stuck at ports. Your whisky's Scotch: 162.5%?",
+      "The Scotch in your Blenders Pride: 162.5% duty and tax. A bottled Scotch: 75%. Why?"
+    ],
+    "hook": 0,
+    "script": "Imported Scotch bottle: 75% duty. Scotch blended in India: 162.5%. Why? The India-UK deal, live since July, halved Scotch duty from 150%. But the industry says about 80% of UK Scotch arrives in bulk, for Indian whiskies like Blenders Pride. So why doesn't your whisky's Scotch count? Not Britain. India's Finance Ministry. Its investigators, the DRI, told customs importers were 'incorrectly' claiming the deal. Over 80 Pernod Ricard, Diageo and Bacardi containers are held. Commerce Secretary Rajesh Agrawal says India 'will honour the duty concessions.' The twist: to release them, importers must commit to 162.5% duty and tax. More than before the deal. Bulk Scotch lands at 62 to 66% alcohol and gets diluted here, so the DRI files it under 'preparations', a 150% line the deal never cut. India's bottlers' body says that could favour imported bottles over making whisky here. Watch the ruling Agrawal promised 'in the next few days'.",
+    "format": "versus",
+    "factChecks": [
+      {
+        "claim": "Imported Scotch bottle: 75% duty",
+        "status": "verified",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "rests on C3 and the dossier mechanism ('finished bottled imports keep the 75% rate')"
+      },
+      {
+        "claim": "Scotch blended in India: 162.5% (importers must commit to 162.5% duty and tax for release)",
+        "status": "verified",
+        "source": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482",
+        "note": "rests on C9 and C10; applies to bulk Scotch under the release terms, as reported"
+      },
+      {
+        "claim": "The India-UK deal, live since July, halved Scotch duty from 150%",
+        "status": "verified",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "rests on C3 (in force 15 Jul 2026)"
+      },
+      {
+        "claim": "The industry says about 80% of UK Scotch arrives in bulk, for Indian whiskies like Blenders Pride",
+        "status": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "rests on C12 and C13 (company claims, attributed with 'the industry says'). Blenders Pride's Scotch malts are Pernod's own description (timeslive source)"
+      },
+      {
+        "claim": "Not Britain. India's Finance Ministry (its investigators, the DRI)",
+        "status": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "rests on C4 and the dossier premise (DRI sits under the Finance Ministry); corrects the sheet's 'two readings of the deal' framing (C24)"
+      },
+      {
+        "claim": "DRI told customs importers were 'incorrectly' claiming the deal",
+        "status": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "rests on C4 (4 Nov memo, as reported by Reuters)"
+      },
+      {
+        "claim": "Over 80 Pernod Ricard, Diageo and Bacardi containers are held",
+        "status": "verified",
+        "source": "https://www.newkerala.com/news/a/bulk-scotch-imports-face-1625-pc-duty-tax-762.htm",
+        "note": "rests on C11 (as of 18 Nov 2026)"
+      },
+      {
+        "claim": "Commerce Secretary Rajesh Agrawal says India 'will honour the duty concessions'",
+        "status": "verified",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "rests on C7"
+      },
+      {
+        "claim": "More than before the deal (162.5% vs 150%)",
+        "status": "verified",
+        "source": "https://www.esmmagazine.com/drinks/india-to-charge-bulk-scotch-imports-162-5-duty-and-tax-amid-uk-pact-standoff-326482",
+        "note": "rests on C9 and C3"
+      },
+      {
+        "claim": "Bulk Scotch lands at 62 to 66% alcohol and gets diluted here",
+        "status": "verified",
+        "source": "https://www.newkerala.com/news/a/bulk-scotch-imports-face-1625-pc-duty-tax-762.htm",
+        "note": "rests on C15"
+      },
+      {
+        "claim": "DRI files it under 'preparations', a 150% line the deal never cut",
+        "status": "verified",
+        "source": "https://www.rte.ie/news/business/2026/1111/1598781-india-holds-pernod-diageo-scotch-shipments-in-tariff-row/",
+        "note": "rests on C5 and C14 ('compound alcoholic preparations', heading 2106, in force since 1 May 2026)"
+      },
+      {
+        "claim": "India's bottlers' body says that could favour imported bottles over making whisky here",
+        "status": "verified",
+        "source": "https://www.timeslive.co.za/news/world/2026-11-18-explainer-why-is-indias-probe-of-scotch-imports-from-britain-rattling-liquor-majors/",
+        "note": "rests on C16: CIABC's claim, attributed"
+      },
+      {
+        "claim": "The ruling Agrawal promised 'in the next few days'",
+        "status": "verified",
+        "source": "https://indiashippingnews.com/import/india-will-respect-duty-concessions-on-scotch-whisky-imports-from-uk-commerce-secretary/",
+        "note": "rests on C8, a forecast, framed as his promise and what to watch (said 13 Nov; no resolution reported as of 20 Nov)"
+      }
+    ],
+    "angle": "Open on the viewer's own bottle: the imported Scotch bottle keeps 75%, but the Scotch inside Indian-blended whisky like Blenders Pride is charged 162.5%, and the block comes from India's own Finance M",
+    "review": {
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "clarity": 6
+      },
+      "verdict": "revise",
+      "score": 6.8,
+      "words": 152,
+      "oneLine": "A stronger spine: the bottle-vs-blend contrast, Blenders Pride, and the 'Not Britain, India's own Finance Ministry' turn. Story is capped at 7: the twist repeats the hook's number, there's no picturable place in the first half (ports never named), and the ending leans on a 'next few days' promise that is already stale and has no date. Mixing 'duty' with 'duty and tax' muddies the numbers.",
+      "notes": {
+        "hook": "'Imported Scotch bottle: 75% duty. Scotch blended in India: 162.5%. Why?' is a clean contrast with a question, which puts it at 7. It's missing the viewer's own stake (your whisky) and a household name, and Blenders Pride is sitting unused two lines down. It also sets 75% 'duty' against 162.5%, which is duty plus tax, so the comparison isn't like for like.",
+        "story": "There's one clear question and a real mid-point turn ('Not Britain. India's Finance Ministry.') around 25%. But 'The twist' at about 70% only repeats 162.5%, which the viewer already heard in second one. The real surprise is 'more than the 150% before the deal'. That needs to carry the twist, with 162.5% explained as 150% plus tax. The 'why' (diluted 62–66% spirit gets filed as a preparation) is there in one line, which is good. The ending cites Agrawal's 'next few days' promise, but the brief says that promise from mid-November hasn't landed, so as written the what-to-watch is out of date and has no date. CIABC's point, that India's own rule favours foreign bottles over whisky made here, is the best consequence and should be closer to the end.",
+        "clarity": "The script says 75% duty, then 162.5% (duty and tax, unlabelled in the hook), then 150%. It never says 162.5 = 150% duty plus a consumption tax. Containers are 'held' but it never says where (Indian ports). 'India's bottlers' body' isn't how the brief names it: CIABC is a liquor-industry body. The 80% bulk figure is an industry claim and is correctly hedged with 'the industry says'. Keep that hedge."
+      },
+      "fixes": [
+        {
+          "where": "Hook (line 1)",
+          "problem": "No viewer stake and no household name in the first 2 s, and it mixes 'duty' with 'duty and tax'.",
+          "fix": "The Scotch in your Blenders Pride: 162.5% duty and tax. A bottled Scotch: 75%. Why?"
+        },
+        {
+          "where": "'The twist: to release them… More than before the deal.'",
+          "problem": "The twist repeats the hook's number instead of revealing something new, and 162.5% is never explained.",
+          "fix": "The twist: to release them, importers must commit to 150% duty plus tax, 162.5% in all. That's more than Scotch paid before the deal."
+        },
+        {
+          "where": "'Over 80 Pernod Ricard, Diageo and Bacardi containers are held.'",
+          "problem": "No place the viewer can picture in the first half, which caps story at 7.",
+          "fix": "Over 80 containers of Pernod Ricard, Diageo and Bacardi Scotch are stuck at Indian ports."
+        },
+        {
+          "where": "Last two lines (CIABC + 'Watch the ruling…')",
+          "problem": "The 'next few days' promise is already stale per the brief, the ending has no date, and 'bottlers' body' is the wrong label.",
+          "fix": "India's liquor makers' body, CIABC, warns it could favour imported bottles over whisky made here. Agrawal promised a fix 'in the next few days' in mid-November. As of 20 November, the containers are still waiting."
+        },
+        {
+          "where": "'But the industry says about 80%… like Blenders Pride. So why doesn't your whisky's Scotch count?'",
+          "problem": "Once the hook names Blenders Pride, this repeats it, and the question line adds words without moving the story.",
+          "fix": "But the industry says about 80% of UK Scotch arrives in bulk, to be blended into Indian whiskies. Who's blocking it? Not Britain. India's own Finance Ministry."
+        }
+      ],
+      "rounds": [
+        {
+          "at": "2026-11-23T04:58:21.910Z",
+          "kind": "drafts",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 6,
+              "clarity": 6
+            },
+            {
+              "hook": 7,
+              "story": 7,
+              "clarity": 6
+            }
+          ],
+          "picked": 2
+        },
+        {
+          "at": "2026-11-23T05:00:19.753Z",
+          "kind": "rewrite 1",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 6,
+              "clarity": 6
+            }
+          ],
+          "kept": false
+        }
+      ],
+      "alternative": {
+        "angle": "Follow the money: a deal that halved Scotch duty ends up charging bulk Scotch more than before it, because India's own Finance Ministry investigators reclassified it",
+        "title": "Trade deal halved Scotch duty. Customs now wants 162.5%",
+        "scores": {
+          "hook": 7,
+          "story": 6,
+          "clarity": 6
+        }
+      }
+    },
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-23T04:56:07.744Z",
+    "writtenAt": "2026-11-23T05:00:19.753Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-23T05:00:20.168Z",
+    "scriptHash": "c0b47cd54cee",
+    "researchVersion": 1
+  },
+  "jobId": "j20261123-103020"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261113-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-13",
+    "story": "Reliance proposes ₹43,000 crore underground coal-to-gas project—why turn coal into gas instead of burning it?",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Strategic Bet / Energy",
+    "hook": "Reliance ₹43,000 crore ka plan bana raha hai coal ko mine karke jalane ke liye nahi—zameen ke andar hi gas mein convert karne ke liye. Aisa kyun?",
+    "mystery": "Why invest billions to turn underground coal into gas while India is expanding cleaner energy?",
+    "viral": "Counterintuitive technology + enormous capex + imports-versus-environment tension",
+    "why": "Could affect imported gas and chemicals, fertiliser costs, industrial jobs and environmental trade-offs.",
+    "angle": "Coal gasification may substitute some imports but requires proven geology, commercial economics and environmental safeguards; phase two is conditional.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Coal seam underground → gas pipeline → fertiliser plant → ₹3,000 crore pilot versus ₹40,000 crore conditional phase",
+    "source1": "https://www.reuters.com/business/energy/indias-reliance-plans-46-billion-coal-gasification-project-andhra-pradesh-state-2026-11-12/",
+    "source2": "https://www.coal.nic.in/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2ee4058ad6c8",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.283Z",
+  "sheet": {
+    "id": "IB-20261113-01",
+    "row": 182,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 27 words"
+    ]
+  }
+}

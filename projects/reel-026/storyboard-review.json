@@ -1,0 +1,46 @@
+{
+  "at": "2026-11-22T20:05:15.434Z",
+  "bundle": "bundle-75c6bf2bb833",
+  "overall": 6.6,
+  "verdict": "fix",
+  "scores": {
+    "hook": 7,
+    "story": 7,
+    "visuals": 6,
+    "pacing": 6,
+    "clarity": 7,
+    "polish": 6
+  },
+  "notes": {
+    "hook": "₹90 Cr, ₹92 Cr and the logo are on screen at 0.1 s. The question only arrives around 1.5–4 s, there's no Indian viewer stake, and the planned store photo is missing.",
+    "story": "Good spine: Andheri East place, Future Group twist with its why, kirana stake, Lawson 2027 to watch. The 'who beat it' question gets an economics answer, not a rival.",
+    "visuals": "Real photos and the proof quote are strong. Host-split scenes (0:07, 0:37, 0:52) leave the top band mostly empty with small chips. The S04 grid works.",
+    "pacing": "0:00–0:06 holds one hero with only a stamp added. 0:31–0:36 holds a static '0'. List rows at 0:37–0:45 build slowly over a half-empty band.",
+    "clarity": "The numbers are clear and sourced. '63 stores' is spoken but never shown. 'Analysts: the shop, not the partner' is vague until S08 explains it.",
+    "polish": "At 0:13 the faded Andheri East card overlaps the cards around it. Sub-labels at 0:46–0:49 (Blinkit row) and the top photo credits are tiny."
+  },
+  "fixes": [
+    {
+      "where": "S01 / 0:00–0:04",
+      "problem": "The question and the Indian viewer's stake aren't on screen at frame 0. The picture is the same paper hero for 4 s, and the planned real store photo is missing.",
+      "fix": "Show 'Who beat 7-Eleven?' as a red bar from frame 0. Add the real 7-Eleven store photo (PhotoStage) behind the number, or cut to it at 2 s. Move 'EVERY STORE SHUT' in by 1 s."
+    },
+    {
+      "where": "S02 / 0:07–0:12",
+      "problem": "The top band is two small chips over a large empty space. The '₹1 sold / nearly ₹1 lost' bars are thin and arrive late.",
+      "fix": "Use a full-band VersusSplit with large Reliance and 7-Eleven logos, then a big ₹1 → ₹0.98-lost bar filling the band. Show it at the word 'rupee', not after."
+    },
+    {
+      "where": "S07 / 0:31–0:36",
+      "problem": "A static '0' with lots of blank space holds for about 6 s, and there's no proof for the Future Group deal.",
+      "fix": "Split it: 0 stores for 2.5 s, then a HeadlineZoom on the Business Today / BSE filing headline (Oct 2021), with 'not the partner, the shop' as the punch at the end."
+    },
+    {
+      "where": "S08 0:37 / S10 0:52",
+      "problem": "Rows build one at a time over the host split, so the top band sits mostly empty for 2–3 s, and the Lawson photo is a small strip.",
+      "fix": "Show the first row at full size immediately, with ₹ icons and bigger type. In S10, make the Lawson store photo fill the band as a PhotoStage with the '2027 · Mumbai' stamp beside it."
+    }
+  ],
+  "oneLine": "Strong story with real proof, but the hook lacks the question and the viewer's stake at 0 s, and the host-split graphics leave too much empty band. Predicted around 6.5, fix first.",
+  "costUsd": 0.2677772
+}

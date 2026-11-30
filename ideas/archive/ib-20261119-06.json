@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261119-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "Gillette India plans ₹160 crore manufacturing relocation for about ₹20 crore annual savings",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 91,
+    "type": "explainer",
+    "category": "Business Model / Manufacturing",
+    "hook": "Gillette India ₹160 crore kharch karke factory operations shift karega, taaki ₹20 crore saal ka save ho. Kya maths sensible hai?",
+    "mystery": "Why spend ₹160 crore relocating razor production to save ₹20 crore a year?",
+    "viral": "Familiar product + counterintuitive cost arithmetic + operational trade-offs",
+    "why": "Reveals the long payback and hidden operational decisions behind everyday consumer goods.",
+    "angle": "Simple ₹160/₹20 implies eight-year payback, but capex vs expenses, tax, timing, and other strategic benefits complicate the real calculation.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Razor → Baddi-to-Bhiwadi map → ₹100cr expense + ₹60cr capex → ₹20cr/year savings",
+    "source1": "https://www.capitalmarket.com/markets/news/corporate-news/gillette-india-board-approves-consolidation-of-its-manufacturing-operations/1751000",
+    "source2": "https://trendlyne.com/latest-news/BSE-Announcements/456/GILLETTE/gillette-india-ltd/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d9cac3371803",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.319Z",
+  "sheet": {
+    "id": "IB-20261119-06",
+    "row": 219,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 21 words"
+    ]
+  }
+}

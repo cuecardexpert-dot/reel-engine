@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261027-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-27",
+    "story": "FOLLOW-UP: Jakson Solar is putting up to ₹5,000 crore into the cell-and-wafer layers India still imports",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "story",
+    "category": "Strategic Bet / Solar Manufacturing",
+    "hook": "Nine days ago mystery tha: India modules massive scale par banata hai but cells heavily import karta hai. Ab Jakson Solar up to ₹5,000 crore invest karke 3 GW cells aur 3 GW ingot-wafer capacity build karna chahta hai. Import dependency solve karne ka next layer exactly yahi hai.",
+    "mystery": "India can assemble solar modules at huge scale but still imports much of the technology inside them—so what does it take to move one layer deeper into cells, ingots and wafers?",
+    "viral": "₹5,000cr + solar + China/import dependence + follow-up solution + peel-the-panel visual",
+    "why": "Jakson Solar plans to invest up to ₹50 billion to build 3 GW annual solar-cell capacity and 3 GW ingot-wafer capacity, moving upstream from module manufacturing.",
+    "angle": "Manufacturing sovereignty requires backward integration. Module assembly can scale first, but cells, wafers and upstream materials determine how much value and supply-chain control actually stays in India.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Solar module → peel to cell → wafer → ingot → import arrows → ₹5,000cr Jakson factories → 3GW + 3GW",
+    "source1": "",
+    "source2": "",
+    "caveats": "FOLLOW-UP to Oct 18 solar module/cell import-gap story. Material new development is a concrete upstream investment response. Planned capacity is not yet operating.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "03ee2d0804b0",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.183Z",
+  "sheet": {
+    "id": "IB-20261027-06",
+    "row": 111,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 49 words"
+    ]
+  }
+}

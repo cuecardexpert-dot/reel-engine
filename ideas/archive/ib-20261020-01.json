@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261020-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-20",
+    "story": "India's smartphone shipments fell 26% to a decade low—even as the festive season began",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 99,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Electronics",
+    "hook": "Festive sale chal rahi hai, discounts chal rahe hain—phir bhi India ke smartphone shipments 26% girkar decade low par aa gaye. Kya phone suddenly too expensive ho gaya?",
+    "mystery": "Why did India's smartphone market hit a decade-low quarter during the season that normally makes Indians buy more phones?",
+    "viral": "Smartphone universality + festive-season contradiction + 26% crash + decade-low shock + replacement-cycle behaviour",
+    "why": "Omdia says Q3 2026 India smartphone shipments fell 26% YoY to 35.8 million units, the lowest quarterly level in a decade, as elevated prices and cautious consumers weakened replacement demand despite festive-season activity.",
+    "angle": "The smartphone upgrade cycle may be structurally lengthening: when prices rise faster than perceived improvements, consumers can keep capable phones longer, weakening the old annual/biannual replacement engine.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Festive sale banner → smartphone price tags ↑ → shipments -26% → decade-low chart → old phone still working → upgrade postponed",
+    "source1": "",
+    "source2": "",
+    "caveats": "Market shipment data is not the same as end-consumer sell-through. Distinct from Oct 17 Apple iPhone 17 pricing fingerprint: this is the whole Indian smartphone market and replacement cycle.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c5a53279e31e",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.121Z",
+  "sheet": {
+    "id": "IB-20261020-01",
+    "row": 65,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

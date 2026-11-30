@@ -1,0 +1,67 @@
+{
+  "_comment": "Hinglish. `line` = caption (Roman Hinglish, *x* = emphasis). `say` = Devanagari for the Hindi voice. Regenerate: node scripts/voiceover.mjs reel-005",
+  "voice": "hm_omega",
+  "speed": 1.25,
+  "lines": {
+    "S01": {
+      "line": "Economy *7%* grow kar sakti hai… par mehngai *6.09%* pe!",
+      "say": "इकोनॉमी सात परसेंट ग्रो कर सकती है... पर महंगाई छह पॉइंट ज़ीरो नाइन परसेंट पे!"
+    },
+    "S02": {
+      "line": "Economy grow kar rahi hai, toh *groceries aur EMI* ka pressure kyun?",
+      "say": "इकोनॉमी ग्रो कर रही है, तो ग्रोसरीज़ और ई एम आई का प्रेशर क्यों?"
+    },
+    "S03": {
+      "line": "October mein mehngai *6.09%*. Do saal mein pehli baar, *RBI ki limit* ke paar.",
+      "say": "अक्टूबर में महंगाई छह पॉइंट ज़ीरो नाइन परसेंट. दो साल में पहली बार, आर बी आई की लिमिट के पार!"
+    },
+    "S04": {
+      "line": "RBI ka target *4%* hai, aur safe band 2 se 6%. Ab mehngai *band ke bahar* hai.",
+      "say": "आर बी आई का टारगेट चार परसेंट है, और सेफ़ बैंड दो से छह परसेंट. अब महंगाई... बैंड के बाहर है!"
+    },
+    "S05": {
+      "line": "Sabse bada kaaran? *Khana*. Food inflation *8.94%*.",
+      "say": "सबसे बड़ा कारण? खाना! फ़ूड इन्फ़्लेशन आठ पॉइंट नौ चार परसेंट."
+    },
+    "S06": {
+      "line": "Aur pyaaz? Ek saal mein *116% mehenga*!",
+      "say": "और प्याज़? एक साल में एक सौ सोलह परसेंट महंगा!"
+    },
+    "S07": {
+      "line": "Ab doosri taraf dekho.",
+      "say": "अब दूसरी तरफ़ देखो."
+    },
+    "S08": {
+      "line": "*Moody's* ne India ka FY27 growth forecast *7%* kar diya.",
+      "say": "मूडीज़ ने इंडिया का एफ़ वाई सत्ताईस ग्रोथ फ़ोरकास्ट सात परसेंट कर दिया."
+    },
+    "S09": {
+      "line": "Toh dono baatein *sach* kaise?",
+      "say": "तो दोनों बातें... सच कैसे?"
+    },
+    "S10": {
+      "line": "Kyunki GDP *production* naapta hai… aapki *jeb* nahi.",
+      "say": "क्योंकि जी डी पी प्रोडक्शन नापता है... आपकी जेब नहीं!"
+    },
+    "S11": {
+      "line": "Maan lo salary *5%* badhi, aur prices *6%*. Toh asal mein aap *peeche* ja rahe ho.",
+      "say": "मान लो सैलरी पाँच परसेंट बढ़ी, और प्राइसेज़ छह परसेंट. तो असल में... आप पीछे जा रहे हो!"
+    },
+    "S12": {
+      "line": "Aur gaon mein mehngai *6.63%*, shehar mein *5.41%*.",
+      "say": "और गाँव में महंगाई छह पॉइंट छह तीन परसेंट, शहर में पाँच पॉइंट चार एक."
+    },
+    "S13": {
+      "line": "Mehngai band ke bahar rahi, toh RBI *rates badha sakta hai*. Matlab loans mehenge, aur *EMI upar*.",
+      "say": "महंगाई बैंड के बाहर रही, तो आर बी आई रेट्स बढ़ा सकता है. मतलब लोन्स महंगे, और ई एम आई ऊपर!"
+    },
+    "S14": {
+      "line": "Growth ka fayda tabhi, jab *income prices se tez* badhe.",
+      "say": "ग्रोथ का फ़ायदा तभी, जब इनकम प्राइसेज़ से तेज़ बढ़े!"
+    },
+    "S15": {
+      "line": "Aapko mehngai kahan sabse zyada lag rahi hai? Comment karo, aur *follow* karo.",
+      "say": "आपको महंगाई कहाँ सबसे ज़्यादा लग रही है? कमेंट करो, और फ़ॉलो करो!"
+    }
+  }
+}

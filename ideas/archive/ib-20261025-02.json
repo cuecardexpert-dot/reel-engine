@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261025-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-25",
+    "story": "RBI's rulebook is pushing Tata Sons toward a stock-market listing even though its controlling trusts want to preserve private stewardship",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "versus",
+    "category": "Business Mystery / Regulation & Ownership",
+    "hook": "TCS, Tata Motors, Tata Steel listed hain—but Tata Group ka holding company Tata Sons private hai. Ab RBI Governor ka message clear hai: upper-layer NBFC ho aur public funds access karte ho, toh listing required hai. RBI Tata Sons ko public kyun dekhna chahta hai?",
+    "mystery": "Why can India's central bank effectively force the private holding company atop the Tata Group to list on the stock market?",
+    "viral": "Tata familiarity + ownership mystery + RBI vs private stewardship + systemic-risk reveal + potential giant IPO",
+    "why": "RBI Governor Sanjay Malhotra said upper-layer NBFCs are required to list and explained that large CICs can sit atop group companies and access public funds directly or indirectly. RBI had rejected Tata Sons' deregistration request.",
+    "angle": "The conflict is not simply IPO vs no IPO: it pits systemic-risk transparency and public-market disclosure against a century-old stewardship model in which Tata Trusts controls the holding company.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Tata group tree → private Tata Sons at top → bank/bond funding arrows → RBI 'upper layer' → stock-exchange bell → Tata Trusts question",
+    "source1": "",
+    "source2": "",
+    "caveats": "Governor described the general regulatory rule and did not announce an IPO date. Avoid saying a Tata Sons IPO is formally launched.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "b5b413962a33",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.161Z",
+  "sheet": {
+    "id": "IB-20261025-02",
+    "row": 96,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 45 words"
+    ]
+  }
+}

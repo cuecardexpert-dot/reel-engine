@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261116-06",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "FirstCry cuts quarterly loss 75% as revenue rises 14%, but its diaper-led customer acquisition faces quick-commerce pressure",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 90,
+    "type": "story",
+    "category": "Business Model / Consumer Retail",
+    "hook": "FirstCry ka quarterly loss 75% kam aur sales 14% up. But diapers jaisi repeat-purchase category par quick-commerce pressure hai. Profitability ka asli test kya hai?",
+    "mystery": "Can a baby-products retailer improve profitability while defending low-margin diapers from quick-commerce rivals?",
+    "viral": "Familiar parent shopping + turnaround figures + hidden customer-acquisition economics",
+    "why": "Parents regularly buy diapers and baby essentials, making customer frequency and delivery economics crucial.",
+    "angle": "Diapers bring repeat customers but can be margin pressured; rising sales and lower loss do not by themselves prove durable unit economics.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Diaper order → repeat customer funnel → quick-commerce 10-minute delivery → margin and loss charts",
+    "source1": "https://inc42.com/buzz/firstcry-q2-net-loss-narrows-75-yoy-to-%E2%82%B912-6-cr-revenue-up-14/",
+    "source2": "https://inc42.com/features/firstcrys-core-revenue-engine-is-fighting-too-many-battles/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "06a818a27b8a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.303Z",
+  "sheet": {
+    "id": "IB-20261116-06",
+    "row": 201,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 25 words"
+    ]
+  }
+}

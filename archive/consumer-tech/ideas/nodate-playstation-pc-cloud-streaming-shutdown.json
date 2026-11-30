@@ -1,0 +1,49 @@
+{
+  "id": "nodate-playstation-pc-cloud-streaming-shutdown",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "PlayStation PC cloud streaming shutdown",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Gaming / Subscriptions",
+    "hook": "Paid feature hata diya… kyunki use 0.4% se bhi kam log kar rahe the?",
+    "mystery": "Why remove a paid gaming feature if very few people use it?",
+    "viral": "Gaming + subscription + surprise",
+    "why": "Paid features can disappear",
+    "angle": "Digital access is conditional",
+    "numbers": "",
+    "companies": "",
+    "visual": "Cloud stream → shutdown",
+    "source1": "PlayStation",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "842c0568670d",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

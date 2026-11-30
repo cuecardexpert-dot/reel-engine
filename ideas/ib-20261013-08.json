@@ -1,0 +1,61 @@
+{
+  "id": "ib-20261013-08",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "Coca-Cola vs Pepsi: Thums Up and the battle for bottlers",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 78,
+    "type": "versus",
+    "category": "Business Wars / FMCG",
+    "hook": "Thums Up ek powerful Indian brand tha. Phir uske founder ne use Coca-Cola ko kyun bech diya?",
+    "mystery": "Why did Thums Up's founder sell a strong brand when bottlers began switching loyalties?",
+    "viral": "Recognisable drinks, ownership surprise, hidden dependency, distribution payoff; editorial potential.",
+    "why": "A strong brand still depends on partners to manufacture and deliver it.",
+    "angle": "Control of bottling relationships can decide whether customer demand turns into sales.",
+    "numbers": "",
+    "companies": "",
+    "visual": "62 plants → four owned; bottlers switching; 1993 sale; Thums Up joins Coke portfolio.",
+    "source1": "https://indiankanoon.org/doc/104935066/",
+    "source2": "https://www.outlookbusiness.com/specials/super-seven/thums-up-forever-1116",
+    "caveats": "Founder recollections are central evidence; the script must separate retrospective account from independently verified fact.; Evergreen historical case; avoid implying all franchise plants were acquired. CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "HISTORICAL"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2d41d0d15db2",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.945Z",
+  "sheet": {
+    "id": "IB-20261013-08",
+    "row": 5
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

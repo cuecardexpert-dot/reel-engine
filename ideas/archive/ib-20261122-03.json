@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261122-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "Comet sneaker revenue reaches ₹74 crore in FY26 as losses double to ₹9 crore",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "story",
+    "category": "Business Mystery / D2C Footwear",
+    "hook": "Comet ke sneakers ki sales ₹74 crore hui, phir ₹9 crore loss kyun hua?",
+    "mystery": "Why does a fast-growing sneaker brand lose more money as sales multiply?",
+    "viral": "Youth brand growth versus losses",
+    "why": "Indian sneaker buyers are funding new homegrown brands competing for attention against global labels.",
+    "angle": "Brand-building and customer acquisition can consume growth even when product demand accelerates.",
+    "numbers": "₹74 crore operating revenue (FY26); ₹29 crore operating revenue (FY25); ₹9 crore loss before tax (FY26); ₹21.5 crore advertising (FY26)",
+    "companies": "Comet",
+    "visual": "Sneaker sales growth chart turns into marketing-spend and loss waterfall",
+    "source1": "https://entrackr.com/fintrackr/sneaker-brand-comet-clocks-26x-revenue-growth-to-rs-74-cr-in-fy26-12816546",
+    "source2": "",
+    "caveats": "Loss is before tax, not necessarily net loss; FY26 RoC statements reported by Entrackr.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T04:35:06.031Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-03",
+    "row": 239,
+    "missing": true
+  },
+  "hash": "62ab6a204666",
+  "importedAt": "2026-11-22T04:35:06.031Z",
+  "updatedAt": "2026-11-22T11:43:20.352Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

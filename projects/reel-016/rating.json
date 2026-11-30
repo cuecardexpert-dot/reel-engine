@@ -1,0 +1,51 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-20T15:31:30.809Z",
+      "file": "projects/reel-016/renders/v1-paper.mp4",
+      "overall": 5,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 3,
+        "story": 7,
+        "visuals": 5,
+        "pacing": 5,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "0.1–2 s is a blank paper page with only a tiny source line. The 1.8 bn number only lands around 3–4 s. Nobody stops for an empty frame.",
+        "story": "Strong question (wasted solar but more coal?) with a clear answer (the clock) and a real twist (clean energy ≠ power on demand). Ends on what to watch. The viewer stake is thin.",
+        "visuals": "The 1.8 bn, the CEA quote and the day-curve mechanism carry real information. But the stamps at 0:10, 0:28 and 0:52 sit on empty pages, and one curve chart runs about 18 s.",
+        "pacing": "The opening is dead for about 3 s. From 0:31 to 0:49 it is the same curve chart with small overlays. Several stamp scenes are filler beats. No A-roll or punch-ins to break the rhythm.",
+        "clarity": "Easy to follow and sources are shown. But 95 GW counts up to 97 GW (0:19 vs 0:22), so it reads as two numbers. Source lines are too tiny to read.",
+        "polish": "Captions are clean and inside safe zones. Grey 'emphasis' words (0:10 'more coal', 0:40 '9.1 GWh', 0:61 'wires') look dimmed, not highlighted. Lots of empty upper frame."
+      },
+      "best": [
+        "The S05–S08 day-curve mechanism (midday solar cut, evening shortfall) makes 'why coal' visible in one chart.",
+        "S10's 'Clean energy ≠ Clean power on demand' is a sharp, shareable twist line."
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:03",
+          "problem": "Frame 1 is an empty page. The hook number and the question appear late, and the voice opens with setup ('In July and August').",
+          "fix": "Show '1.8 bn units WASTED' plus the coal question on frame 1, already moving. Rewrite the voice to lead with the shock: 'India threw away 1.8 billion units of solar — and wants MORE coal?'"
+        },
+        {
+          "where": "S02 0:10, S04 0:28, S09 0:52",
+          "problem": "Stamp-only scenes ('SOLAR WASTED', 'ESTIMATE', 'ON COMMAND') on empty pages are punch filler. They add no information.",
+          "fix": "Replace them with real content. For S02, use a headline card of the CEA coal story. For S04 'ESTIMATE', overlay it on the quote card. For S09, use a coal-share bar ('~2/3 of Jul–Sep power') filling the frame."
+        },
+        {
+          "where": "S05–S08 / 0:31–0:49",
+          "problem": "About 18 s on the same curve chart with minor overlays. It feels static, and the 95→97 GW count-up at 0:19 also confuses.",
+          "fix": "Split it into two different devices: punch in on the midday cut, then a dark 'after sunset' version with the shortfall number big. Show 97 GW from frame 1, with no count-up."
+        }
+      ],
+      "oneLine": "Smart story with a great twist line, buried under a blank opening and too many empty stamp slides. Fix the first 3 seconds before anything else.",
+      "costUsd": 0.22865280000000002,
+      "frames": "projects/reel-016/review/v1/frames.jpg"
+    }
+  ]
+}

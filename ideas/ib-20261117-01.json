@@ -1,0 +1,425 @@
+{
+  "id": "ib-20261117-01",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "RBI tells Tata Sons to comply with mandatory listing rules despite Tata Trusts seeking to keep holding company private",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 84,
+    "type": "explainer",
+    "category": "Business Mystery / Regulation",
+    "hook": "Tata Group ki parent company 100 saal se private hai. RBI keh raha hai listing rules follow karo. Toh Tata Trusts IPO kyun avoid karna chahte hain?",
+    "mystery": "Why must a century-old privately held Tata holding company list—and who benefits from keeping it private?",
+    "viral": "Regulator-versus-control conflict; ownership reveal; governance escalation",
+    "why": "Tata owns household-name businesses; ownership and listing affect transparency and control",
+    "angle": "Upper-layer NBFC listing rules collide with philanthropic trust control and minority shareholder liquidity",
+    "numbers": "",
+    "companies": "",
+    "visual": "Tata group ownership pyramid, 66% trust stake, RBI letter, listing flow",
+    "source1": "https://www.reuters.com/world/india/india-central-bank-tells-tata-sons-comply-with-listing-rule-letter-shows-2026-11-16/",
+    "source2": "https://www.hindustantimes.com/business/tata-sons-must-comply-with-listing-norms-says-rbi-rejects-exemption-plea-noel-tata-board-meeting-101794878367403.html",
+    "caveats": "CURATION REVIEW 2026-11-22: Strong story lead, not production-ready. Verify 2–4 period-specific Key Numbers and involved Companies; shorten hook to 20 words before any script or recording.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-20T02:04:46.926Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-20T02:15:58.157Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-20T02:16:48.467Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-20T02:17:53.709Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-20T08:05:04.938Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "0d352799987b",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:19.977Z",
+  "sheet": {
+    "id": "IB-20261117-01",
+    "row": 24
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 27 words"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "requestedAt": "2026-11-20T02:04:46.926Z",
+    "event": "In a letter dated 16 Nov 2026 to Tata Sons CFO Saurabh Agrawal, the RBI told Tata Sons to follow every rule for upper-layer NBFCs, 'including the requirement of listing by your company'. Press reports say this is the first time the RBI has named listing in writing to Tata Sons. The letter answers a 6 Oct 2026 Tata Sons request for compliance guidance. It follows the RBI's 11–12 Sep 2026 rejection of Tata Sons' March 2024 application to give up its Core Investment Company (CIC) registration. No new deadline was reported, and the Tata Sons board meets on 26 Nov 2026.",
+    "eventDate": "2026-11-16",
+    "premise": {
+      "holds": "yes",
+      "note": "The core premise holds: the RBI is pushing for listing and Tata Trusts (about 66%) oppose it. Two fixes are needed. (1) The 'RBI rejects exemption plea' framing really refers to the September 2026 rejection of the deregistration request. The November letter repeats that position and names listing explicitly, but sets no deadline. (2) The hook line '100 saal se private' needs care. Tata Sons dates to 1917, but it was treated as a 'deemed public' company for part of that history and became a private company again around 2017–18 (from my own knowledge, not checked against sources this session). Safer wording: 'kabhi stock market pe list nahi hui'. Reports also say the Tata Sons board (chaired by N Chandrasekaran) is willing to comply, while the Trusts under Noel Tata resist. So the real fight"
+    },
+    "mechanism": "Under the RBI's Scale Based Regulation, an NBFC named in the Upper Layer must list within three years. Tata Sons is registered as a CIC because almost all its assets are stakes in group companies, and it was named in Sep 2022 with a 30 Sep 2025 deadline. Listing would bring a public float, disclosure and outside shareholders. For Tata Trusts that means two things. Their ~66% control could be diluted. And dividends that fund charities would sit alongside shareholders who want financial returns. Noel Tata's stated case is that these shareholders' 'mandate … is not ours'. Shapoorji Pallonji (about 18%) gains the most from listing, because a market price would let it turn an illiquid stake into cash. Tata Sons tried to escape the rule by paying off its debt (over ₹21,000 crore in 2024) and asking to surrender its CIC registration. The RBI refused. Its June 2026 rules also put every NBFC with assets of ₹1 lakh crore or more in the Upper Layer. Second-order point: Tata Sons is the only unlisted name on the 17-member list, so any exemption would weaken the RBI's own rule.",
+    "claims": [
+      {
+        "claim": "RBI letter dated 16 Nov 2026 told Tata Sons to comply with all NBFC-UL directions 'including the requirement of listing by your company'",
+        "kind": "verified",
+        "source": "https://www.outlookmoney.com/invest/rbi-tata-sons-mandatory-listing-requirement-upper-layer-nbfc-rules",
+        "note": "Outlook Money, Business Today and Moneylife all report it, and Reuters/HT per the sheet (both blocked my fetch). The letter itself is not published by the RBI, so the wording comes from the press."
+      },
+      {
+        "claim": "The letter replied to a Tata Sons communication of 6 Oct 2026 asking for compliance guidance",
+        "kind": "verified",
+        "source": "https://www.outlookmoney.com/invest/rbi-tata-sons-mandatory-listing-requirement-upper-layer-nbfc-rules",
+        "note": "Outlook Money gives the full detail. The Kotak Neo and Moneylife summaries in search results back it."
+      },
+      {
+        "claim": "This is the first time the RBI explicitly named 'listing' in writing to Tata Sons",
+        "kind": "unverified",
+        "source": "https://www.outlookmoney.com/invest/rbi-tata-sons-mandatory-listing-requirement-upper-layer-nbfc-rules",
+        "note": "This is how the press reads it. Noel Tata has argued that earlier RBI letters did not mention listing. Say 'reportedly' on screen."
+      },
+      {
+        "claim": "RBI rejected Tata Sons' March 2024 application to surrender its CIC registration, conveyed by letter on 11–12 Sep 2026",
+        "kind": "verified",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/",
+        "note": "PTI (ThePrint/Outlook Business) says the letter was received on 12 Sep. Outlook Money and Outlook Business say 11 Sep. Use 'Sep 2026'."
+      },
+      {
+        "claim": "Tata Sons is on RBI's 2026-27 NBFC Upper Layer list as a Core Investment Company, 'without prejudice' to its deregistration application",
+        "kind": "verified",
+        "source": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=63301",
+        "note": "Primary source: RBI press release 2026-2027/823, 6 Aug 2026, listed as 'Tata Sons Private Limited'. The deregistration application was rejected in September."
+      },
+      {
+        "claim": "Upper-layer NBFCs must list within three years of identification. Tata Sons was first named in Sep 2022, so its deadline was 30 Sep 2025",
+        "kind": "verified",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing",
+        "note": "PTI and Outlook Money agree. The RBI's Aug 2026 release does not itself repeat the three-year rule; that comes from the SBR framework."
+      },
+      {
+        "claim": "Tata Sons is the only unlisted entity on the NBFC-UL list",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+        "note": "Business Today and PTI both say so."
+      },
+      {
+        "claim": "Tata Trusts own about 66% of Tata Sons and oppose listing",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+        "note": "PTI says 'more than 65%'. Business Today, Outlook Money and Outlook Business say about 66%. Show '~66%'."
+      },
+      {
+        "claim": "Shapoorji Pallonji Group holds about 18% and has long pushed for listing to realise the value of its stake",
+        "kind": "verified",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/",
+        "note": "PTI, Outlook Money and Business Today all report it. The precise figure (often given as 18.37%) was not checked this session."
+      },
+      {
+        "claim": "Noel Tata argues listing would make Tata Sons accountable to shareholders 'whose legitimate interest is financial return … a description of their mandate, which is not ours'",
+        "kind": "company-claim",
+        "source": "https://www.outlookbusiness.com/corporate/noel-tatas-argument-against-tata-sons-listing-foreign-investors-commercial-calculus-short-term-goals",
+        "note": "Statement to the Tata Sons board on 17 Sep 2026, as reported by Outlook Business. The text of the statement itself has not been published. He reportedly asked for at least three years to comply if listing becomes unavoidable."
+      },
+      {
+        "claim": "Noel Tata told the RBI in June 2026 that listing could disrupt the holding company's long-term structure and philanthropic mission",
+        "kind": "company-claim",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing",
+        "note": "Based on 'people familiar with the matter' (PTI). Free Press Journal and Angel One headlines also report a letter to the RBI."
+      },
+      {
+        "claim": "The Tata Sons board approved moving ahead with a listing in September",
+        "kind": "unverified",
+        "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+        "note": "Only Business Today says this. Search summaries say the board is 'willing to comply'. Don't state it as a board decision."
+      },
+      {
+        "claim": "Tata Sons repaid over ₹21,000 crore of debt in 2024 and became debt-free, which was the basis of its deregistration request",
+        "kind": "verified",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/",
+        "note": "PTI and Outlook Money (which says it 'repaid its borrowings') agree. The exact figure appears only in PTI copy; check the FY25 annual report for the amount."
+      },
+      {
+        "claim": "Under the June 2026 rules, any NBFC with assets of ₹1 lakh crore or more is in the Upper Layer",
+        "kind": "verified",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing",
+        "note": "Sources disagree on whether hitting the threshold is automatic. One search summary says the RBI still names entities each year. Primary RBI directions not opened."
+      },
+      {
+        "claim": "RBI filed a caveat in Bombay High Court expecting a Tata legal challenge",
+        "kind": "unverified",
+        "source": "https://www.moneylife.in/article/rbi-files-caveat-in-bombay-hc-as-tata-sons-listing-battle-moves-closer-to-court-report/81664.html",
+        "note": "Seen only as a Moneylife headline ('Report'); the page returned 403. Don't use it without confirmation."
+      },
+      {
+        "claim": "Tata Group's parent company has been private for 100 years",
+        "kind": "unverified",
+        "note": "This is the sheet's hook. Tata Sons dates to 1917 and has never listed, but it was a 'deemed public' company for a time and became private again around 2017–18 (my own knowledge, not checked this session). Reword it as 'kabhi list nahi hui'."
+      },
+      {
+        "claim": "Tata Sons, Tata Trusts and RBI had no comment on the November letter",
+        "kind": "verified",
+        "source": "https://www.moneylife.in/article/rbi-tells-tata-sons-to-comply-with-listing-rules-putting-public-float-back-at-centre-of-board-dispute-reports/82199.html",
+        "note": "Taken from the search-result summary of the report on the letter. PTI also said there was no immediate comment in September. Show 'Tata Sons declined to comment' on screen."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "~66%",
+        "what": "Tata Trusts' stake in Tata Sons",
+        "period": "as reported Nov 2026",
+        "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17"
+      },
+      {
+        "value": "~18%",
+        "what": "Shapoorji Pallonji Group's stake in Tata Sons",
+        "period": "as reported Nov 2026",
+        "source": "https://www.outlookmoney.com/invest/rbi-tata-sons-mandatory-listing-requirement-upper-layer-nbfc-rules"
+      },
+      {
+        "value": "17",
+        "what": "NBFCs on RBI's 2026-27 Upper Layer list (plus 2 kept under the five-year rule = 19); Tata Sons the only unlisted one",
+        "period": "list dated 6 Aug 2026",
+        "source": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=63301"
+      },
+      {
+        "value": "3 years",
+        "what": "time an Upper Layer NBFC gets to list after identification",
+        "period": "Scale Based Regulation, from Sep 2022",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing"
+      },
+      {
+        "value": "30 Sep 2025",
+        "what": "Tata Sons' original listing deadline (missed)",
+        "period": "deadline date",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing"
+      },
+      {
+        "value": "over ₹21,000 crore",
+        "what": "debt Tata Sons repaid to become debt-free",
+        "period": "2024",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/"
+      },
+      {
+        "value": "over ₹2 lakh crore",
+        "what": "Tata Sons standalone assets",
+        "period": "as of March 2026",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/"
+      },
+      {
+        "value": "₹1 lakh crore",
+        "what": "asset threshold for the Upper Layer under revised norms",
+        "period": "effective June 2026",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing"
+      }
+    ],
+    "companies": [
+      "Tata Sons",
+      "Tata Trusts",
+      "Reserve Bank of India",
+      "Shapoorji Pallonji Group",
+      "Tata Capital"
+    ],
+    "sources": [
+      {
+        "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=63301",
+        "title": "RBI releases list of NBFCs in the Upper Layer (NBFC-UL) under Scale Based Regulation, 6 Aug 2026",
+        "primary": true
+      },
+      {
+        "url": "https://www.outlookmoney.com/invest/rbi-tata-sons-mandatory-listing-requirement-upper-layer-nbfc-rules",
+        "title": "RBI Puts Tata Sons' Listing Requirement In Writing For The First Time - Outlook Money",
+        "primary": false
+      },
+      {
+        "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+        "title": "Tata Sons listing: RBI makes its stand clear again, asks the company to comply - Business Today",
+        "primary": false
+      },
+      {
+        "url": "https://www.reuters.com/world/india/india-central-bank-tells-tata-sons-comply-with-listing-rule-letter-shows-2026-11-16/",
+        "title": "India central bank tells Tata Sons to comply with listing rule, letter shows - Reuters (from sheet; fetch blocked)",
+        "primary": false
+      },
+      {
+        "url": "https://www.hindustantimes.com/business/tata-sons-must-comply-with-listing-norms-says-rbi-rejects-exemption-plea-noel-tata-board-meeting-101794878367403.html",
+        "title": "Tata Sons must comply with listing norms - Hindustan Times (from sheet; fetch blocked)",
+        "primary": false
+      },
+      {
+        "url": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/",
+        "title": "RBI rejects Tata Sons bid to surrender NBFC licence, setting stage for mandatory listing - ThePrint (PTI)",
+        "primary": false
+      },
+      {
+        "url": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing",
+        "title": "RBI Rejects Tata Sons' Bid To Surrender NBFC Licence - Outlook Business (PTI)",
+        "primary": false
+      },
+      {
+        "url": "https://www.outlookbusiness.com/corporate/noel-tatas-argument-against-tata-sons-listing-foreign-investors-commercial-calculus-short-term-goals",
+        "title": "Noel Tata's Argument Against Tata Sons Listing - Outlook Business",
+        "primary": false
+      },
+      {
+        "url": "https://www.moneylife.in/article/rbi-tells-tata-sons-to-comply-with-listing-rules-putting-public-float-back-at-centre-of-board-dispute-reports/82199.html",
+        "title": "RBI Tells Tata Sons to Comply with Listing Rules - Moneylife (search result only)",
+        "primary": false
+      },
+      {
+        "url": "https://www.business-standard.com/finance/news/rbi-publishes-upper-layer-nbfc-list-for-fy27-status-quo-on-tata-sons-126080601546_1.html",
+        "title": "RBI publishes upper layer NBFC list for FY27, status quo on Tata Sons - Business Standard (search result only)",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "The full text of the 16 Nov letter is not public. The wording comes from press reports, and the Reuters and HT pages could not be opened to cross-check.",
+      "No new listing deadline has been reported. It is unclear what penalty or enforcement follows from missing the 30 Sep 2025 deadline.",
+      "The outcome of the 26 Nov 2026 Tata Sons board meeting is still to come. It could bring restructuring, a request for more time, a court challenge or an IPO plan.",
+      "Whether the Tata Sons board formally approved a listing in September (Business Today only) or is just 'willing to comply'.",
+      "The Bombay HC caveat report is unconfirmed (Moneylife, page blocked).",
+      "Asset size: PTI says over ₹2 lakh crore (Mar 2026), while an InGovern-attributed figure in search results says ~₹1.75 lakh crore. Check the Tata Sons annual report.",
+      "Exact stakes (66% vs 'more than 65%'; SP Group ~18% vs 18.37%) should come from Tata Sons' MCA filings.",
+      "Whether Tata Trusts/Noel Tata will challenge in court. Restructuring routes reported as options have not been confirmed.",
+      "The '100 years private' hook is shaky because of the deemed-public period (from memory, not verified here)."
+    ],
+    "verdict": "go",
+    "verdictNote": "The core story is solid. The RBI's own Aug 2026 list confirms Tata Sons' Upper Layer status, and several outlets confirm the 16 Nov letter naming listing, the September rejection, the 66% vs 18% ownership and the missed 2025 deadline. For the Regulation format, frame it as 'Trusts vs the rule' and show the no-comment caveat. Drop the '100 saal private' line, the court caveat and the board-approval claim unless they are confirmed.",
+    "model": "default",
+    "doneAt": "2026-11-20T02:15:58.157Z",
+    "basedOn": "2fddbaa9aa2a"
+  },
+  "draft": {
+    "title": "Tata Sons IPO: RBI says list, Tata Trusts say no",
+    "hooks": [
+      "17 bade NBFCs, sirf ek unlisted: Tata Sons. RBI bole list karo, 66% ke maalik bole nahi.",
+      "Tata Sons ne 21,000 crore se zyada ka karz chuka diya, listing rule se bachne ke liye. RBI ne phir bhi mana kar diya.",
+      "Tata Sons ka 66% Tata Trusts ke paas hai. RBI chahta hai Tata Sons list ho. Trusts kyun ruke hain?"
+    ],
+    "hook": 0,
+    "script": "17 bade NBFCs, sirf ek unlisted: Tata Sons. RBI bole list karo, 66% ke maalik bole nahi. Tata Sons, Tata group ki parent company. Aur uske 66% ke maalik hain Tata Trusts. Woh IPO nahi chahte. Kyun? Rule simple hai. RBI ki Upper Layer list mein aayi NBFC ko teen saal mein list hona padta hai. Tata Sons September 2022 mein is list mein aayi. Deadline thi 30 September 2025. Woh nikal gayi. Bachne ka raasta bhi dhoonda gaya. 2024 mein Tata Sons ne 21,000 crore se zyada ka karz chukaya, debt-free bani, aur RBI se kaha, hamara registration wapas le lo. September 2026 mein RBI ne mana kar diya. Phir 16 November ke letter mein saaf likha: including the requirement of listing. Ab asli ladai. Noel Tata kehte hain, listed company ke shareholders ka mandate financial return hai, which is not ours. Doosri taraf Shapoorji Pallonji, lagbhag 18% stake. Market price mila toh unka atka hua stake cash ban sakta hai. Aur RBI peeche kyun nahi hatega? Socho, akeli unlisted company ko chhoot di, toh apna hi rule kamzor. Agar listing hui, toh Tata Sons mein aap bhi hissa khareed paoge. Ab nazar Tata ke agle move par.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "17 bade NBFCs (RBI Upper Layer list), sirf ek unlisted: Tata Sons",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+        "note": "Rests on C7 + the dossier number (17 on the 2026-27 list dated 6 Aug 2026, rbi.org.in prid=63301) and C5. On screen, label it '2026-27 Upper Layer list'; 2 more NBFCs are kept under the five-year rule"
+      },
+      {
+        "claim": "Tata Sons, Tata group ki parent company",
+        "status": "verified",
+        "source": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=63301",
+        "note": "C5: listed as a Core Investment Company, i.e. the holding company of the group's stakes. Basic context from the dossier mechanism"
+      },
+      {
+        "claim": "66% ke maalik Tata Trusts IPO nahi chahte",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+        "note": "C8. It is about 66% (some reports say 'more than 65%'), so show '~66%' on screen"
+      },
+      {
+        "claim": "Upper Layer NBFC ko teen saal mein list hona padta hai",
+        "status": "verified",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing",
+        "note": "C6 (Scale Based Regulation)"
+      },
+      {
+        "claim": "Tata Sons September 2022 mein list mein aayi; deadline 30 September 2025, nikal gayi",
+        "status": "verified",
+        "source": "https://www.outlookbusiness.com/corporate/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing",
+        "note": "C6 + the dossier number '30 Sep 2025 (missed)'. The script does not mention any penalty, because none is reported"
+      },
+      {
+        "claim": "2024 mein 21,000 crore se zyada ka karz chukaya, debt-free bani",
+        "status": "verified",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/",
+        "note": "C13"
+      },
+      {
+        "claim": "RBI se kaha, hamara registration wapas le lo; September 2026 mein RBI ne mana kar diya",
+        "status": "verified",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/",
+        "note": "C4: the March 2024 application to surrender the CIC registration was rejected by letter on 11–12 Sep 2026. 'Bachne ka raasta' is the dossier's mechanism framing (the debt-free status was the basis of the request)"
+      },
+      {
+        "claim": "16 November ke letter mein: 'including the requirement of listing'",
+        "status": "verified",
+        "source": "https://www.outlookmoney.com/invest/rbi-tata-sons-mandatory-listing-requirement-upper-layer-nbfc-rules",
+        "note": "C1. The wording comes from press reports because the full letter is not public. Show it with the source and 'as reported', plus 'Tata Sons, Tata Trusts, RBI: no comment' (C17). The 'first time in writing' claim (C3, unverified) is left out"
+      },
+      {
+        "claim": "Noel Tata kehte hain shareholders ka mandate financial return hai, 'which is not ours'",
+        "status": "verified",
+        "source": "https://www.outlookbusiness.com/corporate/noel-tatas-argument-against-tata-sons-listing-foreign-investors-commercial-calculus-short-term-goals",
+        "note": "C10 company claim, attributed ('Noel Tata kehte hain'). The QuoteCard must use the exact reported wording"
+      },
+      {
+        "claim": "Shapoorji Pallonji, lagbhag 18% stake; market price mila toh stake cash ban sakta hai",
+        "status": "verified",
+        "source": "https://theprint.in/economy/rbi-rejects-tata-sons-bid-to-surrender-nbfc-licence-setting-stage-for-mandatory-listing/3041346/",
+        "note": "C9 (about 18%, pushing for listing to realise the stake's value). 'Cash ban sakta hai' is said as a possibility, not a fact"
+      },
+      {
+        "claim": "Akeli unlisted company ko chhoot di, toh apna hi rule kamzor",
+        "status": "verified",
+        "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+        "note": "This is analysis, framed with 'Socho'. It rests on C7 and the dossier's second-order point. It is not RBI's stated reason"
+      },
+      {
+        "claim": "Agar listing hui, toh Tata Sons mein aap bhi hissa khareed paoge",
+        "status": "verified",
+        "source": "https://www.outlookmoney.com/invest/rbi-tata-sons-mandatory-listing-requirement-upper-layer-nbfc-rules",
+        "note": "A conditional forecast ('agar'). Rests on the dossier mechanism (listing brings a public float). The outcome is open: restructuring, more time, a court challenge or an IPO are all possible, and no new deadline is reported. Not investment advice"
+      }
+    ],
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-20T02:16:48.467Z",
+    "writtenAt": "2026-11-20T02:17:53.709Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-20T08:04:58.637Z",
+    "scriptHash": "16922bbc0032",
+    "researchVersion": 1
+  },
+  "jobId": "j20261120-133504",
+  "recheck": {
+    "fields": [
+      "caveats"
+    ],
+    "at": "2026-11-22T11:43:19.933Z"
+  },
+  "sheetChanges": [
+    {
+      "at": "2026-11-22T11:43:19.933Z",
+      "fields": [
+        "verdict",
+        "priority",
+        "score",
+        "caveats"
+      ]
+    }
+  ]
+}

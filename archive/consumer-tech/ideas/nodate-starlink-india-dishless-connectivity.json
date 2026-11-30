@@ -1,0 +1,49 @@
+{
+  "id": "nodate-starlink-india-dishless-connectivity",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Starlink India dishless connectivity",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Connectivity / India",
+    "hook": "Satellite internet bina dish ke phone tak?",
+    "mystery": "Can satellite connectivity reach phones without traditional dishes?",
+    "viral": "WTF + India + utility",
+    "why": "Connectivity in remote areas",
+    "angle": "Direct-to-device has technical constraints",
+    "numbers": "",
+    "companies": "",
+    "visual": "Satellite → phone",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "1b701a929fcb",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

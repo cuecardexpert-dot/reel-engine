@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261122-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-16",
+    "story": "Zoff grows FY26 spice revenue to ₹152.4 crore but advertising rises to ₹29.9 crore",
+    "verdict": "MAYBE",
+    "priority": "BACKLOG",
+    "score": 91,
+    "type": "explainer",
+    "category": "Business Model / Packaged Spices",
+    "hook": "Zoff ne FY26 mein ₹152 crore masale beche, phir ₹29.9 crore ads par kyun kharch kiye?",
+    "mystery": "Why must a packaged-spice challenger spend heavily to win shelf space and trust?",
+    "viral": "Everyday product hidden economics",
+    "why": "Everyday spice purchases reveal how Indian FMCG challengers compete with established brands.",
+    "angle": "A familiar low-ticket product still requires distribution, brand recall and promotional spending that can overwhelm margins.",
+    "numbers": "₹152.4 crore revenue (FY26); ₹29.9 crore advertising (FY26); ₹20.9 crore net loss (FY26); ₹101.2 crore material costs (FY26)",
+    "companies": "Zoff, MDH, Everest",
+    "visual": "Spice packet price breaks into ingredients ads distribution and losses",
+    "source1": "https://entrackr.com/fintrackr/spice-brand-zoff-crosses-rs-150-cr-revenue-in-fy26-losses-widen-to-rs-21-cr-12813527",
+    "source2": "",
+    "caveats": "RoC-based figures reported by Entrackr; competitor brands are context, not financial comparables.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-22T04:35:06.031Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261122-05",
+    "row": 241,
+    "missing": true
+  },
+  "hash": "994840447b4e",
+  "importedAt": "2026-11-22T04:35:06.031Z",
+  "updatedAt": "2026-11-22T11:43:20.354Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

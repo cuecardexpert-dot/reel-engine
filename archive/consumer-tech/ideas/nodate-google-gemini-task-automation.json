@@ -1,0 +1,49 @@
+{
+  "id": "nodate-google-gemini-task-automation",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Google Gemini task automation",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Consumer AI / Android",
+    "hook": "AI sirf answer nahi… phone par kaam bhi karega?",
+    "mystery": "Can a phone perform app tasks instead of only answering questions?",
+    "viral": "AI + demo",
+    "why": "Delegated actions change user experience",
+    "angle": "Agent authority and approvals matter",
+    "numbers": "",
+    "companies": "",
+    "visual": "Command → app action",
+    "source1": "Google",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "8b5e55fa5868",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

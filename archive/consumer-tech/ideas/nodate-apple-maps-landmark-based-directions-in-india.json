@@ -1,0 +1,49 @@
+{
+  "id": "nodate-apple-maps-landmark-based-directions-in-india",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Apple Maps landmark-based directions in India",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Navigation / India",
+    "hook": "GPS location jaanta hai… par turn samjha kyun nahi pata?",
+    "mystery": "Why can GPS know your position but give confusing directions?",
+    "viral": "Relatable India + design",
+    "why": "Landmark guidance fits local navigation habits",
+    "angle": "Location accuracy differs from human-readable directions",
+    "numbers": "",
+    "companies": "",
+    "visual": "Flyover → petrol pump → turn",
+    "source1": "Apple India Newsroom",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d8b386b1dc69",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

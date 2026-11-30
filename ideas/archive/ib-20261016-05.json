@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261016-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-16",
+    "story": "SEBI may let weaker-profit SME IPOs list—if institutions are willing to back them",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 92,
+    "type": "explainer",
+    "category": "Business Mystery / Capital Markets Regulation",
+    "hook": "SEBI SME IPO rules tougher banana chahta hai. Lekin profitability test fail karne wali company ko bhi route mil sakta hai, agar institutions usse strongly back karein. Why?",
+    "mystery": "Why would SEBI tighten profitability rules for SME IPOs while simultaneously creating another route for companies that fail those rules?",
+    "viral": "IPO mania + regulation paradox + retail-investor protection + institutional-signal mechanism",
+    "why": "SEBI proposals would tighten SME profitability eligibility while allowing an alternative listing path with strong qualified institutional buyer participation; proposals are under consultation.",
+    "angle": "The regulator may be trying to replace a blunt financial threshold with market validation from sophisticated investors while preserving access to capital for growth companies.",
+    "numbers": "",
+    "companies": "",
+    "visual": "SME IPO → profitability gate → QIB gate → retail shield → consultation paper",
+    "source1": "",
+    "source2": "",
+    "caveats": "Consultation proposal only; do not describe as implemented policy.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "41b136043127",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.082Z",
+  "sheet": {
+    "id": "IB-20261016-05",
+    "row": 36,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

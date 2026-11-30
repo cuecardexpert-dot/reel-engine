@@ -1,0 +1,49 @@
+{
+  "id": "nodate-apple-launches-india-only-diwali-airpods-edition",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Apple launches India-only Diwali AirPods edition",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Audio / Apple / India",
+    "hook": "Apple ne AirPods version launch kiya jo sirf India mein milega. Why?",
+    "mystery": "Why is Apple making India-exclusive hardware editions?",
+    "viral": "Apple + India + exclusivity + Diwali",
+    "why": "Signals that India may increasingly shape Apple retail and cultural product strategy, not just sales volume.",
+    "angle": "India could move from being only a market Apple sells into toward one Apple markets and designs around more deliberately.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Normal AirPods → rangoli design → India map → Apple Store",
+    "source1": "Apple / retail coverage",
+    "source2": "India tech reporting",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ed55a3a3e3a9",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

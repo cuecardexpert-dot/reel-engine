@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261104-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-04",
+    "story": "NSE closing auction changes trading behaviour as options activity falls 25%",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Markets",
+    "hook": "NSE profit YoY 23% up, but previous quarter se 17% down. Options premium activity 25% down. Ek closing auction ne traders ka behaviour kaise change kiya?",
+    "mystery": "How can changing the final minutes of trading shrink an exchange's activity?",
+    "viral": "Rule-change surprise; invisible infrastructure; 25% fall",
+    "why": "Reuters Nov 3: closing auction linked to decline in equity-options premium volume; quarterly revenue and profit declined sequentially.",
+    "angle": "Market microstructure affects trader incentives and exchange monetisation.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Trading clock; auction; options-volume bar",
+    "source1": "https://www.reuters.com/world/india/indias-nse-posts-quarterly-profit-rise-2026-11-03/",
+    "source2": "https://www.nseindia.com/",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2f11a0a4ca74",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.240Z",
+  "sheet": {
+    "id": "IB-20261104-02",
+    "row": 148,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 26 words"
+    ]
+  }
+}

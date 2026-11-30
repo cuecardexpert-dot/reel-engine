@@ -1,0 +1,706 @@
+{
+  "id": "ib-20261030-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-30",
+    "story": "IndiGo says fares must rise even while it is losing money and flying less-full planes",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 98,
+    "type": "explainer",
+    "category": "Business Mystery / Aviation Economics",
+    "hook": "IndiGo ka yield ₹4.69 se ₹6.30 ho gaya—passenger se per kilometre zyada paisa. Phir bhi airline third straight quarter loss mein hai, aur management bol raha hai fares aur badhenge. Higher ticket price se airline profitable kyun nahi ho rahi?",
+    "mystery": "How can India's dominant airline charge more, carry strong demand and still post a third straight quarterly loss?",
+    "viral": "Airfare relatability + higher-price/loss contradiction + fuel shock + 37.8% cost share + less-full planes",
+    "why": "IndiGo reported a ₹2,055 crore quarterly loss, narrower than a year earlier, while revenue rose 26%. Fuel was 37.8% of expenses, total costs rose 19.2%, yield climbed to ₹6.30 from ₹4.69 and load factor fell to 80.3% from 82.5%. Management says higher fuel costs make fare increases inevitable.",
+    "angle": "Airlines cannot simply price their way out of an oil shock: raising fares protects revenue per passenger but can weaken load factors, while fuel remains a huge largely external cost. The business is an optimisation between price, occupancy and fuel.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Ticket fare ↑ → plane seats → load factor 82.5→80.3% → fuel tank 37.8% of expenses → ₹2,055cr loss → fare ↑ again",
+    "source1": "",
+    "source2": "",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "making",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    },
+    {
+      "stage": "researching",
+      "at": "2026-11-22T14:19:33.337Z"
+    },
+    {
+      "stage": "researched",
+      "at": "2026-11-22T14:24:48.148Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-22T14:25:10.359Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-22T14:26:41.682Z"
+    },
+    {
+      "stage": "scripting",
+      "at": "2026-11-22T14:30:52.730Z"
+    },
+    {
+      "stage": "script-ready",
+      "at": "2026-11-22T14:34:40.446Z"
+    },
+    {
+      "stage": "making",
+      "at": "2026-11-22T14:35:00.679Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2dca3fb8b85a",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T14:35:00.679Z",
+  "sheet": {
+    "id": "IB-20261030-02",
+    "row": 123,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 40 words"
+    ]
+  },
+  "research": {
+    "status": "done",
+    "version": 1,
+    "prevStage": "idea",
+    "keptPrev": false,
+    "requestedAt": "2026-11-22T14:19:33.337Z",
+    "event": "On 29 October 2026 InterGlobe Aviation (IndiGo) reported its Q2 FY27 (July–September 2026) results: a consolidated net loss of ₹1,879.1 crore, smaller than the ₹2,582.1 crore loss a year earlier, while revenue from operations rose 25.9%. Fuel costs and a weaker rupee caused the loss. At the results briefing, CEO Willie Walsh said IndiGo has 'no choice' but to try to raise fares to offset its fuel bill.",
+    "eventDate": "2026-10-29",
+    "premise": {
+      "holds": "partly",
+      "note": "The core contradiction is real: yield rose 34% to ₹6.30/km, load factor fell to 80.3% from 82.5%, it is the third straight quarterly loss, and the CEO says fares must rise. Three details in the sheet need fixing. The loss is ₹1,879.1 crore, not ₹2,055 crore; ₹2,055 crore appears only in a Finimize summary. Total expenses rose 18.6% (PTI), not 19.2%. Management said 'no choice', not 'inevitable'. The sheet also leaves out that the rupee's fall caused most of the loss."
+    },
+    "mechanism": "An airline is squeezed from two sides it can't control: fuel (about 38% of costs, up 67%) and the dollar (leases and fuel are linked to the dollar, and the rupee averaged about ₹95/$ against about ₹87). Higher fares lift revenue per passenger (yield up 34%) but fill fewer seats (load factor down 2.2 points, passengers down 4.7%), and IndiGo says it has recovered only about 60% of the fuel increase. Without forex, the loss would have been ₹723.7 crore instead of ₹1,879 crore. So fare rises work only partly. The airline is balancing price against seats filled, while fuel and the rupee set its costs from outside.",
+    "claims": [
+      {
+        "claim": "IndiGo's consolidated net loss for Q2 FY27 (Jul–Sep 2026) was ₹1,879.1 crore, against ₹2,582.1 crore in Q2 FY26 (27.2% narrower)",
+        "kind": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "Matched by PTI/The Week, ANI/NewKerala and Free Press Journal. The company release, as quoted, says 'net loss of INR 19 billion'."
+      },
+      {
+        "claim": "The quarterly loss was ₹2,055 crore",
+        "kind": "wrong",
+        "source": "https://finimize.com/content/indigo-narrowed-its-loss-as-fuel-bills-stayed-high",
+        "note": "Only Finimize gives 20.55 billion rupees. Every other outlet and the company figure say ₹1,879.1 crore consolidated. Use ₹1,879 crore."
+      },
+      {
+        "claim": "This is IndiGo's third straight quarterly loss (Q4 FY26 ₹2,536 crore, Q1 FY27 ₹238 crore, Q2 FY27 ₹1,879 crore)",
+        "kind": "verified",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "Outlook India and Finimize both say third consecutive. Earlier quarters: Entrepreneur (Q4 FY26 ₹2,536 crore) and Kotak Neo (Q1 FY27 ₹238 crore). One outlet reported Q1 as ₹382 crore, which may be a different basis."
+      },
+      {
+        "claim": "Revenue from operations rose 25.9% to ₹23,363.8 crore from ₹18,555.3 crore",
+        "kind": "verified",
+        "source": "https://www.freepressjournal.in/business/indigo-posts-1879-crore-net-loss-in-q2-fy27-amid-high-fuel-costs-revenue-up-259",
+        "note": "Same figure in PTI, NewKerala and Finimize (~26%)."
+      },
+      {
+        "claim": "Passenger yield rose 34.3% to ₹6.30 per km from ₹4.69",
+        "kind": "verified",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "Matched by PTI, Outlook India and Finimize."
+      },
+      {
+        "claim": "Load factor fell to 80.3% from 82.5%",
+        "kind": "verified",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "Matched by Finimize and Outlook India."
+      },
+      {
+        "claim": "Fuel cost rose 67.2% to ₹9,966.8 crore from ₹5,961.8 crore",
+        "kind": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "Matched by NewKerala."
+      },
+      {
+        "claim": "Fuel was about 38% of total expenses (37.8%)",
+        "kind": "verified",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "Finimize says 37.8% (company figure). Outlook India says 'approximately 38%'. ₹9,966.8 crore of ₹26,188.4 crore works out to 38.1%. On screen, say '~38%'."
+      },
+      {
+        "claim": "Total costs rose 19.2%",
+        "kind": "wrong",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "PTI and NewKerala say total expenses rose 18.6% to ₹26,188.4 crore. Only Finimize gives 19.2%, on a different total (₹26,357 crore). Use 18.6%."
+      },
+      {
+        "claim": "CEO Willie Walsh: 'We have no choice but to look to increase fares in an effort to offset the very significant increase that we have seen in the fuel bill.'",
+        "kind": "company-claim",
+        "source": "https://www.outlookbusiness.com/corporate/no-choice-but-to-raise-fares-indigo-ceo-on-soaring-fuel-costs",
+        "note": "The quote is verified in PTI and Outlook Business. The sheet's word 'inevitable' was not used."
+      },
+      {
+        "claim": "Walsh: IndiGo has recovered only about 60% of the fuel cost increase ('we've probably recovered about 60%')",
+        "kind": "company-claim",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "Outlook India attributes it to The New Indian Express. It is the company's own estimate."
+      },
+      {
+        "claim": "The Singapore jet fuel benchmark was 60% higher than in Q2 last year (CFO Kiran Thadimarri)",
+        "kind": "company-claim",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "Said on the earnings call. Also in the NSE transcript listing."
+      },
+      {
+        "claim": "Forex loss was ₹1,333.2 crore (vs ₹2,892.1 crore a year earlier). Excluding forex, the net loss was ₹723.7 crore vs a ₹103.9 crore profit a year earlier",
+        "kind": "verified",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "From the company release as reported by ANI and Outlook India."
+      },
+      {
+        "claim": "The rupee averaged about ₹95.09/$ in the quarter vs ₹87.06 a year earlier",
+        "kind": "unverified",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "Outlook India cites Business Standard. I did not check it against the filing."
+      },
+      {
+        "claim": "Passengers fell 4.7% to about 2.75 crore. Capacity (ASKs) fell 1% to 40.8 billion",
+        "kind": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "Matched by NewKerala and Outlook India."
+      },
+      {
+        "claim": "Passenger revenue per ASK expected to rise more than 25% YoY in the December quarter, based on October trends",
+        "kind": "forecast",
+        "source": "https://finimize.com/content/indigo-narrowed-its-loss-as-fuel-bills-stayed-high",
+        "note": "Company guidance via Reuters (Outlook India) and Finimize."
+      },
+      {
+        "claim": "Q3 FY27 capacity growth guided to low/early single digits YoY; the Norse Atlantic wide-body damp lease ended 31 October",
+        "kind": "forecast",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "PTI says 'early single digits'."
+      },
+      {
+        "claim": "IndiGo already charges fuel surcharges on domestic and international tickets. It also raised fares in April 2026 as ATF prices surged",
+        "kind": "verified",
+        "source": "https://www.businesstoday.in/amp/latest/corporate/story/indigo-hikes-airfares-as-atf-prices-surge-domestic-and-international-charges-revised-523612-2026-04-01",
+        "note": "Business Today (1 Apr 2026), plus Outlook India and PTI on surcharges."
+      },
+      {
+        "claim": "Walsh: 'I think we're looking at a period of elevated fuel costs for some time to come.'",
+        "kind": "forecast",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "Management outlook."
+      },
+      {
+        "claim": "Walsh: 'Obviously, we want to try and minimise the increase in fares that we are encountering', because India 'stimulates a lot of additional growth through the low fare that IndiGo has been able to offer'",
+        "kind": "company-claim",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "PTI wire."
+      },
+      {
+        "claim": "Total cash balance ₹52,685.4 crore as of 30 Sep 2026; fleet of 442 aircraft",
+        "kind": "company-claim",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "Single outlet quoting the company release."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "₹1,879.1 crore",
+        "what": "consolidated net loss",
+        "period": "Q2 FY27 (Jul–Sep 2026)",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+      },
+      {
+        "value": "₹2,582.1 crore",
+        "what": "net loss a year earlier",
+        "period": "Q2 FY26",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+      },
+      {
+        "value": "₹23,363.8 crore (+25.9%)",
+        "what": "revenue from operations",
+        "period": "Q2 FY27",
+        "source": "https://www.freepressjournal.in/business/indigo-posts-1879-crore-net-loss-in-q2-fy27-amid-high-fuel-costs-revenue-up-259"
+      },
+      {
+        "value": "₹6.30/km vs ₹4.69/km (+34.3%)",
+        "what": "passenger yield",
+        "period": "Q2 FY27 vs Q2 FY26",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm"
+      },
+      {
+        "value": "80.3% vs 82.5%",
+        "what": "load factor",
+        "period": "Q2 FY27 vs Q2 FY26",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm"
+      },
+      {
+        "value": "₹9,966.8 crore (+67.2%)",
+        "what": "fuel cost",
+        "period": "Q2 FY27",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+      },
+      {
+        "value": "~38% (37.8%)",
+        "what": "fuel share of total expenses",
+        "period": "Q2 FY27",
+        "source": "https://finimize.com/content/indigo-narrowed-its-loss-as-fuel-bills-stayed-high"
+      },
+      {
+        "value": "₹26,188.4 crore (+18.6%)",
+        "what": "total expenses",
+        "period": "Q2 FY27",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+      },
+      {
+        "value": "₹1,333.2 crore",
+        "what": "forex loss",
+        "period": "Q2 FY27",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm"
+      },
+      {
+        "value": "₹723.7 crore",
+        "what": "net loss excluding forex (vs ₹103.9 crore profit a year earlier)",
+        "period": "Q2 FY27",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm"
+      },
+      {
+        "value": "~60%",
+        "what": "share of the fuel cost increase recovered via fares (CEO estimate)",
+        "period": "as of 29 Oct 2026",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes"
+      },
+      {
+        "value": "+60%",
+        "what": "Singapore jet fuel benchmark vs a year earlier",
+        "period": "Q2 FY27",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes"
+      },
+      {
+        "value": "2.75 crore (−4.7%)",
+        "what": "passengers carried",
+        "period": "Q2 FY27",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+      },
+      {
+        "value": "40.8 billion (−1%)",
+        "what": "capacity (ASKs)",
+        "period": "Q2 FY27",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+      },
+      {
+        "value": ">25% YoY",
+        "what": "expected passenger revenue per ASK growth (guidance)",
+        "period": "Q3 FY27 (Oct–Dec 2026)",
+        "source": "https://finimize.com/content/indigo-narrowed-its-loss-as-fuel-bills-stayed-high"
+      },
+      {
+        "value": "₹52,685.4 crore",
+        "what": "total cash balance",
+        "period": "as of 30 Sep 2026",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm"
+      }
+    ],
+    "companies": [
+      "IndiGo (InterGlobe Aviation)",
+      "Norse Atlantic Airways"
+    ],
+    "sources": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/Indigo1_04112026174231_Transcript_Q2_FY27.pdf",
+        "title": "IndiGo Q2 FY27 earnings call transcript (NSE filing). Seen in search results; fetch timed out",
+        "primary": true
+      },
+      {
+        "url": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "title": "IndiGo posts Rs 1,879.1 cr Q2 loss on fuel costs, rupee fall (PTI)",
+        "primary": false
+      },
+      {
+        "url": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "title": "IndiGo reports Rs 1,879 crore loss in Q2 as higher fuel costs, weak rupee hit earnings (ANI)",
+        "primary": false
+      },
+      {
+        "url": "https://www.outlookbusiness.com/corporate/no-choice-but-to-raise-fares-indigo-ceo-on-soaring-fuel-costs",
+        "title": "'No Choice But To Raise Fares': IndiGo CEO On Soaring Fuel Costs",
+        "primary": false
+      },
+      {
+        "url": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "title": "'No Choice But To Increase Fares': IndiGo CEO Warns Of More Ticket Price Hikes",
+        "primary": false
+      },
+      {
+        "url": "https://finimize.com/content/indigo-narrowed-its-loss-as-fuel-bills-stayed-high",
+        "title": "IndiGo Says Higher Airfares Are Hard To Avoid (Finimize)",
+        "primary": false
+      },
+      {
+        "url": "https://www.freepressjournal.in/business/indigo-posts-1879-crore-net-loss-in-q2-fy27-amid-high-fuel-costs-revenue-up-259",
+        "title": "IndiGo Posts ₹1,879 Crore Net Loss In Q2 FY27 Amid High Fuel Costs, Revenue Up 25.9%",
+        "primary": false
+      },
+      {
+        "url": "https://india.entrepreneur.com/business-news/indigo-q4-results-airline-records-loss-of-inr-2536-crore",
+        "title": "IndiGo Q4 Results: Airline Records Loss Of INR 2,536 Crore",
+        "primary": false
+      },
+      {
+        "url": "https://www.kotakneo.com/news/stocks/indigo-q1-fy27-results-interglobe-aviation-reports-238-crore-net-loss-fuel-costs-jump-86-revenue-rises-19-9/",
+        "title": "IndiGo Q1 FY27 Results: ₹238 Crore Net Loss as Fuel Costs Jump 86%",
+        "primary": false
+      },
+      {
+        "url": "https://www.businesstoday.in/amp/latest/corporate/story/indigo-hikes-airfares-as-atf-prices-surge-domestic-and-international-charges-revised-523612-2026-04-01",
+        "title": "IndiGo hikes airfares as ATF prices surge; domestic and international charges revised",
+        "primary": false
+      }
+    ],
+    "uncertainties": [
+      "I could not fetch the NSE transcript or IndiGo's own Q2 FY27 press release, so all figures come from wire reports quoting the release. Check them against the BSE/NSE results filing before they go on screen.",
+      "Finimize's ₹2,055 crore loss, ₹26,357 crore expenses and 19.2% cost growth don't match the ₹1,879.1 crore / ₹26,188.4 crore / 18.6% in PTI and ANI. It may be a different basis (e.g. total comprehensive loss). Use the PTI/ANI figures.",
+      "Average rupee rate (₹95.09 vs ₹87.06) is second-hand (Business Standard via Outlook India).",
+      "The sources do not show that higher fares caused the lower load factor. They only report the two side by side, plus seasonal monsoon weakness and geopolitics. Present it as a trade-off, not as proven cause and effect.",
+      "The ~60% fuel cost recovery is the CEO's own estimate.",
+      "Q1 FY27 loss is reported as ₹238 crore by most outlets and ₹382 crore by one. The basis is unclear.",
+      "The Q3 FY27 results date is not announced in anything I found."
+    ],
+    "story": {
+      "twists": [
+        {
+          "fact": "Most of the loss isn't fuel, it's the rupee: ₹1,333 crore of the ₹1,879 crore loss is forex. Without it, the loss would be ₹724 crore.",
+          "why": "Everyone blames oil. Few viewers know a weak rupee raises the bill on dollar-priced aircraft leases and fuel, even when nobody flies abroad.",
+          "claim": "C13",
+          "surprise": 8
+        },
+        {
+          "fact": "Revenue rose 26% while IndiGo carried 4.7% fewer passengers and flew 1% less capacity.",
+          "why": "An airline earning much more from fewer people sounds like a winning business, yet it still lost money.",
+          "claim": "C15",
+          "surprise": 7
+        },
+        {
+          "fact": "Yield is up 34%, yet the CEO says fares have recovered only about 60% of the fuel increase, and he still wants to keep fare rises small because cheap fares drive Indian demand.",
+          "why": "Viewers who feel tickets are much pricier would assume the airline is overcharging. The airline says it is still under-recovering.",
+          "claim": "C11",
+          "surprise": 7
+        }
+      ],
+      "names": [
+        {
+          "name": "IndiGo (InterGlobe Aviation)",
+          "what": "India's largest airline, the company in the story",
+          "claim": "C1"
+        },
+        {
+          "name": "Willie Walsh",
+          "what": "IndiGo CEO who said 'no choice but to look to increase fares'",
+          "claim": "C10"
+        },
+        {
+          "name": "Kiran Thadimarri",
+          "what": "IndiGo CFO; Singapore jet fuel benchmark +60%",
+          "claim": "C12"
+        },
+        {
+          "name": "Singapore jet fuel index",
+          "what": "fuel price benchmark, up 60% YoY",
+          "claim": "C12"
+        },
+        {
+          "name": "Norse Atlantic",
+          "what": "wide-body damp lease IndiGo ended on 31 Oct",
+          "claim": "C17"
+        }
+      ],
+      "winners": [
+        {
+          "who": "Fuel suppliers / oil producers",
+          "gain": "IndiGo's fuel bill rose ₹4,005 crore in one quarter (₹5,961.8 crore → ₹9,966.8 crore)"
+        },
+        {
+          "who": "Dollar lessors and creditors",
+          "gain": "rupee fall cost IndiGo ₹1,333.2 crore in forex loss"
+        }
+      ],
+      "losers": [
+        {
+          "who": "IndiGo shareholders",
+          "loss": "₹1,879.1 crore loss in Q2 FY27; third straight loss-making quarter"
+        },
+        {
+          "who": "Flyers",
+          "loss": "pay about 34% more per km on average (yield ₹4.69 → ₹6.30) plus fuel surcharges, and fares are set to rise further"
+        }
+      ],
+      "viewerStake": "Your next flight costs more and may keep rising. IndiGo's average earning per passenger-km is ₹6.30 against ₹4.69 a year ago. Illustrative maths only: about ₹6,300 for a 1,000 km trip against ₹4,690. Fuel surcharges are already on tickets, and the CEO says more fare rises are coming as fuel stays 'elevated for some time'. The reason is also the rupee: a weaker rupee makes your ticket pricier even on a domestic route.",
+      "watch": [
+        {
+          "what": "Q3 FY27 (Oct–Dec 2026) results: does guidance of >25% passenger revenue per ASK growth turn the airline profitable after three loss quarters?",
+          "when": "2027-01 (date not yet announce",
+          "source": "https://finimize.com/content/indigo-narrowed-its-loss-as-fuel-bills-stayed-high"
+        },
+        {
+          "what": "Next fare or fuel-surcharge revision and the December holiday fares, as fuel stays elevated",
+          "when": "2026-12",
+          "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+        }
+      ],
+      "proof": [
+        {
+          "kind": "headline",
+          "outlet": "Outlook Business",
+          "date": "2026-10-29",
+          "text": "'No Choice But To Raise Fares': IndiGo CEO On Soaring Fuel Costs",
+          "url": "https://www.outlookbusiness.com/corporate/no-choice-but-to-raise-fares-indigo-ceo-on-soaring-fuel-costs"
+        },
+        {
+          "kind": "headline",
+          "outlet": "Outlook India",
+          "date": "2026-10-30",
+          "text": "'No Choice But To Increase Fares': IndiGo CEO Warns Of More Ticket Price Hikes",
+          "url": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes"
+        },
+        {
+          "kind": "quote",
+          "outlet": "PTI via The Week",
+          "date": "2026-10-29",
+          "text": "We have no choice but to look to increase fares in an effort to offset the very significant increase that we have seen in the fuel bill.",
+          "url": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html"
+        },
+        {
+          "kind": "quote",
+          "outlet": "Outlook India (citing The New Indian Express)",
+          "date": "2026-10-30",
+          "text": "We estimate, similar to many airlines around the world, we've probably recovered about 60%.",
+          "url": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes"
+        },
+        {
+          "kind": "statement",
+          "outlet": "IndiGo earnings release, quoted by ANI/NewKerala",
+          "date": "2026-10-29",
+          "text": "Exceptionally high fuel costs and rupee depreciation, however, weighed on profitability, resulting in a net loss of INR 19 billion",
+          "url": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm"
+        }
+      ],
+      "photos": [
+        "IndiGo Airbus A320neo aircraft",
+        "IndiGo aircraft at Delhi Indira Gandhi International Airport",
+        "Aircraft refuelling truck (ATF bowser) at an airport",
+        "Airport departure board / check-in counters in India",
+        "Airbus A321neo cabin rows of seats"
+      ],
+      "strength": 7,
+      "strengthNote": "Named players, a direct viewer stake (ticket prices) and a CEO quote on camera. The strongest twist is that the rupee, not fuel, drove most of the loss, which lifts it above a plain results story."
+    },
+    "verdict": "go",
+    "verdictNote": "The core contradiction is verified: yield up 34%, load factor down, third straight loss, CEO says 'no choice' but to raise fares. The script must use ₹1,879 crore (not ₹2,055 crore), 18.6% cost growth and 'no choice' (not 'inevitable'), and should lead with the forex twist.",
+    "model": "default",
+    "doneAt": "2026-11-22T14:24:48.148Z",
+    "basedOn": "2dca3fb8b85a"
+  },
+  "draft": {
+    "title": "IndiGo earns 34% more per km from you. Why is it still losing?",
+    "hooks": [
+      "IndiGo earns 34% more per kilometre from you. Still in loss. Why?",
+      "IndiGo lost 1,879 crore rupees. Your fare rises next. Why?",
+      "Your IndiGo fare is up 34% per km. Still a loss?"
+    ],
+    "hook": 0,
+    "script": "IndiGo earns 34% more per kilometre from you. Still in loss. Why? It now earns 6.30 rupees per passenger kilometre, up from 4.69 a year ago. And CEO Willie Walsh says there's 'no choice' but to raise fares. So where's the money going? Suspect one: fuel. The bill jumped 67%, to nearly 10,000 crore rupees in one quarter. Suspect two: fewer flyers. Passengers fell 4.7%, and planes flew emptier. Revenue still rose 26%. Yet IndiGo lost 1,879 crore rupees. Third loss in a row. But most of that loss isn't fuel. It's the rupee. 1,333 crore rupees came from currency moves. Without it, the loss shrinks to 724 crore. Fuel and aircraft leases are tied to the dollar. A weaker rupee raises IndiGo's costs, even on domestic flights. Walsh says fares have recovered only about 60% of the fuel rise. Watch December's holiday fares.",
+    "format": "story",
+    "factChecks": [
+      {
+        "claim": "IndiGo earns 34% more per kilometre from you / 6.30 rupees per passenger kilometre, up from 4.69 a year ago",
+        "status": "verified",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "rests on C5: yield +34.3%, ₹6.30/km vs ₹4.69, Q2 FY27 vs Q2 FY26. This is an average per passenger-km, not one ticket's price"
+      },
+      {
+        "claim": "CEO Willie Walsh says there's 'no choice' but to raise fares",
+        "status": "verified",
+        "source": "https://www.outlookbusiness.com/corporate/no-choice-but-to-raise-fares-indigo-ceo-on-soaring-fuel-costs",
+        "note": "rests on C10, a company claim attributed to Walsh. His full wording is 'no choice but to look to increase fares'"
+      },
+      {
+        "claim": "The fuel bill jumped 67%, to nearly 10,000 crore rupees in one quarter",
+        "status": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "rests on C7: ₹9,966.8 crore, +67.2%, Q2 FY27"
+      },
+      {
+        "claim": "Passengers fell 4.7%",
+        "status": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "rests on C15: about 2.75 crore passengers, -4.7%"
+      },
+      {
+        "claim": "planes flew emptier",
+        "status": "verified",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "rests on C6: load factor 80.3% vs 82.5%. Said side by side with the fare rise, not as its cause (caveat)"
+      },
+      {
+        "claim": "Revenue still rose 26%",
+        "status": "verified",
+        "source": "https://www.freepressjournal.in/business/indigo-posts-1879-crore-net-loss-in-q2-fy27-amid-high-fuel-costs-revenue-up-259",
+        "note": "rests on C4: revenue from operations +25.9% to ₹23,363.8 crore"
+      },
+      {
+        "claim": "IndiGo lost 1,879 crore rupees",
+        "status": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "rests on C1: consolidated net loss ₹1,879.1 crore, Q2 FY27. The sheet's ₹2,055 crore (C2, wrong) is not used"
+      },
+      {
+        "claim": "Third loss in a row",
+        "status": "verified",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "rests on C3"
+      },
+      {
+        "claim": "Most of that loss isn't fuel. It's the rupee. 1,333 crore rupees came from currency moves",
+        "status": "verified",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "rests on C13: forex loss ₹1,333.2 crore of the ₹1,879.1 crore net loss (about 71%). This compares forex with the net loss only, not with the total fuel bill"
+      },
+      {
+        "claim": "Without it, the loss shrinks to 724 crore",
+        "status": "verified",
+        "source": "https://www.newkerala.com/news/a/indigo-reports-rs-1879-crore-loss-q2-as-748.htm",
+        "note": "rests on C13: net loss excluding forex ₹723.7 crore"
+      },
+      {
+        "claim": "Fuel and aircraft leases are tied to the dollar; a weaker rupee raises IndiGo's costs, even on domestic flights",
+        "status": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "dossier mechanism plus C1 (loss caused by fuel costs and rupee fall). No exchange rate is said: ₹95.09 vs ₹87.06 (C14) is unverified and left out"
+      },
+      {
+        "claim": "Walsh says fares have recovered only about 60% of the fuel rise",
+        "status": "verified",
+        "source": "https://www.outlookindia.com/national/no-choice-but-to-increase-fares-indigo-ceo-warns-of-more-ticket-price-hikes",
+        "note": "rests on C11, the CEO's own estimate, attributed"
+      },
+      {
+        "claim": "Watch December's holiday fares",
+        "status": "verified",
+        "source": "https://www.theweek.in/wire-updates/business/2026/10/29/indigo-posts-rs-1-879-1-cr-q2-loss-on-fuel-costs-rupee-fall.html",
+        "note": "a what-to-watch from the story material, backed by C19 (Walsh expects fuel to stay elevated). Framed as something to watch, not a prediction"
+      }
+    ],
+    "angle": "Follow the money: fares, fuel and fewer flyers look like the culprits, but the weak rupee caused most of IndiGo's loss",
+    "review": {
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "clarity": 7
+      },
+      "verdict": "revise",
+      "score": 7.4,
+      "words": 144,
+      "oneLine": "A real suspects-then-twist structure with the rupee reveal at about 65%, but it trails off after the twist with a recycled fuel stat and a vague 'watch holiday fares' ending.",
+      "notes": {
+        "hook": "D1 says the name, the number, the viewer's stake ('from you') and a question, all within 3 s. 'Still in loss' sounds clumsy when spoken; 'Still losing money' lands harder. D2 spends its first 2 words on 'Flying IndiGo?', a setup that delays the shock number.",
+        "story": "D1 has one clear question, two suspects that build up, and a twist the viewer won't guess: 71% of the loss is currency, not fuel. That twist arrives at about 65%, which is the right place. The problem is what follows it. Walsh's 60% line belongs to the fuel suspect, so placing it after the twist moves the story backwards. 'Watch December's holiday fares' is not dated and has no number. The brief has a forecast that does this job: passenger revenue per ASK up more than 25% in the December quarter. D2 presents a company claim (60% recovered) as 'the surprise', which is weaker than the forex reveal.",
+        "clarity": "D1's numbers have units, and none is repeated. Gaps: the loss has no time scope until 'one quarter' attached to fuel, so put 'July to September' on the loss line once. 'Tied to the dollar' doesn't explain why a domestic flight costs more, so say it in plain words. The loss narrowed from ₹2,582 crore a year earlier. That number doesn't need to be said, but the script must not imply the loss is getting worse ('third loss in a row' is fine)."
+      },
+      "fixes": [
+        {
+          "where": "Last line: 'Watch December's holiday fares.'",
+          "problem": "The ending has no date, no number and no consequence, so it reads like a summary nudge.",
+          "fix": "For October to December, IndiGo expects fare revenue per seat up over 25%. That money comes from your holiday ticket."
+        },
+        {
+          "where": "'Walsh says fares have recovered only about 60% of the fuel rise.' (after the twist)",
+          "problem": "This fuel stat comes after the rupee reveal and pulls the story backwards. It belongs to Suspect one.",
+          "fix": "Move it right after the fuel line: 'The bill jumped 67%, to nearly 10,000 crore rupees in one quarter. Walsh says fares cover only about 60% of that.' Then delete the original line."
+        },
+        {
+          "where": "'Fuel and aircraft leases are tied to the dollar. A weaker rupee raises IndiGo's costs, even on domestic flights.'",
+          "problem": "'Tied to the dollar' is abstract, and a first-time viewer won't see why a domestic flight is affected.",
+          "fix": "IndiGo pays for fuel and plane leases in dollars. When the rupee falls, those bills grow, even on your Delhi–Mumbai flight."
+        },
+        {
+          "where": "'Yet IndiGo lost 1,879 crore rupees. Third loss in a row.'",
+          "problem": "The loss has no time scope; 'one quarter' appears earlier, but only for fuel.",
+          "fix": "Yet IndiGo lost 1,879 crore rupees from July to September. Its third losing quarter in a row."
+        },
+        {
+          "where": "Hook: 'Still in loss. Why?'",
+          "problem": "'In loss' sounds awkward said aloud and weakens the contrast.",
+          "fix": "IndiGo earns 34% more per km from you. Still losing money. Why?"
+        }
+      ],
+      "rounds": [
+        {
+          "at": "2026-11-22T14:33:12.771Z",
+          "kind": "drafts",
+          "scores": [
+            {
+              "hook": 8,
+              "story": 7,
+              "clarity": 7
+            },
+            {
+              "hook": 7,
+              "story": 5,
+              "clarity": 6
+            }
+          ],
+          "picked": 1
+        },
+        {
+          "at": "2026-11-22T14:34:40.446Z",
+          "kind": "rewrite 1",
+          "scores": [
+            {
+              "hook": 7,
+              "story": 7,
+              "clarity": 6
+            }
+          ],
+          "kept": false
+        }
+      ],
+      "alternative": {
+        "angle": "Open on the viewer's own fare: you pay 34% more per km, yet IndiGo says you still aren't covering its fuel bill, and the rupee makes it worse",
+        "title": "You pay 34% more per km on IndiGo. It says that's not enough",
+        "scores": {
+          "hook": 7,
+          "story": 5,
+          "clarity": 6
+        }
+      }
+    },
+    "status": "done",
+    "model": "default",
+    "requestedAt": "2026-11-22T14:30:52.730Z",
+    "writtenAt": "2026-11-22T14:34:40.446Z",
+    "researchVersion": 1
+  },
+  "approval": {
+    "at": "2026-11-22T14:35:00.595Z",
+    "scriptHash": "3572b16f690f",
+    "researchVersion": 1
+  },
+  "jobId": "j20261122-200500"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nodate-amazon-bee-ambient-ai-memory",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Amazon Bee ambient AI memory",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Consumer AI / Wearables",
+    "hook": "AI aapki life yaad rakhe… helpful ya creepy?",
+    "mystery": "What happens when a personal AI remembers everyday conversations?",
+    "viral": "AI + privacy + curiosity",
+    "why": "Personal context may improve assistance",
+    "angle": "Always-on memory changes consent expectations",
+    "numbers": "",
+    "companies": "",
+    "visual": "Wearable → memory timeline",
+    "source1": "Prior Consumer Tech Radar",
+    "source2": "",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ab868b34d236",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

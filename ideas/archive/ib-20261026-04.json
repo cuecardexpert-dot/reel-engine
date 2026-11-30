@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261026-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-26",
+    "story": "Carlsberg India sold less beer revenue but made 22% more profit ahead of its IPO",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Consumer Business Economics",
+    "hook": "Carlsberg India ka revenue 2.2% gira. Normally profit bhi pressure mein hona chahiye. But FY26 profit 22% badhkar ₹534.5 crore ho gaya. Less revenue se more profit kaise?",
+    "mystery": "How can a consumer company report lower revenue yet substantially higher profit—and what changed below the sales line?",
+    "viral": "Tuborg/Carlsberg familiarity + revenue-down/profit-up contradiction + IPO timing + hidden cost structure",
+    "why": "FY26 revenue fell 2.2% to ₹8,708.8 crore while profit rose 22% to ₹534.51 crore. Total expenses fell 4%; reported excise-duty expense fell about 12%, while sales-promotion spend rose 42.6% to ₹848.71 crore. Carlsberg India has SEBI approval for a proposed IPO.",
+    "angle": "Revenue growth is not the same as profit growth. Taxes/excise, product mix, operating costs and promotion can move differently; a company can become more profitable even with slightly lower sales if costs fall faster.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Beer bottle → revenue -2.2% → profit +22% → expense stack -4% → excise line -12% → sales promotion +42.6% → IPO bell",
+    "source1": "",
+    "source2": "",
+    "caveats": "Do not attribute the profit increase solely to excise without fuller financial statements; use it as a cost-structure investigation.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "5a958df4255c",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.173Z",
+  "sheet": {
+    "id": "IB-20261026-04",
+    "row": 104,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 28 words"
+    ]
+  }
+}

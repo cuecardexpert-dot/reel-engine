@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261121-08",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-20",
+    "story": "Paytm Singapore plans ₹200 crore investment including 19.1% CardUp stake",
+    "verdict": "MAYBE",
+    "priority": "WATCH",
+    "score": 88,
+    "type": "story",
+    "category": "Strategic Bet / Fintech",
+    "hook": "Paytm Singapore ₹200 crore invest karega, aur 19.1% CardUp stake lega; India ke bahar kyun?",
+    "mystery": "Why is Paytm expanding into Southeast Asian business payments?",
+    "viral": "Unexpected international fintech expansion",
+    "why": "Indian fintechs may seek paid merchant services beyond domestic UPI.",
+    "angle": "Diversification may open monetisation in cross-border business payment workflows.",
+    "numbers": "Nov 2026: up to ₹200 crore planned investment; Nov 2026: approximately ₹162 crore initial investment; Nov 2026: 19.1% CardUp stake",
+    "companies": "Paytm, Funding Societies, CardUp",
+    "visual": "UPI screen transitions to B2B invoice flow",
+    "source1": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-coal-india-ashoka-buildcon-signature-global-voltas-paytm-dilip-buildcon-atul-iifl-capital-services-in-focus-on-20-november-14085227.html",
+    "source2": "",
+    "caveats": "Approved investment; future economics and completion unconfirmed.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-08",
+    "row": 236,
+    "missing": true
+  },
+  "hash": "f5dceff410b6",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.349Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

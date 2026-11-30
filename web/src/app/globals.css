@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+/* Dark mode follows a `dark` class on <html> (set before paint by the script in layout.tsx). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Semantic colours. Components use these, never raw white/zinc, so both modes work.
+     The reels carry the colour; the chrome stays neutral. */
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-fg: var(--fg);
+  --color-fg-2: var(--fg-2);
+  --color-fg-3: var(--fg-3);
+  --color-fg-4: var(--fg-4);
+  --color-fg-5: var(--fg-5);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fill: var(--fill);
+  --color-fill-strong: var(--fill-strong);
+}
+
+:root {
+  color-scheme: light;
+  --canvas: #f7f7f5;
+  --surface: #ffffff;
+  --raised: #f1f1ef;
+  --fg: #0b0b0c;
+  --fg-2: #33333a;
+  --fg-3: #55555e;
+  --fg-4: #75757f;
+  --fg-5: #a3a3ab;
+  --line: rgba(10, 10, 20, 0.085);
+  --line-strong: rgba(10, 10, 20, 0.2);
+  --fill: rgba(10, 10, 20, 0.045);
+  --fill-strong: rgba(10, 10, 20, 0.09);
+  --shimmer: rgba(10, 10, 20, 0.05);
+  --focus: rgba(10, 10, 20, 0.55);
+  --scroll: rgba(10, 10, 20, 0.15);
+  --elev: 0 1px 2px rgba(10, 10, 20, 0.04), 0 8px 24px -12px rgba(10, 10, 20, 0.12);
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: #050506;
+  --surface: #0e0e11;
+  --raised: #16161a;
+  --fg: #f4f4f5;
+  --fg-2: #d4d4d8;
+  --fg-3: #a1a1aa;
+  --fg-4: #75757f;
+  --fg-5: #55555d;
+  --line: rgba(255, 255, 255, 0.075);
+  --line-strong: rgba(255, 255, 255, 0.2);
+  --fill: rgba(255, 255, 255, 0.05);
+  --fill-strong: rgba(255, 255, 255, 0.1);
+  --shimmer: rgba(255, 255, 255, 0.05);
+  --focus: rgba(255, 255, 255, 0.6);
+  --scroll: rgba(255, 255, 255, 0.1);
+  --elev: none;
+}
+
+html {
+  background: var(--canvas);
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.2s ease;
+}
+
+/* Display type: tight, confident sans. */
+.display {
+  letter-spacing: -0.035em;
+  font-weight: 600;
+}
+
+/* Premium panels: hairline border, a faint top sheen in dark mode. */
+.panel {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--elev);
+}
+.dark .panel { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.028), transparent 140px); }
+/* Comfortable reading for long research text. */
+.read { line-height: 1.75; text-wrap: pretty; }
+.balance { text-wrap: balance; }
+
+/* Soft lift for cards in light mode; flat in dark. */
+.elev { box-shadow: var(--elev); }
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.shimmer { position: relative; overflow: hidden; }
+.shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 20%, var(--shimmer) 50%, transparent 80%);
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.75); }
+}
+.pulse-dot { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.rise { animation: rise 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll) transparent;
+}
+
+::selection { background: color-mix(in oklab, var(--fg) 18%, transparent); }
+
+/* In the base layer so utilities (e.g. focus-visible:outline-none on inputs inside a framed card) win. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer::after, .pulse-dot, .rise { animation: none; }
+  body { transition: none; }
+}

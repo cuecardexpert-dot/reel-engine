@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261028-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-28",
+    "story": "A transformer maker is spending ₹1,250 crore to manufacture the tiny components hidden inside India's grid expansion",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "story",
+    "category": "Strategic Bet / Power Manufacturing",
+    "hook": "India ko more power lines aur transformers chahiye. But Transformers & Rectifiers ka ₹1,250 crore bet transformer par nahi—transformer ke andar chhupe bushings, insulation aur conductors par hai. Grid boom ka real bottleneck kitna deep hai?",
+    "mystery": "India is spending heavily on transmission and renewables—but what if the bottleneck sits inside transformer bushings, insulation and conductors most consumers have never heard of?",
+    "viral": "₹1,250cr + hidden component reveal + electricity/grid relevance + backward integration + import-dependence angle",
+    "why": "Transformers & Rectifiers India plans three Gujarat plants for high-voltage bushings, pressboard/insulation and continuously transposed conductors, with ₹1,250 crore investment, expected Q1 FY28 operations and company-estimated ₹2,000 crore annual revenue potential.",
+    "angle": "The power-transition value chain goes several layers below solar farms and transmission lines. Vertical integration into critical transformer components can shorten lead times, reduce supply-chain dependence and capture more of the grid capex boom.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Power line → transformer → explode view → bushing/insulation/CTC → ₹1,250cr factories → grid/renewable expansion",
+    "source1": "",
+    "source2": "",
+    "caveats": "₹2,000 crore annual revenue potential is a company estimate; commercial operations are planned, not current.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e6bd3cb33ea4",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.188Z",
+  "sheet": {
+    "id": "IB-20261028-03",
+    "row": 114,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 36 words"
+    ]
+  }
+}

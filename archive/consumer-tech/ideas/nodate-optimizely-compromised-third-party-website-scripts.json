@@ -1,0 +1,49 @@
+{
+  "id": "nodate-optimizely-compromised-third-party-website-scripts",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Optimizely compromised third-party website scripts",
+    "verdict": "MAKE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "Consumer Cybersecurity",
+    "hook": "Trusted website kholne par bhi malicious code chal sakta hai?",
+    "mystery": "How can legitimate websites deliver malicious code without individual breaches?",
+    "viral": "Security paradox + recognizable sites",
+    "why": "Shared website suppliers create invisible risk",
+    "angle": "One third-party dependency can affect many sites",
+    "numbers": "",
+    "companies": "",
+    "visual": "Site → shared script → attack",
+    "source1": "Optimizely incident reporting",
+    "source2": "Reuters",
+    "caveats": "",
+    "notes": "Historical Radar backfill; source details and current factual status not independently reverified.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:33:20.754Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "d49c48f352cb",
+  "importedAt": "2026-11-20T11:33:20.754Z",
+  "updatedAt": "2026-11-20T11:33:20.754Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ib-20261117-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-17",
+    "story": "AirTrunk proposes ₹1.03 lakh crore Andhra AI data centres with up to 1.8 GW capacity—electricity and approvals are the real bottleneck",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 95,
+    "type": "story",
+    "category": "Strategic Bet / Infrastructure",
+    "hook": "₹1 lakh crore se zyada ke AI data centres ka plan hai. Lekin sabse bada challenge chips nahi—1.8 gigawatt electricity hai.",
+    "mystery": "Can India deliver enough power and approvals for a 1.8 GW AI infrastructure proposal?",
+    "viral": "Giant investment number; physical infrastructure constraint; proposal-versus-reality reveal",
+    "why": "AI cloud growth competes for electricity, water and land; Andhra Pradesh economic stakes",
+    "angle": "AI data centre race is an energy infrastructure and grid-planning race, not merely an IT construction boom",
+    "numbers": "",
+    "companies": "",
+    "visual": "1.8 GW electricity comparison, AP map, power-grid and cooling visual",
+    "source1": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-mou-for-18gw-of-data-center-capacity-in-andhra-pradesh-india/",
+    "source2": "https://www.livemint.com/ai/artificial-intelligence/blackstonebacked-airtrunk-proposes-rs-1-03-lakh-crore-investment-in-two-data-centre-campuses-in-andhra-pradesh-11794650870751.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "e04b8c953229",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.304Z",
+  "sheet": {
+    "id": "IB-20261117-03",
+    "row": 204,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 21 words",
+      "Story is 21 words"
+    ]
+  }
+}

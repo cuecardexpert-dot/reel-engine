@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261014-08",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-14",
+    "story": "Hospitals may have to show treatment prices before patients commit",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Regulation / Healthcare Business Mystery",
+    "hook": "Restaurant mein price pehle dikh jata hai. Hospital mein treatment start hone se pehle exact charges kyun nahi? Centre ab states ko rates prominently display karwane ko keh raha hai.",
+    "mystery": "Why can you see a restaurant menu before ordering, but often enter a hospital without knowing what basic services may cost?",
+    "viral": "Universal healthcare relatability + bill anxiety + price-transparency tension + regulation",
+    "why": "The Union Health Ministry has urged states and UTs to ensure clinical establishments prominently display service and facility rates, including clear visibility for patients and attendants.",
+    "angle": "Price transparency could change competition between hospitals, but a posted rate still may not equal a final bill because treatment complexity, tests and length of stay vary.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Restaurant menu → hospital reception → hidden bill → posted rate board → final bill question mark",
+    "source1": "",
+    "source2": "",
+    "caveats": "Do not imply that displayed base rates make final treatment costs predictable; the Reel should preserve that limitation.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "c4f945a5004f",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.067Z",
+  "sheet": {
+    "id": "IB-20261014-08",
+    "row": 23,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 30 words"
+    ]
+  }
+}

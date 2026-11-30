@@ -1,0 +1,411 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-20T15:48:32.632Z",
+      "file": "projects/reel-022/renders/v1-luxe.mp4",
+      "overall": 5.9,
+      "verdict": "don't post",
+      "scores": {
+        "hook": 6,
+        "story": 7,
+        "visuals": 5,
+        "pacing": 5,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Frame 1 shows a frozen pump at ₹95.20, but the loss counter reads a dim -₹6, there's no caption at 0.1 s, and 'Indian Oil' isn't on screen until about 4 s.",
+        "story": "A strong paradox: losing on every litre yet selling more. The refinery reveal is a real twist and the ending is a question to watch. Only the gauge stretch (1:10–1:21) sags.",
+        "visuals": "There is a real ThePrint headline and sources show, but frames at 0:10, 0:19, 0:46 and 1:01 are empty or blurred. Flow diagrams use tiny text and the lower halves are empty.",
+        "pacing": "Dead transition frames at 0:10, 0:19 and 1:01. The gauge holds for about 11 s from 1:10 to 1:21, and the auto-check flags no turn for 17 s from 70 s.",
+        "clarity": "About nine figures are thrown at the viewer (₹28, ₹40, 25%, ₹570 Cr, ₹30,106 Cr, $32.53, $120→$97, ₹28→₹27). Viewers won't hold them all on first watch. Sources are visible, which helps.",
+        "polish": "Captions are clean and inside the safe zone. Source lines and diagram labels are too small to read on a phone. The '₹570 CR A DAY' stamp crowds the pump at 0:43."
+      },
+      "best": [
+        "The paradox spine (losing ₹28 a litre yet selling 25% more, then ₹30,106 Cr profit, then refineries) gives the reel a real reason to watch to the end.",
+        "The S06 ThePrint headline, with the Jio-bp 50 L cap tag, is genuine proof and changes the visual feel."
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:01",
+          "problem": "Frame 1 shows a dim -₹6 counter with no caption. The shock number and the Indian Oil name arrive late.",
+          "fix": "Start the loss counter already at -₹28, full brightness and pulsing. Burn 'Up to ₹28 LOST / litre' and a small Indian Oil logo into the pump from frame 1."
+        },
+        {
+          "where": "0:10 (S03 in), 0:19 (S04 in), 0:46 (S08 in), 1:01 (S11 in)",
+          "problem": "Transitions fade through empty or blurred frames, so the screen goes dead for about a second four times.",
+          "fix": "Replace the fades with hard cuts or whip-pans so each scene enters already filled. Draw the S08 bar fill and stat cards in the first 10 frames."
+        },
+        {
+          "where": "S12 / 1:10–1:21",
+          "problem": "One gauge holds for about 11 s while the most important nuance (diesel loss ₹28→₹27 because world diesel stayed high) is only told in a caption.",
+          "fix": "Split S12 at 'Why?' and cut to a second graphic: a crude vs diesel crack line chart, or a BeforeAfter card for ₹28→₹27, so the reason is shown on screen."
+        }
+      ],
+      "oneLine": "A smart story and a real twist, but dead transition frames, tiny diagram text and a gauge that overstays drop it from post-ready to almost there.",
+      "costUsd": 0.26453760000000004,
+      "frames": "projects/reel-022/review/v1/frames.jpg"
+    },
+    {
+      "version": 2,
+      "at": "2026-11-20T16:02:24.954Z",
+      "file": "projects/reel-022/renders/v2-luxe.mp4",
+      "overall": 6.1,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 6,
+        "story": 7,
+        "visuals": 6,
+        "pacing": 5,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Unchanged. Frame 1 is still a dim pump showing -₹6, with no caption and no Indian Oil name. The ₹28 shock only lands around 1 s.",
+        "story": "Unchanged spine. The paradox of losing per litre while selling more still pulls, the refinery twist lands, and it ends on a who-pays question.",
+        "visuals": "The empty frames at 0:10, 0:19, 0:46 and 1:01 now have content, and the flow cards at 0:28 and 0:52 are richer. The lower halves are still empty at 0:10–0:25 and 1:10–1:25.",
+        "pacing": "Dead transitions are fixed, but the gauge now holds for about 15 s (1:10–1:25) with only the needle moving. At 92 s the reel is far over the 65 s target.",
+        "clarity": "About nine figures are still thrown at the viewer. ₹28→₹27 is now on the gauge, which adds one more number, but the 'why' is still only in a caption.",
+        "polish": "Captions are clean and inside the safe zone. Source lines are still too small to read on a phone. The '₹570 CR A DAY' stamp still crowds the pump at 0:43."
+      },
+      "best": [
+        "The paradox (losing per litre yet selling 25% more) followed by the refinery-margin twist at 0:55–1:07 is a strong story engine",
+        "The real ThePrint headline with highlighted 'cap diesel sales' plus sales-cap stamps at 0:31–0:37 is proper proof"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:01",
+          "problem": "The fix asked for in v1 was not applied. Frame 1 still shows a dim -₹6 counter, no caption, and no company name.",
+          "fix": "Start the counter at -₹28, full brightness and pulsing, from frame 0. Burn in the caption 'Up to ₹28 LOST / litre' and a small Indian Oil logo on the pump at 0.0 s."
+        },
+        {
+          "where": "S12 / 1:10–1:25",
+          "problem": "One gauge holds for about 15 s, which is longer than in v1. The ₹28→₹27 'why' is a tiny label, not a graphic.",
+          "fix": "Cut at 'Why?' (about 1:19) to a BeforeAfter card: crude $120→$97 next to diesel loss ₹28→₹27, labelled 'world diesel stayed high'. Cap the gauge at 6 s."
+        },
+        {
+          "where": "Whole reel / 92 s",
+          "problem": "It runs about 27 s over the 45–65 s target, and repeated beats (pump revisit at 0:40, three refinery-flow frames, a 6 s end card) pad it.",
+          "fix": "Trim to about 65 s. Merge S03 into S02, cut the 0:40 pump revisit into the ₹570 Cr beat, shorten the 1:01–1:09 flow hold and the 1:28 end card to 3 s, and drop the ICRA/HPCL side figures."
+        }
+      ],
+      "oneLine": "The dead frames are fixed, but it still opens on a dim -₹6 and drags for 92 seconds, so most people will scroll before the twist.",
+      "changes": {
+        "better": [
+          "0:10 and 0:19 transitions now enter filled (+8.7% counter, pump card) instead of dark blur",
+          "0:46 profit bars and stat cards drawn immediately instead of an empty frame",
+          "1:01 refinery flow is crisp and readable, no blurred entry",
+          "0:28 and 0:52 flow diagrams now carry values (₹40/L, $120, -₹28/L) instead of near-empty boxes"
+        ],
+        "worse": [
+          "Gauge hold grew from about 11 s to about 15 s (1:10–1:25) instead of being split",
+          "Runtime grew from about 87 s to 92 s, further over the length target",
+          "Hook frame at 0:00.1 is unchanged despite being the top fix"
+        ]
+      },
+      "comparedTo": 1,
+      "costUsd": 0.21945460000000003,
+      "frames": "projects/reel-022/review/v2/frames.jpg"
+    },
+    {
+      "version": 3,
+      "at": "2026-11-20T16:26:41.078Z",
+      "file": "projects/reel-022/renders/v3-luxe.mp4",
+      "overall": 6.5,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "visuals": 6,
+        "pacing": 6,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Fixed: frame 1 now shows -₹28 at full brightness, a burned-in 'LOST / litre' label and the Indian Oil logo. There's still no question or 'your' stake on screen, and the pump sits static for 4 s.",
+        "story": "Same strong paradox → refinery twist → 'who pays' ending. It's tighter at 65 s, but the open loop ('who's paying?') is never asked on screen early.",
+        "visuals": "Lower halves are still empty at 0:10–0:16 and 0:28–0:33. 0:13 shows 'VS' with nothing to compare. The same flow card returns four times from 0:37 to 0:51.",
+        "pacing": "Length is fixed (92 → 65 s), the gauge holds about 3 s and the pump revisit is gone. The flow card still dominates 0:37–0:51 with small builds.",
+        "clarity": "The 'why' is now a graphic (0:55), but it adds -19%/-4%. Still about 20 figures, and a ₹561 counter frame next to ₹570 reads like two numbers.",
+        "polish": "The ₹570 stamp no longer crowds the pump. Source lines are still unreadable on a phone. The 0:55 card's crude row is faint grey, and 1:01 looks washed out mid-transition."
+      },
+      "best": [
+        "Hook frame now carries the shock: -₹28 LOST / litre, Indian Oil logo, FROZEN tag, from 0.0 s",
+        "The refinery-margin twist (BPCL $10.78 → $32.53, ~3×) feeding the flow card is a real 'aha' with proof"
+      ],
+      "fixes": [
+        {
+          "where": "S01 / 0:00–0:04",
+          "problem": "The shock is there, but nothing asks the question or tells the viewer it's their diesel. The pump holds unchanged for 4 s.",
+          "fix": "Add a top headline from frame 0: 'Your diesel: frozen. Who pays ₹28/L?' Pop 'SALES UP ▲' by 1.5 s, and cut to the step chart by 3 s."
+        },
+        {
+          "where": "S04–S05 / 0:10–0:33",
+          "problem": "Big empty space below each card: the +25.4% card, the lone 'VS' at 0:13 and the ₹561/₹570 counter. The 0:28 counter frame shows a different number (₹561).",
+          "fix": "Build the ₹95.20 vs ₹40/L compare as one complete card at once (no lone VS). Under +25.4% and ₹570 Cr, add a mini bar or pump-litres stack to fill to the caption line. Start the counter at ₹570, or hide it until it lands."
+        },
+        {
+          "where": "S08–S10 / 0:37–0:51",
+          "problem": "The same refinery flow card appears at 0:37, 0:40, 0:46 and 0:49. The source lines and the 0:55 BeforeAfter text are too small or faint to read on a phone.",
+          "fix": "Show the flow card once (0:37–0:42), cut to the margin chart, then return for a single 3 s reveal of '+$32 covers -₹28'. Raise source text to at least 22 px and make the crude row on the 0:55 card full contrast."
+        }
+      ],
+      "oneLine": "Finally a hook that hits and a sane length, but the middle still recycles one flow card and leaves half the screen empty.",
+      "changes": {
+        "better": [
+          "S01 0:00: -₹28 at full brightness from frame 0, with a burned-in caption and Indian Oil logo (was a dim -₹6)",
+          "Length 92 → 65 s: the pump revisit, ICRA side figures and long end card are gone",
+          "Gauge at 0:52 now holds about 3 s and cuts to a ₹28→₹27 BeforeAfter card at 0:55 (was a 15 s hold)",
+          "The ₹570 Cr stamp no longer crowds the pump (0:31 is now its own card)"
+        ],
+        "worse": [
+          "0:55 BeforeAfter adds two more figures (-19%, -4%) in faint, small text",
+          "0:13 now shows a lone 'VS' with nothing to compare until 0:16"
+        ]
+      },
+      "comparedTo": 2,
+      "costUsd": 0.2835168,
+      "frames": "projects/reel-022/review/v3/frames.jpg"
+    },
+    {
+      "version": 4,
+      "at": "2026-11-21T17:08:26.292Z",
+      "file": "projects/reel-022/renders/v4-luxe.mp4",
+      "overall": 7.1,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Frame 1 now has 'Your diesel: frozen. Who pays ₹28/L?', -₹28, the Indian Oil logo, and SALES UP by 2 s. The pump still holds for about 5 s with no cut.",
+        "story": "The paradox, refinery twist and 'who pays' ending still hold, and the loop is asked on screen at 0:00. The May step chart is gone, so 'frozen since May' has no picture.",
+        "visuals": "0:10, 0:13 and 0:28 are now full, complete cards. 0:07 is nearly blank: empty bars and a lone 'May.'. Space below the cards is still empty at 0:16, 0:22 and 0:46.",
+        "pacing": "62 s, and the flow card now appears twice instead of four times; the margin chart breaks it up. The pump still holds 0:00–0:05. 0:52–0:58 is one card with small builds.",
+        "clarity": "The ₹561/₹570 clash is gone and the counter lands on ₹570. There are still about 20 figures, and -19%/-4% at 0:55 adds math the voice already covers.",
+        "polish": "The crude row is now full contrast and 1:01 is no longer washed out. Source lines are still tiny on a phone. 0:25 catches the ₹570 card blurred mid-transition."
+      },
+      "best": [
+        "The hook frame now carries the stake, the number, the brand and the question all at once: 'Your diesel: frozen. Who pays ₹28/L?' over a FROZEN pump",
+        "The 0:37 → 0:40 → 0:46 arc (crude $120 → refinery margin tripled → '+$32 covers -₹28') is a clear, premium explanation of the twist"
+      ],
+      "fixes": [
+        {
+          "where": "S02 / 0:05–0:09",
+          "problem": "The frame after the hook is almost empty: two unfilled bars, a source line and a lone 'May.' caption. The v3 'four hikes in May' step chart was dropped.",
+          "fix": "Bring back the May step chart (₹87.67 → ₹95.20 with a FROZEN flag) for 0:05–0:08, or have the diesel-sold bars fully drawn by the first frame of the scene. Never open a scene on empty bars."
+        },
+        {
+          "where": "S01 / 0:00–0:05",
+          "problem": "The pump graphic holds for about 5 s. The only changes are SALES UP and a stamp, so it feels static right where swipes happen.",
+          "fix": "Pop 'WHY SELL MORE?' at 2.5 s and cut away by 3.5 s. Add a quick punch-in on -₹28 at 1.5 s so the frame moves inside the first 2 s."
+        },
+        {
+          "where": "All source lines (0:00, 0:10, 0:22, 0:28, 0:52)",
+          "problem": "Source text is still about 12 px and unreadable on a phone, despite the last fix. Lower halves are empty at 0:16, 0:22 and 0:46.",
+          "fix": "Raise source text to at least 22 px at 70% opacity. Scale the 0:22 ThePrint card to about 85% width. Move the 0:16 and 0:46 cards down so they end just above the caption line."
+        }
+      ],
+      "oneLine": "Finally a hook that asks the question, and the middle is tighter, but a blank frame at 0:07 and tiny sources still make it feel unfinished.",
+      "changes": {
+        "better": [
+          "Hook 0:00: the on-screen headline 'Your diesel: frozen. Who pays ₹28/L?' and SALES UP by 2 s",
+          "0:13: ₹95.20 vs +₹40/L is built as one complete card, with no lone VS",
+          "0:10: bars under +25.4% fill the empty space",
+          "0:28–0:31: the counter lands on ₹570 with litres-vs-loss bars, so the ₹561 frame is gone",
+          "0:37–0:46: the flow card shows twice, not four times, with the margin chart in between",
+          "0:55: the crude row is full contrast, and a 'WORLD DIESEL STAYED HIGH' stamp is added",
+          "Length 65 → 62 s; 1:01 is no longer washed out"
+        ],
+        "worse": [
+          "0:07: the May step chart was replaced by a nearly empty frame with unfilled bars",
+          "0:25: a blurred mid-transition ₹570 frame"
+        ]
+      },
+      "comparedTo": 3,
+      "costUsd": 0.3100106,
+      "frames": "projects/reel-022/review/v4/frames.jpg"
+    },
+    {
+      "version": 5,
+      "at": "2026-11-21T17:35:35.752Z",
+      "file": "projects/reel-022/renders/v5-luxe.mp4",
+      "overall": 7.1,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Frame 1 is unchanged and strong: the hook line, ₹28 loss, Indian Oil logo and frozen 95.20. A punch-in by 2 s and a cut by about 3.5 s now add motion.",
+        "story": "The May step chart at 0:04–0:07 gives 'frozen since May' a picture. The paradox, refinery twist and 'who pays' ending hold. The middle still stacks card after card.",
+        "visuals": "0:07 is fixed. Empty space is still under the cards at 0:16, 0:22 and 0:46. The bars at 0:52 open empty again. The step chart's top third is bare.",
+        "pacing": "The pump now cuts away by 0:04, which fixes the hold. 0:52–0:58 is still one card with small builds, and the end card holds 0:59–1:02.",
+        "clarity": "Adding ₹87.67, ₹90.67, ₹91.50, ₹92.49 and ₹95.20 makes the figure count worse. On a phone only ₹95.20 matters. -19%/-4% at 0:55 is still extra math.",
+        "polish": "The ₹90.67 and ₹91.50 labels overlap on the step chart. The 0:25 ₹570 card is still blurred. Source lines are only slightly bigger, and the ThePrint source is still tiny."
+      },
+      "best": [
+        "Frame 1 hook: the frozen pump showing 95.20, -₹28 and the question on screen, with motion by 2 s",
+        "Refinery twist at 0:37–0:46: the margin tripled to $32.53 and covers the -₹28, a real reveal"
+      ],
+      "fixes": [
+        {
+          "where": "S02 / 0:04–0:08",
+          "problem": "Step-chart labels ₹90.67 and ₹91.50 overlap, the chart sits in the top half, and four intermediate prices add noise.",
+          "fix": "Show only ₹87.67 (start) and ₹95.20 (end) as labels, with the steps as unlabeled dots. Scale the chart to about 85% width and center it vertically above the caption."
+        },
+        {
+          "where": "S06 0:22, S04 0:16, S11 0:46, S13 0:52",
+          "problem": "Empty lower halves remain. The 0:22 ThePrint card is small, and the 0:52 'fall since October' bars open unfilled.",
+          "fix": "Scale the ThePrint card to about 85% width and center it. Move the 0:16 and 0:46 stacks down so they end just above the caption line. Draw the 0:52 bars fully on the scene's first frame."
+        },
+        {
+          "where": "S13–S14 / 0:52–0:58 and S07 / 0:25",
+          "problem": "Six seconds on one crude/loss card with small builds, and -19%/-4% repeats the voice. The ₹570 card is still caught blurred mid-transition.",
+          "fix": "Split S13 into two beats: '$120 → $97' full-screen, then a cut to '-₹28 → -₹27 BARELY MOVED'. Drop the -19%/-4% bars. Shorten the ₹570 blur-in to 6 frames so it is sharp by 0:24."
+        }
+      ],
+      "oneLine": "Strong hook and a real twist, but the middle is still a run of half-empty cards with too many numbers to read.",
+      "changes": {
+        "better": [
+          "0:04–0:07: the 'four hikes, then nothing' step chart with the FROZEN SINCE 25 MAY stamp replaces v4's nearly blank 0:07",
+          "0:00–0:04: the pump now punches in by 2 s and cuts away by 0:04 instead of holding 5 s",
+          "Hook source line is slightly larger and cleaner"
+        ],
+        "worse": [
+          "0:04–0:07: the step chart adds five more prices and overlapping ₹90.67/₹91.50 labels",
+          "The 'WHY SELL MORE?' stamp is gone from the hook; the question now lives only in the 'Why?' caption"
+        ]
+      },
+      "comparedTo": 4,
+      "costUsd": 0.27680520000000003,
+      "frames": "projects/reel-022/review/v5/frames.jpg"
+    },
+    {
+      "version": 6,
+      "at": "2026-11-21T17:54:33.513Z",
+      "file": "projects/reel-022/renders/v6-luxe.mp4",
+      "overall": 7.3,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 7,
+        "polish": 7
+      },
+      "notes": {
+        "hook": "The hook is unchanged and still strong. Frame 1 shows the 'who pays ₹28/L?' line, the frozen 95.20, the Indian Oil logo and the -₹28. A punch-in comes by 2 s.",
+        "story": "The story spine is unchanged: frozen price, a sales surge, refinery profits covering pump losses, a 'who pays' ending. The middle still runs card after card with no human moment.",
+        "visuals": "0:52 and 0:55 are now small boxes floating in a mostly empty frame. Bare lower halves remain at 0:04–0:07, 0:16, 0:22 and 0:46. The bars at 0:25 open empty.",
+        "pacing": "The crude and loss beat is now two cuts (0:52, 0:55), which reads better. The end card still holds from 0:59 to 1:02 with almost no motion.",
+        "clarity": "The step chart now shows only ₹87.67 → ₹95.20, and -19%/-4% is gone. On a phone the numbers now read: ₹28, +25%, ₹40, ₹570 Cr, $120 → $97.",
+        "polish": "The step-chart label overlap and the blurred ₹570 at 0:25 are both fixed. Source lines are still tiny, especially the ThePrint credit at 0:22."
+      },
+      "best": [
+        "Frame 1 already shows the whole hook: the frozen 95.20, the -₹28 loss, the Indian Oil logo and 'who pays' on screen.",
+        "The refinery-profit twist (0:37–0:46, $10.78 → $32.53, 'margin tripled') is a real reveal, backed by sourced numbers."
+      ],
+      "fixes": [
+        {
+          "where": "S13–S14 / 0:52–0:58",
+          "problem": "'$120 → $97' and '-₹28 → -₹27' sit in small boxes about 40% of the frame high, with large dead space above and below. They read as placeholders, not reveals.",
+          "fix": "Scale each number to fill about 85% of the width at about 2× the current type size, and center it in the area above the caption. Better: show one chart with crude falling steeply and the diesel loss line staying flat, so the 'barely moved' gap is visible."
+        },
+        {
+          "where": "S02 0:04–0:07, S04 0:16, S06 0:22, S11 0:46",
+          "problem": "The lower 40% above the caption is still empty on all of these. The ThePrint card at 0:22 is still small, and its source text is unreadable.",
+          "fix": "Scale the step chart and the ThePrint card to about 85% width and center them vertically. Move the 0:16 and 0:46 stacks down so they end just above the caption line. Set the ThePrint source line at 28px or more."
+        },
+        {
+          "where": "S15 / 0:59–1:02 and S07 / 0:25",
+          "problem": "The end card holds about 3 s with only a small marker moving. The litres-sold and money-lost bars at 0:25 open empty.",
+          "fix": "On the end card, move the slider toward 'YOU PAY MORE' over the last 2 s with a slow punch-in, or cut the hold to 1.5 s. Draw the 0:25 bars fully by the scene's first frame."
+        }
+      ],
+      "oneLine": "This is a strong story with a real twist and a great first frame, but the back third shrinks into small boxes on empty black, and that's what keeps it under the bar.",
+      "changes": {
+        "better": [
+          "S02 0:04–0:07: only the ₹87.67 and ₹95.20 labels remain, so the overlap and the noise are gone",
+          "S07 0:25: the ₹570 Crore card is now sharp, not caught mid-blur",
+          "S13–S14 0:52–0:58: split into two beats ($120 → $97, then -₹28 → -₹27), the -19%/-4% bars are dropped, and a 'WORLD DIESEL STAYED HIGH' stamp is added"
+        ],
+        "worse": [
+          "S13–S14 0:52–0:58: each beat is now one small box in a mostly empty frame, so the fill is weaker than v5's stacked card"
+        ]
+      },
+      "comparedTo": 5,
+      "costUsd": 0.271901,
+      "frames": "projects/reel-022/review/v6/frames.jpg"
+    },
+    {
+      "version": 7,
+      "at": "2026-11-22T05:25:52.630Z",
+      "file": "projects/reel-022/renders/v7-luxe.mp4",
+      "overall": 7.4,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 8,
+        "polish": 7
+      },
+      "notes": {
+        "hook": "Unchanged and strong. Frame 1 shows the frozen 95.20, −₹28, the Indian Oil logo and 'Who pays ₹28/L?'. The punch-in and 'SALES UP' arrive by 2 s.",
+        "story": "The spine is unchanged: frozen price, a sales surge, refinery profit covering pump losses, then 'who pays'. The middle is still card after card, with no human or consumer moment.",
+        "visuals": "S08 and S11 now fill down to the caption line. Bare lower halves remain at 0:04, 0:16, 0:19, and 0:49–0:52, where a small −₹28→−₹27 box floats over empty space.",
+        "pacing": "Tighter, 62→58 s, and the end hold is shorter. The −₹28→−₹27 box still sits about 5 s (0:49–0:54) with only a stamp added. The 0:22 bars still open empty.",
+        "clarity": "Profit now splits into IndianOil/BPCL/HPCL with a total that matches. The misleading cross-unit '+$32 covers −₹28' arrow is gone, and S11 now reads as two honest sides.",
+        "polish": "The ThePrint card at 0:19 still has an unreadable source line. The S13 stamp touches the right edge. Captions are otherwise clean and consistent."
+      },
+      "best": [
+        "The hook frame: frozen pump readout with −₹28 and the 'who pays' question, in motion from frame 1",
+        "S11 'same company, two sides' ($32.53/barrel vs −₹28/litre) makes the mechanism legible without faking a unit conversion"
+      ],
+      "fixes": [
+        {
+          "where": "S13 / 0:49–0:54",
+          "problem": "'−₹28 → −₹27 BARELY MOVED' is still a small box in the top half with dead space below it. It holds about 5 s with only a stamp added, right after the gauge already covered crude.",
+          "fix": "Replace it with one two-line chart: crude falling steeply from $120 to $97, and the diesel loss line staying flat from −₹28 to −₹27. Fill it to about 85% width and down to the caption line. Draw the flat line during the 'barely moved' word."
+        },
+        {
+          "where": "S06 / 0:19, S05 / 0:16, S02 / 0:04",
+          "problem": "The ThePrint proof card is small and its source line can't be read. The 0:16 stack and the 0:04 step chart leave the lower 35–40% above the caption empty.",
+          "fix": "Scale the ThePrint card to about 85% width, center it vertically, and set the source at 28px or more. Stretch the S05 stack and the S02 chart down so they end just above the caption."
+        },
+        {
+          "where": "S07 / 0:22",
+          "problem": "The litres-sold and money-lost bars still open empty, so the scene's first second is a blank chart.",
+          "fix": "Start both bars pre-drawn at about 60%, then grow them to full on 'more litres sold, more money lost', so frame 1 already shows the comparison."
+        }
+      ],
+      "oneLine": "Tighter and more honest than v6, with the same strong hook, but the back third still reads as small boxes on a black screen, and the −₹28 box shows it most.",
+      "changes": {
+        "better": [
+          "Length 62→58 s and a shorter end hold at 0:55–0:58",
+          "S08 0:28: three named company rows, and the ₹30,100 Cr total matches the voice",
+          "S11 0:40: the cross-unit '+$32 covers −₹28' arrow is replaced by an honest two-sided compare that fills the frame",
+          "The separate $120→$97 placeholder box is gone and the gauge at 0:43–0:46 carries the drop"
+        ],
+        "worse": [
+          "S13 −₹28→−₹27 box now holds about 5 s (0:49–0:54) as the only crude-to-diesel payoff, and it's still small with empty space below"
+        ]
+      },
+      "comparedTo": 6,
+      "costUsd": 0.311988,
+      "frames": "projects/reel-022/review/v7/frames.jpg"
+    }
+  ]
+}

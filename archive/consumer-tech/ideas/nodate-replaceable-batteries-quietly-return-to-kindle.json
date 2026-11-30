@@ -1,0 +1,49 @@
+{
+  "id": "nodate-replaceable-batteries-quietly-return-to-kindle",
+  "niche": "consumer-tech",
+  "fields": {
+    "date": "",
+    "story": "Replaceable batteries quietly return to Kindle",
+    "verdict": "MAYBE",
+    "priority": "",
+    "score": null,
+    "type": "",
+    "category": "E-readers / Repairability",
+    "hook": "Years tak gadgets thinner aur harder-to-repair hue. Ab replaceable batteries wapas kyun aa rahi hain?",
+    "mystery": "Why are replaceable batteries returning after years of sealed gadgets?",
+    "viral": "Repairability + regulation + device longevity",
+    "why": "Regulation can push hardware design back toward serviceability without abandoning thinness.",
+    "angle": "Repairability may become a mainstream product feature again.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old sealed device → battery swap → keep device longer",
+    "source1": "The Verge",
+    "source2": "Amazon product/support info",
+    "caveats": "",
+    "notes": "Overlaps Fitbit repairability thesis; better as broader trend Reel.",
+    "followUpOf": "",
+    "contentType": ""
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-20T11:29:00.631Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "149f88eacafd",
+  "importedAt": "2026-11-20T11:29:00.631Z",
+  "updatedAt": "2026-11-20T11:29:00.631Z",
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "No date"
+    ]
+  }
+}

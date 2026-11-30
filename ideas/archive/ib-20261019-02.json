@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261019-02",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-19",
+    "story": "UPI is taking everyday payments, so Visa is moving upmarket toward affluent Indians and cross-border spending",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 97,
+    "type": "versus",
+    "category": "Strategic Bet / Payments",
+    "hook": "UPI ne chai, grocery aur daily payments capture kar liye. Visa ka response UPI ko har jagah fight karna nahi hai—company affluent Indians, travel aur higher-value payments par aur zyada focus kar rahi hai. Why?",
+    "mystery": "If UPI wins the everyday grocery payment, where does a global card network go to keep growing in India?",
+    "viral": "UPI familiarity + Visa global brand + strategic retreat/repositioning + premium cards + overseas travel",
+    "why": "Visa says UPI increasingly dominates low-value everyday payments in India, while it is expanding focus on affluent consumers, cross-border spend, premium products and services beyond interchange.",
+    "angle": "Payment rails may segment rather than produce one winner: UPI can dominate domestic low-value frequency while card networks defend higher-margin niches such as credit, premium rewards and global acceptance.",
+    "numbers": "",
+    "companies": "",
+    "visual": "₹50 UPI chai → grocery QR → Visa card → airport/international trip → premium-services stack",
+    "source1": "",
+    "source2": "",
+    "caveats": "Strategy story based on Visa management comments; do not imply Visa is abandoning mass-market cards.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ad0542d3a160",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.115Z",
+  "sheet": {
+    "id": "IB-20261019-02",
+    "row": 60,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 35 words"
+    ]
+  }
+}

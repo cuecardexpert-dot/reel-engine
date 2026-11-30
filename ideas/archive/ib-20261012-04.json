@@ -1,0 +1,53 @@
+{
+  "id": "ib-20261012-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-12",
+    "story": "India's factory-growth push has a hidden worker-housing problem",
+    "verdict": "MAKE",
+    "priority": "BACKLOG",
+    "score": 92,
+    "type": "explainer",
+    "category": "Hidden Infrastructure / Regulation",
+    "hook": "India factories banana chahta hai. Lekin government ki next manufacturing reform factory ke andar nahi hai. Problem hai—workers rahenge kahan?",
+    "mystery": "Why is housing policy showing up inside a manufacturing-reform programme?",
+    "viral": "Unexpected bottleneck + relatable housing problem + policy mystery + infrastructure angle",
+    "why": "Industrial clusters need affordable worker housing, transport and land-use flexibility—not just factories, roads and power.",
+    "angle": "India's manufacturing bottleneck can sometimes be urban planning rather than manufacturing technology.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Factory construction → worker commute → crowded housing → industrial township map",
+    "source1": "",
+    "source2": "",
+    "caveats": "Strong insight but lower mass-audience recognition; needs a vivid worker commute or factory case to avoid feeling policy-heavy.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "ba647f128543",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.046Z",
+  "sheet": {
+    "id": "IB-20261012-04",
+    "row": 5,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

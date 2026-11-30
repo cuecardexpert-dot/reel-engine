@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261025-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-25",
+    "story": "Adani Green says batteries can act like 'virtual transmission' when solar power cannot get through the grid",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 96,
+    "type": "explainer",
+    "category": "Strategic Bet / Energy Storage",
+    "hook": "Transmission line jam hai. Solar plant electricity bana raha hai—but power grid se bahar nahi ja sakti. Adani Green ka answer: battery ko 'virtual transmission' banao. Battery wire ka kaam kaise kar sakti hai?",
+    "mystery": "How can a battery substitute for a transmission line when India's solar farms are producing more power than the grid can move?",
+    "viral": "Solar-curtailment puzzle + battery visual + Adani + hidden grid economics + satisfying technical reveal",
+    "why": "Adani Green says batteries at Khavda can store renewable output when transmission is constrained and release it later; management said Q2 EBITDA could have approached ₹9,000 crore versus ₹8,276 crore without curtailment. It targets more than 10 GWh BESS in FY27 and 50 GWh over five years.",
+    "angle": "Storage can monetise two bottlenecks at once: time-shift cheap daytime solar into expensive evening hours and temporarily absorb energy when transmission capacity is unavailable, reducing curtailment losses.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Solar farm → congested transmission line → battery fills → line frees later → battery discharges → lost EBITDA counter",
+    "source1": "",
+    "source2": "",
+    "caveats": "FOLLOW-UP-adjacent to Oct 14 solar curtailment, but new thesis is the commercial storage solution and 'virtual transmission' mechanism, not the original coal-vs-solar contradiction.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "5c25b5cb6257",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.164Z",
+  "sheet": {
+    "id": "IB-20261025-04",
+    "row": 98,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 34 words"
+    ]
+  }
+}

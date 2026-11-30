@@ -1,0 +1,54 @@
+{
+  "id": "ib-20261025-05",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-25",
+    "story": "GST reform targets a hidden reason businesses get notices: mismatched returns account for nearly 80% of them",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Business Mystery / Tax Infrastructure",
+    "hook": "GST notice aaya toh instinct hota hai tax problem hui. But officials say nearly 80% notices ka source return mismatches hain. November 1 se draft returns public feedback ke liye aa rahe hain. Government tax enforcement ko form-design problem ki tarah kyun treat kar rahi hai?",
+    "mystery": "Why do so many GST notices come from mismatched data rather than deliberate tax evasion—and can redesigning the return system remove the problem upstream?",
+    "viral": "Small-business pain + 80% shock + tax-notice anxiety + system redesign + fraud-vs-error distinction",
+    "why": "GST process reforms will roll out in phases; draft returns are due for public comments from Nov 1. Officials say mismatches account for nearly 80% of notices, while reforms also target registration, refunds and stronger invoice/ITC integrity.",
+    "angle": "Better tax compliance can come from redesigning data flows so supplier tax payment, recipient credit and invoice matching reconcile automatically—reducing both fraud opportunities and accidental disputes.",
+    "numbers": "",
+    "companies": "",
+    "visual": "GST invoice → two returns mismatch → notice avalanche '80%' → redesigned draft return → auto-match → fewer notices",
+    "source1": "",
+    "source2": "",
+    "caveats": "Implementation is phased; draft returns are for public feedback, not all reforms becoming mandatory on Nov 1.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "2c201e54b0ea",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.166Z",
+  "sheet": {
+    "id": "IB-20261025-05",
+    "row": 99,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 46 words"
+    ]
+  }
+}

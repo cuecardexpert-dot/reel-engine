@@ -1,0 +1,53 @@
+{
+  "id": "ib-20261013-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-10-13",
+    "story": "FSSAI wants quick-commerce apps to show expiry details before you order",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Regulation / Consumer Business Mystery",
+    "hook": "Blinkit se food 10 minute mein aa jata hai. Lekin order karne se pehle exact expiry date aapko dikhti hai?",
+    "mystery": "Why can you inspect an expiry date in a physical store but often not know the exact batch or expiry before buying food online?",
+    "viral": "Blinkit/Instamart relatability + food safety + consumer-rights tension + hidden dark-store layer",
+    "why": "FSSAI is considering rules requiring online food listings to disclose manufacturing date, expiry date and batch number, and has started inspecting dark stores and cloud kitchens.",
+    "angle": "Quick commerce turned the app screen into the supermarket shelf; regulation may now force platforms to carry more of the disclosure and accountability that physical retail already faces.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Quick-commerce product card → missing expiry → dark store → regulator inspection → redesigned listing with dates",
+    "source1": "",
+    "source2": "",
+    "caveats": "Proposal-stage regulation can change; script must clearly distinguish what is proposed from what is already mandatory.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "045946dd5e67",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.050Z",
+  "sheet": {
+    "id": "IB-20261013-03",
+    "row": 9,
+    "missing": true
+  },
+  "check": {
+    "state": "enrich",
+    "reasons": [
+      "No source link"
+    ],
+    "notes": [
+      "No key numbers",
+      "No companies"
+    ]
+  }
+}

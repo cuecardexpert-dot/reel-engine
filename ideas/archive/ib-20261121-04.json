@@ -1,0 +1,48 @@
+{
+  "id": "ib-20261121-04",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-19",
+    "story": "GlobalFoundries invests $10 million in Cyient Semiconductors at $490 million pre-money valuation",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "story",
+    "category": "Strategic Bet / Semiconductors",
+    "hook": "GlobalFoundries ne Cyient mein $10 million lagaye; bina chip factory ke semiconductor business kaise badhega?",
+    "mystery": "Why would a chip foundry invest in an Indian custom-chip design firm?",
+    "viral": "Chip business beyond fabs",
+    "why": "Indian semiconductor growth can come from design and manufacturing partnerships.",
+    "angle": "ASIC engineering and wafer-supply access can be complementary advantages.",
+    "numbers": "Nov 2026: $10 million strategic investment; Nov 2026: $490 million pre-money valuation; Nov 2026: $510 million combined post-money valuation",
+    "companies": "GlobalFoundries, Cyient Semiconductors",
+    "visual": "ASIC design connects to global foundry",
+    "source1": "https://images.moneycontrol.com/backends/livefeed_pdf/Nov2026/19112026_4.pdf",
+    "source2": "",
+    "caveats": "Approved investment; combined valuation includes other financing.",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "BREAKING"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-21T16:49:26.001Z"
+    }
+  ],
+  "source": "sheet",
+  "sheet": {
+    "id": "IB-20261121-04",
+    "row": 232,
+    "missing": true
+  },
+  "hash": "73e8d478212d",
+  "importedAt": "2026-11-21T16:49:26.001Z",
+  "updatedAt": "2026-11-22T11:43:20.341Z",
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": []
+  }
+}

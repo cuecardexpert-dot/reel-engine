@@ -1,0 +1,52 @@
+{
+  "id": "ib-20261115-03",
+  "niche": "indian-business",
+  "fields": {
+    "date": "2026-11-15",
+    "story": "India bans exporting battery black mass to keep lithium, nickel and cobalt recovery at home",
+    "verdict": "MAKE",
+    "priority": "THIS WEEK",
+    "score": 94,
+    "type": "explainer",
+    "category": "Strategic Bet / Critical Minerals",
+    "hook": "Purani EV battery ka kachra India ab export nahi karne dega. Kyunki uss black powder mein future batteries ke valuable metals chhupe hain.",
+    "mystery": "Why would India ban exporting battery waste when it wants to become a global EV and battery hub?",
+    "viral": "Trash-to-treasure reveal + EV relevance + China-dependence angle + industrial strategy",
+    "why": "DGFT Notification 49/2026-27 dated Nov 10 prohibits exports under code 85491400; domestic critical mineral recovery capacity remains limited.",
+    "angle": "India is trying to retain feedstock for a domestic recycling and refining industry, but an export ban alone does not create recovery technology or capacity.",
+    "numbers": "",
+    "companies": "",
+    "visual": "Old EV battery → shredded black mass → lithium/nickel/cobalt → export gate closed → refinery",
+    "source1": "https://sjexim.services/wp-content/uploads/2026/11/Notification-No.-49-of-2026-2027.pdf",
+    "source2": "https://www.business-standard.com/economy/news/centre-bans-export-of-battery-waste-including-lithium-ion-black-mass-126111100415_1.html",
+    "caveats": "",
+    "notes": "",
+    "followUpOf": "",
+    "contentType": "ANALYSIS"
+  },
+  "stage": "idea",
+  "history": [
+    {
+      "stage": "idea",
+      "at": "2026-11-19T17:54:04.200Z"
+    }
+  ],
+  "source": "sheet",
+  "hash": "3e42de5738d1",
+  "importedAt": "2026-11-19T17:54:04.200Z",
+  "updatedAt": "2026-11-22T11:43:20.297Z",
+  "sheet": {
+    "id": "IB-20261115-03",
+    "row": 193,
+    "missing": true
+  },
+  "check": {
+    "state": "ready",
+    "reasons": [],
+    "notes": [
+      "No key numbers",
+      "No companies",
+      "Hook is 23 words"
+    ]
+  }
+}

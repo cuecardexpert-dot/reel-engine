@@ -1,0 +1,172 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "at": "2026-11-22T20:15:16.709Z",
+      "file": "projects/reel-026/renders/v1-paper.mp4",
+      "overall": 6.7,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 7,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 6,
+        "clarity": 6,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Frame 0 lands ₹90 Cr on ₹92 Cr and the question, but the logo is tiny, nothing says what's at stake for the viewer, and the picture stays the same until about 0:05.",
+        "story": "The 'Who beat it?' loop pays off with kirana and Blinkit, and the Future Group detour adds a turn. The 'why' is generic (rent, staff, fee) with no numbers. The photo is LA, not Andheri.",
+        "visuals": "Real proof in S05 and S07 is strong. But S03 uses a Los Angeles photo, S07 at 0:31 and S08 at 0:37 leave big empty bands, and S09's Blinkit row is a tiny thumbnail.",
+        "pacing": "The hook card holds from 0:00 to about 0:05 with only a stamp added. S09 holds one layout from 0:43 to 0:51, and the only change is a red bar at 0:49.",
+        "clarity": "S04 shows '6 OPEN · 30 SEP 2026' while the voice says the last 31 were gone. The 63-store peak is said but never shown. The cost figures are only 'analyst view' with no numbers.",
+        "polish": "'Andheri East' is ghosted over the photo at 0:13. Photo credits at the top of S03 and S09 are tiny and clipped. S09 subtext like 'next door · no brand fee' is too small to read."
+      },
+      "best": [
+        "S05 at 0:25: the real Seven & i spokesperson quote with the date and the 'NO REASON GIVEN' stamp is genuine proof and builds tension",
+        "S07 at 0:31–0:34: the big '0' followed by the Business Today termination headline is a clean twist backed by a real document"
+      ],
+      "fixes": [
+        {
+          "where": "S04 / 0:19–0:24",
+          "problem": "The waffle grid counts down to '6 OPEN · 30 SEP 2026', which contradicts the line 'the last 31 were gone'. The 63-store peak is spoken but never on screen.",
+          "fix": "Start the grid at 63 (Dec 2025) as the voice says 'sixty-three' and drop to 31 for Mumbai + Pune. Hit '0 OPEN · 30 SEP 2026' in red exactly at 'were gone' and hold it there."
+        },
+        {
+          "where": "S09 / 0:43–0:51",
+          "problem": "The same layout stays up for about 8 s over a dark, blurred kirana photo. The Blinkit row is a small thumbnail with tiny text, so this is a dead stretch at the payoff.",
+          "fix": "Split S09 into three beats of 2–3 s each: the full-frame 'Squeezed from both sides' headline, then a full-frame PhotoStage of the kirana with 'no brand fee', then a full-frame Blinkit/Instamart photo with '10-min delivery'. End on the 'stuck in the middle' bar."
+        },
+        {
+          "where": "S01 / 0:00–0:05 and S03 / 0:13",
+          "problem": "The hook doesn't change for about 5 s, the logo is tiny and the viewer has no stake on screen. S03's 'first store' photo is a Los Angeles 7-Eleven.",
+          "fix": "In S01, enlarge the logo, add a real store photo behind the number by 0:02, and swap 'Who beat it?' for 'Who beat it? Your corner shop.' In S03, use a real Mumbai/Andheri 7-Eleven photo (or a map pin on Andheri East) instead of the LA store, and fix the ghosted 'Andheri East' overlap."
+        }
+      ],
+      "oneLine": "Strong proof and a good loop, but the store count contradicts the voice, the payoff sits frozen for eight seconds, and the 'first Mumbai store' is a photo from LA.",
+      "costUsd": 0.2747884,
+      "frames": "projects/reel-026/review/v1/frames.jpg"
+    },
+    {
+      "version": 2,
+      "at": "2026-11-22T20:27:45.496Z",
+      "file": "projects/reel-026/renders/v2-paper.mp4",
+      "overall": 7.2,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 7,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Frame 0 shows ₹90 Cr, a big logo, a real Pune store and 'Your corner shop'. The photo greys out by 1 s. The bottom third under the source line is empty.",
+        "story": "The loop still pays off with kirana and Blinkit, and the Future Group turn still lands. The 'why' is still rent/staff/fee with no rupee figures. The 0:52 'what to watch' is a tiny thumbnail.",
+        "visuals": "The LA photo is gone and the full-frame kirana and Blinkit photos help. The S03 map is generic, and 0:31, 0:43 and the hook's lower third leave big empty bands.",
+        "pacing": "The hook changes at 1 s and S09 is now three beats (0:43 / 0:46 / 0:49). Still, three host frames in a row at 0:52–0:57 and S08 stays a list for about 6 s.",
+        "clarity": "The grid now goes 63 → 0 at 'were gone', which fixes the contradiction. The cost reasons are still 'analyst view' with no numbers. The S03 pin label is barely readable.",
+        "polish": "The ghosted 'Andheri East' is fixed. The S03 pin label is tiny and sits on the map. The photo credits at the top of 0:46 and 0:49 are clipped. The 0:49 title bar covers the photo."
+      },
+      "best": [
+        "S04 grid drops from a green 63 to an empty 0 at 'were gone': clear and dramatic",
+        "S05 Seven & i quote and S07 Business Today headline are real, readable proof"
+      ],
+      "fixes": [
+        {
+          "where": "S08 / 0:37–0:42",
+          "problem": "The 'why' is a text list (Big-city rent, Staff, Brand fee) with no numbers. It is the weakest part of the payoff and reads as decoration.",
+          "fix": "Replace the list with a full-width bar showing the loss per store, worked out from numbers already on screen: ₹90 Cr lost ÷ ~45 average stores ≈ ₹2 Cr per store per year. Put the per-store sales (~₹2 Cr) next to it, then show rent, staff and fee as stacked segments, labelled as analyst estimates with the source."
+        },
+        {
+          "where": "S03 / 0:13–0:18",
+          "problem": "A whole-India outline with Maharashtra shaded and a tiny 'Andheri East · first store' pin label on top of the map. It is generic, the label can't be read, and the top band is half empty.",
+          "fix": "Zoom the map to Mumbai and pin Andheri East with a 40px+ label placed beside the pin, not on the border. Or use a real Mumbai 7-Eleven PhotoStage with 'Oct 2021 · Andheri East' set big under it."
+        },
+        {
+          "where": "S01 0:00–0:04, S07 0:31, S09 0:43",
+          "problem": "These frames leave big empty bands above the captions: under the source line in the hook, around the lone '0' at 0:31, and under the 'Squeezed' headline at 0:43.",
+          "fix": "Hook: enlarge the store photo to fill down to the captions. S07: put the Future Group logo and a '2019 → 2021' timeline under the 0. S09a: make the Kirana → 7-Eleven ← Quick commerce arrows full-width with logos and photos."
+        }
+      ],
+      "oneLine": "Much tighter than v1: the hook stakes and the store count now land, but the 'why' still has no numbers and a few frames are half empty.",
+      "changes": {
+        "better": [
+          "S01 0:00–0:02: bigger logo, real Pune store photo that greys out by 1 s, 'Your corner shop' stake on screen",
+          "S03 0:13: Los Angeles photo replaced with an India map and Andheri pin; ghosted overlap gone",
+          "S04 0:19–0:22: grid now 63 → 0 at 'were gone', so the contradiction is fixed and the peak is shown",
+          "S09 0:43–0:51: one 8 s hold split into headline, full-frame kirana photo and full-frame Blinkit photo"
+        ],
+        "worse": [
+          "S03 0:13–0:18: the map is generic and its pin label is tiny, so less of a real place than a correct store photo would give",
+          "S09 0:46–0:49: photo credits clipped at the top edge, and the red title bar sits over the Blinkit photo"
+        ]
+      },
+      "comparedTo": 1,
+      "costUsd": 0.30232919999999996,
+      "frames": "projects/reel-026/review/v2/frames.jpg"
+    },
+    {
+      "version": 3,
+      "at": "2026-11-22T20:39:44.466Z",
+      "file": "projects/reel-026/renders/v3-paper.mp4",
+      "overall": 7.3,
+      "verdict": "fix first",
+      "scores": {
+        "hook": 8,
+        "story": 7,
+        "visuals": 7,
+        "pacing": 7,
+        "clarity": 8,
+        "polish": 6
+      },
+      "notes": {
+        "hook": "Same strong frame 0: ₹90 Cr, logo, real Pune store, 'Your corner shop'. The photo is a bit taller, but there is still an empty band under the source line.",
+        "story": "The 'why' is now ₹2 Cr lost per store, which gives the twist a reason. The ending is still a question, and the 2027 Lawson watch item is a small thumbnail.",
+        "visuals": "Mumbai skyline, the 2019→2021 timeline and the kirana/Blinkit photos fill gaps. The skyline is generic, S08 fills only the top third and the S09a photos are small.",
+        "pacing": "Rhythm is unchanged: fast hook, then a 3 s grid flip. 0:52–0:57 still ends on host frames, and S08 is still one static bar for about 6 s.",
+        "clarity": "The cost now has numbers (₹2 Cr sold, ≈₹4 Cr cost, ≈₹2 Cr lost per store) and is labelled as our own maths. 'Oct 2021 · Andheri East' is big and readable.",
+        "polish": "The S03 label problem is gone. New tiny text: S08's mono lines and maths footnote, the S03 kicker on the sky, and S09a's 'no brand fee'. The 0:13/0:46/0:49 credits are clipped at the top."
+      },
+      "best": [
+        "Hook frame 0: ₹90 Cr on ₹92 Cr sales over a real store, with the corner-shop stake, all on screen at 0.1 s",
+        "Grid going from 63 to 0 at 'were gone', then the Seven & i quote, gives a clean proof beat"
+      ],
+      "fixes": [
+        {
+          "where": "S08 / 0:37–0:42",
+          "problem": "The per-store maths is the payoff, but it sits in the top third in small mono text (~20px). The Rent/Staff/Fee segments have no values, and the footnote can't be read.",
+          "fix": "Make it two big full-width bars filling the band: 'Sold ₹2 Cr' and 'Cost ≈ ₹4 Cr' (segments labelled 32px+). Put a red '−₹2 Cr per store, every year' gap under them. Set the source line to 28px bold."
+        },
+        {
+          "where": "S03 / 0:13–0:18",
+          "problem": "A generic night skyline stands in for India's first 7-Eleven. The kicker 'India's first 7-Eleven · run by Reliance' is tiny on a busy sky, and the credit is clipped at the top edge.",
+          "fix": "Use a real photo of a Mumbai 7-Eleven (or the Andheri East store) via photo-fetch. Put the kicker on a solid band at 32px+ and move the credit 40px inside the top safe line."
+        },
+        {
+          "where": "S01 0:00–0:04, S09a 0:43, S09 0:46/0:49",
+          "problem": "The hook still has an empty band between the source line and the captions. S09a's two photos are small, with tiny 'no brand fee' and 'Blinkit' labels. The 0:46/0:49 credits are still clipped at the top.",
+          "fix": "Hook: extend the store photo down to the caption line. S09a: make each photo about 45% wide with 36px labels and a real Blinkit logo. 0:46/0:49: move the credits inside the frame margin."
+        }
+      ],
+      "oneLine": "The 'why' finally has rupees and the hook still stops the scroll, but tiny text and a stock skyline keep it a 7, not an 8.",
+      "changes": {
+        "better": [
+          "S08 0:37–0:42: the text list is now per-store maths (₹2 Cr sold, ≈₹4 Cr cost, ≈₹2 Cr lost)",
+          "S03 0:13–0:16: the generic India map with an unreadable pin is now a full-frame Mumbai photo with 'Oct 2021' big",
+          "S07 0:31: the lone '0' now has a 2019→2021 timeline and the Future Group logo",
+          "S09a 0:43: kirana and quick-commerce photos added around the 7-Eleven logo",
+          "S09b 0:49: the title bar moved up and covers less of the Blinkit photo"
+        ],
+        "worse": [
+          "S08 0:37–0:42: new small mono text and a maths footnote too small to read on a phone",
+          "S03 0:13: the kicker text is small on a busy night sky, and the credit is clipped at the top"
+        ]
+      },
+      "comparedTo": 2,
+      "costUsd": 0.3126274,
+      "frames": "projects/reel-026/review/v3/frames.jpg"
+    }
+  ]
+}
